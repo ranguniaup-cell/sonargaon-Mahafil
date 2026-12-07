@@ -106,28 +106,20 @@ html, body {
     border-color: #666 !important;
   }
   
-  .bg-emerald-950,
-  .bg-emerald-900\/30,
-  .bg-emerald-950\/60,
-  .bg-emerald-950\/80,
-  .bg-amber-500\/10,
-  .bg-emerald-900\/40 {
+  .bg-\[\#17223B\],
+  .bg-\[\#18243E\],
+  .bg-\[\#243B6B\],
+  .bg-\[\#10192B\] {
     background-color: transparent !important;
     background: transparent !important;
   }
   
-  .text-amber-400,
-  .text-emerald-300,
-  .text-emerald-400,
-  .text-emerald-200,
-  .text-white {
+  .text-white,
+  .text-\[\#F6F4EF\],
+  .text-\[\#E2C27D\] {
     color: black !important;
   }
   
-  .border-amber-500\/30,
-  .border-amber-400\/80,
-  .border-emerald-900,
-  .border-emerald-800,
   .border-2 {
     border-color: #333 !important;
     border-width: 1px !important;
@@ -138,3 +130,4 @@ html, body {
     display: none !important;
   }
 }
+

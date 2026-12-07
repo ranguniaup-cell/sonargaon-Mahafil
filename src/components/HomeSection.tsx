@@ -123,8 +123,8 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
   }, [mahfilDetails.targetDate]);
 
   return (
-    <div id="home-section" className="space-y-10 pb-16 animate-fade-in text-[#2F343D]">
-      {/* 1st Top Section: Pure Clean Photo Gallery Slider */}
+    <div id="home-section" className="space-y-6 sm:space-y-8 pb-4 animate-fade-in text-[#2F343D]">
+      {/* Top Photo Gallery Slider */}
       {photos.length > 0 && (
         <PhotoGallerySection
           photos={photos}
@@ -134,12 +134,13 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
       )}
 
       {/* Hero Banner Section */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#10192B] via-[#18243E] to-[#233457] border border-[#A97D32]/45 p-5 sm:p-6 md:pb-14 lg:py-10 lg:px-10 shadow-xl text-center">
-        {/* Share and QR Code in the upper right corner */}
-        <div className="absolute top-3.5 right-3.5 flex items-center space-x-2 z-20">
+      <section className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-gradient-to-br from-[#10192B] via-[#18243E] to-[#233457] border border-[#A97D32]/45 p-4 sm:p-6 md:p-8 shadow-lg text-center">
+        {/* Share and QR Code: Inline row on mobile so it never overlaps logo */}
+        <div className="flex justify-end items-center gap-2 mb-3 md:mb-0 md:absolute md:top-4 md:right-4 z-20">
           <button
+            type="button"
             onClick={handleShareClick}
-            className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-lg font-bold border text-[11px] sm:text-xs cursor-pointer shadow-xs transition duration-150 ${
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-bold border text-[11px] sm:text-xs cursor-pointer shadow-xs transition ${
               copied
                 ? 'bg-[#243B6B] text-white border-[#E2C27D]'
                 : 'bg-[#F6F4EF]/95 hover:bg-white text-[#17223B] border-[#CFC9BC]'
@@ -152,8 +153,9 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
 
           <div className="relative">
             <button
+              type="button"
               onClick={() => setShowQrPopover(!showQrPopover)}
-              className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-lg font-bold border text-[11px] sm:text-xs cursor-pointer shadow-xs transition duration-150 ${
+              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-bold border text-[11px] sm:text-xs cursor-pointer shadow-xs transition ${
                 showQrPopover
                   ? 'bg-[#A97D32] text-white border-[#A97D32]'
                   : 'bg-[#F6F4EF]/95 hover:bg-white text-[#17223B] border-[#CFC9BC]'
@@ -161,7 +163,7 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
               title="কিউ আর কোড দেখুন"
             >
               <QrCode className={`h-3.5 w-3.5 ${showQrPopover ? 'text-white' : 'text-[#243B6B]'}`} />
-              <span>QR Code</span>
+              <span>QR</span>
             </button>
 
             {showQrPopover && (
@@ -172,10 +174,8 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
                   alt="QR Code"
                   className="w-32 h-32 border border-[#E4DFD4] p-1 bg-white rounded-lg shadow-xs"
                 />
-                <p className="text-[9px] text-[#646873] mt-1.5 leading-tight font-light">
-                  এই কিউআর কোডটি স্ক্যান করে যেকোনো মোবাইলে সরাসরি সাইটটি ওপেন করুন।
-                </p>
                 <button
+                  type="button"
                   onClick={() => setShowQrPopover(false)}
                   className="text-[10px] text-[#243B6B] font-bold mt-2 hover:underline cursor-pointer"
                 >
@@ -186,55 +186,51 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
           </div>
         </div>
 
-        {/* Subtle Architectural Radial Glow */}
-        <div className="absolute -top-12 -left-12 w-56 h-56 bg-[#A97D32]/10 rounded-full blur-3xl pointer-events-none"></div>
-        <div className="absolute -bottom-16 -right-12 w-64 h-64 bg-[#E2C27D]/10 rounded-full blur-3xl pointer-events-none"></div>
-        
         <div className="max-w-3xl mx-auto flex flex-col items-center relative z-10">
-          {/* Official Parishad Logo */}
-          <div className="mb-4">
+          <div className="mb-3">
             <img
               src={logo}
               onError={handleLogoError}
               alt="পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ লোগো"
-              className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full border-2 border-[#E2C27D] ring-4 ring-[#E2C27D]/20 object-cover shadow-xl bg-white p-0.5"
+              className="w-20 h-20 sm:w-24 sm:h-24 rounded-full border-2 border-[#E2C27D] ring-4 ring-[#E2C27D]/20 object-cover shadow-xl bg-white p-0.5"
               referrerPolicy="no-referrer"
             />
           </div>
 
-          <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-[#10192B]/60 text-[#E2C27D] border border-[#E2C27D]/30 mb-3 tracking-wide font-serif">
+          <span className="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-semibold bg-[#10192B]/60 text-[#E2C27D] border border-[#E2C27D]/30 mb-2.5 font-serif">
             بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
           </span>
 
-          <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-extrabold text-[#F6F4EF] tracking-tight leading-tight mb-2.5 text-balance">
-            সোনার গাঁও পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ
+          <h1 className="text-base sm:text-xl md:text-2xl lg:text-3xl font-extrabold text-[#F6F4EF] tracking-tight leading-snug mb-2">
+            সোনারগাঁও পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ
           </h1>
 
-          <p className="text-[#F6F4EF]/85 text-[11px] sm:text-xs md:text-sm max-w-2xl leading-relaxed mb-5 font-light">
-            “সোনারগাঁও, রাঙ্গুনিয়া, চট্টগ্রাম” এর ঐতিহ্যবাহী ঈদে মিলাদুন্নবী (দঃ) উদযাপন ও জশনে জুলুস বর্ণাঢ্য এবং সুশৃঙ্খলভাবে সম্পন্ন করার লক্ষ্যে গঠিত উদযাপন পরিষদ।
+          <p className="text-[#F6F4EF]/85 text-xs sm:text-sm max-w-xl leading-relaxed mb-4 font-light">
+            সোনারগাঁও, রাঙ্গুনিয়া, চট্টগ্রাম — ঐতিহ্যবাহী ঈদে মিলাদুন্নবী (দঃ) ও জশনে জুলুস উদযাপন পরিষদ।
           </p>
 
-          <div className="flex flex-row flex-wrap justify-center gap-2.5 mt-1 md:absolute md:bottom-0 md:right-0">
+          <div className="flex flex-wrap justify-center gap-2">
             <button
+              type="button"
               onClick={() => onNavigate('committee')}
-              className="flex items-center justify-center space-x-1.5 px-4 py-2 bg-[#A97D32] hover:bg-[#8F6824] text-white font-bold rounded-lg shadow-sm transition duration-150 text-xs cursor-pointer"
+              className="flex items-center justify-center gap-1 px-3.5 py-2 bg-[#A97D32] hover:bg-[#8F6824] text-white font-bold rounded-xl text-xs cursor-pointer"
             >
-              <span>পরিষদ কমিটি দেখুন</span>
+              <span>পরিষদ কমিটি</span>
               <ChevronRight className="h-3.5 w-3.5" />
             </button>
-            {isAdminLoggedIn && (
-              <button
-                onClick={() => onNavigate('house-report')}
-                className="flex items-center justify-center space-x-1.5 px-4 py-2 bg-[#10192B]/80 hover:bg-[#10192B] border border-[#E2C27D]/40 hover:border-[#E2C27D] text-[#F6F4EF] rounded-lg font-bold transition duration-150 text-xs cursor-pointer shadow-sm"
-              >
-                <span>বাড়ি রিপোর্ট ও শিট</span>
-              </button>
-            )}
             <button
-              onClick={() => onNavigate('finance')}
-              className="flex items-center justify-center space-x-1.5 px-4 py-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white rounded-lg font-bold transition duration-150 text-xs cursor-pointer"
+              type="button"
+              onClick={() => onNavigate('house-donations')}
+              className="flex items-center justify-center gap-1 px-3.5 py-2 bg-[#10192B]/80 hover:bg-[#10192B] border border-[#E2C27D]/40 text-[#F6F4EF] rounded-xl font-bold text-xs cursor-pointer"
             >
-              <span>আয়-ব্যয় হিসাব</span>
+              <span>বাড়ির তালিকা</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('finance')}
+              className="flex items-center justify-center gap-1 px-3.5 py-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white rounded-xl font-bold text-xs cursor-pointer"
+            >
+              <span>আয়-ব্যয়</span>
             </button>
           </div>
         </div>

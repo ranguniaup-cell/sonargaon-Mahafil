@@ -153,92 +153,92 @@ export default function CommitteeSection({
       {/* 1. Screen Only Display - Hidden during print */}
       <div className="print:hidden space-y-8">
         
-        {/* Title */}
-        <div className="text-center max-w-2xl mx-auto space-y-3">
+        {/* Compact Title */}
+        <div className="text-center max-w-2xl mx-auto space-y-2">
           <div className="flex justify-center">
             <img
               src={logo}
               onError={handleLogoError}
               alt="উদযাপন পরিষদ লোগো"
-              className="h-20 w-20 rounded-full border-2 border-[#A97D32] ring-4 ring-[#A97D32]/15 object-cover shadow-md bg-white p-0.5"
+              className="h-16 w-16 sm:h-20 sm:w-20 rounded-full border-2 border-[#A97D32] object-cover shadow-sm bg-white p-0.5"
               referrerPolicy="no-referrer"
             />
           </div>
-          <span className="text-xs sm:text-sm font-semibold tracking-wider text-[#825D1D] uppercase inline-block">
-            উদযাপন কমিটি ২০২৬-২৭
-          </span>
-          <h2 className="text-3xl font-extrabold text-[#17223B] tracking-tight">
-            পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ
-          </h2>
-          <div className="h-px w-24 bg-gradient-to-r from-transparent via-[#A97D32] to-transparent mx-auto mt-3"></div>
-          <p className="text-[#646873] text-xs sm:text-sm leading-relaxed pt-1">
-            ঐতিহ্যবাহী সোনারগাঁও এলাকাবাসীর সম্মতিক্রমে গঠিত নবগঠিত উদযাপন পরিষদের সম্মানিত কর্মকর্তাদের তালিকা নিচে দেয়া হলো।
-          </p>
+          <h1 className="text-xl sm:text-2xl font-extrabold text-[#17223B] tracking-tight">
+            উদযাপন পরিষদ কমিটি (২০২৬-২৭)
+          </h1>
         </div>
 
-        {/* Download and Print Actions Bar */}
-        <div className="flex flex-col items-center gap-4 bg-white border border-[#CFC9BC] rounded-2xl p-5 max-w-2xl mx-auto shadow-sm">
-          <div className="flex bg-[#EDE9E0] p-1 rounded-xl border border-[#CFC9BC] w-full sm:w-auto">
+        {/* Mobile-fit View Toggle & Export Actions */}
+        <div className="bg-[#FDFCFA] border border-[#E4DFD4] rounded-2xl p-3 sm:p-4 max-w-2xl mx-auto shadow-xs space-y-3">
+          <div className="grid grid-cols-2 bg-[#EDE9E0] p-1 rounded-xl">
             <button
+              type="button"
               onClick={() => setViewMode('cards')}
-              className={`flex-1 sm:flex-initial px-5 py-2 rounded-lg text-xs font-bold transition cursor-pointer text-center ${
-                viewMode === 'cards' ? 'bg-[#243B6B] text-white shadow-sm' : 'text-[#2F343D] hover:text-[#17223B]'
+              className={`py-2 rounded-lg text-xs font-bold transition cursor-pointer ${
+                viewMode === 'cards' ? 'bg-[#243B6B] text-white shadow-xs' : 'text-[#2F343D]'
               }`}
             >
-              কার্ড ভিউ (Cards View)
+              কার্ড ভিউ
             </button>
             <button
+              type="button"
               onClick={() => setViewMode('table')}
-              className={`flex-1 sm:flex-initial px-5 py-2 rounded-lg text-xs font-bold transition cursor-pointer text-center ${
-                viewMode === 'table' ? 'bg-[#243B6B] text-white shadow-sm' : 'text-[#2F343D] hover:text-[#17223B]'
+              className={`py-2 rounded-lg text-xs font-bold transition cursor-pointer ${
+                viewMode === 'table' ? 'bg-[#243B6B] text-white shadow-xs' : 'text-[#2F343D]'
               }`}
             >
-              টেবিল ভিউ (Grid Table)
+              টেবিল ভিউ
             </button>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-3 w-full border-t border-[#E4DFD4] pt-3">
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap justify-center gap-2">
             <button
-              onClick={handlePrint}
-              className="flex items-center justify-center space-x-2 px-5 py-2.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white rounded-xl text-xs sm:text-sm font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer"
-            >
-              <Printer className="h-4 w-4" />
-              <span>কমিটি তালিকা প্রিন্ট করুন (Print/PDF)</span>
-            </button>
-
-            <button
+              type="button"
               onClick={handleDownloadPDF}
               disabled={isExporting}
-              className="flex items-center justify-center space-x-2 px-5 py-2.5 bg-[#1D2C4D] hover:bg-[#141F35] text-white rounded-xl text-xs sm:text-sm font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer disabled:opacity-50"
+              className="flex items-center justify-center gap-1.5 px-3 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white rounded-xl text-xs font-bold cursor-pointer disabled:opacity-50"
             >
-              <FileText className="h-4 w-4" />
-              <span>{isExporting ? 'পিডিএফ তৈরি হচ্ছে...' : 'কমিটি তালিকা ডাউনলোড করুন (PDF)'}</span>
+              <FileText className="h-3.5 w-3.5 text-[#E2C27D]" />
+              <span>{isExporting ? 'তৈরি হচ্ছে...' : 'PDF ডাউনলোড'}</span>
             </button>
 
             <button
+              type="button"
               onClick={handleDownloadImage}
               disabled={isExporting}
-              className="flex items-center justify-center space-x-2 px-5 py-2.5 bg-white hover:bg-[#EDE9E0] text-[#17223B] border-2 border-[#CFC9BC] hover:border-[#A97D32] rounded-xl text-xs sm:text-sm font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer disabled:opacity-50"
+              className="flex items-center justify-center gap-1.5 px-3 py-2 bg-white hover:bg-[#EDE9E0] text-[#17223B] border border-[#CFC9BC] rounded-xl text-xs font-bold cursor-pointer disabled:opacity-50"
             >
-              <Image className="h-4 w-4 text-[#825D1D]" />
-              <span>{isExporting ? 'ছবি তৈরি হচ্ছে...' : 'ছবি হিসেবে ডাউনলোড করুন (PNG)'}</span>
+              <Image className="h-3.5 w-3.5 text-[#825D1D]" />
+              <span>{isExporting ? '...' : 'ছবি (PNG)'}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={handlePrint}
+              className="flex items-center justify-center gap-1.5 px-3 py-2 bg-white hover:bg-[#EDE9E0] text-[#17223B] border border-[#CFC9BC] rounded-xl text-xs font-bold cursor-pointer"
+            >
+              <Printer className="h-3.5 w-3.5" />
+              <span>প্রিন্ট</span>
             </button>
 
             {isAdminLoggedIn ? (
               <button
+                type="button"
                 onClick={() => setIsAdminLoggedIn?.(false)}
-                className="flex items-center justify-center space-x-2 px-5 py-2.5 bg-red-600 hover:bg-red-700 text-white rounded-xl text-xs sm:text-sm font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer"
+                className="flex items-center justify-center gap-1.5 px-3 py-2 bg-[#9B2C2C] text-white rounded-xl text-xs font-bold cursor-pointer"
               >
-                <Unlock className="h-4 w-4" />
-                <span>সম্পাদনা বন্ধ করুন (লগআউট)</span>
+                <Unlock className="h-3.5 w-3.5" />
+                <span>লগআউট</span>
               </button>
             ) : (
               <button
+                type="button"
                 onClick={() => setShowLogin(!showLogin)}
-                className="flex items-center justify-center space-x-2 px-5 py-2.5 bg-[#A97D32] hover:bg-[#8F6824] text-white rounded-xl text-xs sm:text-sm font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 cursor-pointer"
+                className="flex items-center justify-center gap-1.5 px-3 py-2 bg-[#A97D32] hover:bg-[#8F6824] text-white rounded-xl text-xs font-bold cursor-pointer"
               >
-                <Lock className="h-4 w-4" />
-                <span>কমিটি পরিচালনা করুন</span>
+                <Lock className="h-3.5 w-3.5" />
+                <span>পরিচালনা</span>
               </button>
             )}
           </div>
@@ -970,7 +970,7 @@ export default function CommitteeSection({
           boxSizing: 'border-box' 
         }}
       >
-        {/* Inner green border */}
+        {/* Inner navy border */}
         <div className="absolute inset-2.5 border-2 border-[#1D2C4D] pointer-events-none"></div>
         
         {/* Corner Decorative Ornaments (L-Brackets) */}

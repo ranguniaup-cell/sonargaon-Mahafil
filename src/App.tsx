@@ -3,11 +3,9 @@ import Header from './components/Header';
 import HomeSection from './components/HomeSection';
 import CommitteeSection from './components/CommitteeSection';
 import HouseDonationsSection from './components/HouseDonationsSection';
-import HouseReportSection from './components/HouseReportSection';
 import FinanceSection from './components/FinanceSection';
 import ReportSection from './components/ReportSection';
 import CPanelSection from './components/CPanelSection';
-import ManualFinancialPostingSection from './components/ManualFinancialPostingSection';
 import PostingSection from './components/PostingSection';
 import Footer from './components/Footer';
 
@@ -56,8 +54,24 @@ import {
 } from './lib/firebaseService';
 import { sortCommitteeMembers, detectMemberType } from './lib/designationHierarchy';
 
+const VALID_TABS = ['home', 'committee', 'finance', 'house-donations', 'report', 'posting', 'admin'] as const;
+
+function normalizeTab(raw?: string | null): string {
+  if (!raw) return 'home';
+  const cleaned = raw.replace(/^#/, '').trim();
+  if (cleaned === 'manual-posting') return 'posting';
+  if (cleaned === 'house-report') return 'house-donations';
+  if ((VALID_TABS as readonly string[]).includes(cleaned)) return cleaned;
+  return 'home';
+}
+
 export default function App() {
-  const [activeTab, setActiveTab] = React.useState<string>('home');
+  const [activeTab, setActiveTab] = React.useState<string>(() => {
+    if (typeof window !== 'undefined') {
+      return normalizeTab(window.location.hash);
+    }
+    return 'home';
+  });
   const [transactions, setTransactions] = React.useState<Transaction[]>([]);
   const [committeeMembers, setCommitteeMembers] = React.useState<CommitteeMember[]>([]);
   const [scholars, setScholars] = React.useState<InvitedScholar[]>([]);
@@ -96,19 +110,60 @@ export default function App() {
   const [activeVisitorCount, setActiveVisitorCount] = React.useState<number>(1);
   const [visitorLogs, setVisitorLogs] = React.useState<VisitorLog[]>([]);
 
+  // Browser / Mobile Hardware Back Button Navigation (popstate + hash)
+  React.useEffect(() => {
+    const initialTab = normalizeTab(window.location.hash);
+    if (initialTab !== 'home') {
+      window.history.replaceState({ tab: 'home' }, '', '#home');
+      window.history.pushState({ tab: initialTab }, '', `#${initialTab}`);
+      setActiveTab(initialTab);
+    } else {
+      window.history.replaceState({ tab: 'home' }, '', '#home');
+    }
+
+    const handlePopState = (event: PopStateEvent) => {
+      const stateTab = (event.state && typeof event.state.tab === 'string')
+        ? event.state.tab
+        : window.location.hash;
+      const targetTab = normalizeTab(stateTab);
+      setActiveTab(targetTab);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
+  const navigateTo = React.useCallback((rawTab: string) => {
+    const nextTab = normalizeTab(rawTab);
+    if (nextTab === activeTab) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+    window.history.pushState({ tab: nextTab }, '', `#${nextTab}`);
+    setActiveTab(nextTab);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [activeTab]);
+
+  const handleBack = React.useCallback(() => {
+    if (activeTab === 'home') return;
+    if (window.history.length > 1) {
+      window.history.back();
+    } else {
+      navigateTo('home');
+    }
+  }, [activeTab, navigateTo]);
+
   // Record visitor & start live heartbeat
   React.useEffect(() => {
-    // Record page visit
     recordWebsiteVisit(activeTab).catch((err) => {
       console.warn('Analytics visit record skipped:', err);
     });
 
-    // Send initial session heartbeat
     sendSessionHeartbeat(activeTab).catch((err) => {
       console.warn('Session heartbeat initial failed:', err);
     });
 
-    // Heartbeat every 45 seconds to keep session alive in Firestore
     const heartbeatInterval = setInterval(() => {
       sendSessionHeartbeat(activeTab).catch((err) => {
         console.warn('Session heartbeat interval failed:', err);
@@ -282,8 +337,8 @@ export default function App() {
       sessionStorage.setItem('mahfil_admin_logged', 'true');
     } else {
       sessionStorage.removeItem('mahfil_admin_logged');
-      if (activeTab === 'house-donations' || activeTab === 'manual-posting' || activeTab === 'house-report' || activeTab === 'admin') {
-        setActiveTab('home');
+      if (activeTab === 'admin') {
+        navigateTo('home');
       }
     }
   };
@@ -606,7 +661,7 @@ export default function App() {
       case 'home':
         return (
           <HomeSection
-            onNavigate={(tab) => setActiveTab(tab)}
+            onNavigate={navigateTo}
             mahfilDetails={mahfilDetails}
             scholars={scholars}
             activities={activities}
@@ -625,24 +680,6 @@ export default function App() {
             setIsAdminLoggedIn={handleAdminLoginStateChange}
           />
         );
-      case 'house-report':
-        return (
-          <HouseReportSection
-            transactions={transactions}
-            mahfilDetails={mahfilDetails}
-            activeHouses={activeHouses}
-            deletedHouses={deletedHouses}
-            donorOrders={donorOrders}
-            onUpdateDonorOrder={handleUpdateDonorOrder}
-            onAddTransaction={handleAddTransaction}
-            onUpdateTransaction={handleUpdateTransaction}
-            onDeleteTransaction={handleDeleteTransaction}
-            onUpdateHouses={handleUpdateHousesConfig}
-            isAdminLoggedIn={isAdminLoggedIn}
-            setIsAdminLoggedIn={handleAdminLoginStateChange}
-            onNavigate={(tab) => setActiveTab(tab)}
-          />
-        );
       case 'posting':
         return (
           <PostingSection
@@ -654,21 +691,7 @@ export default function App() {
             setIsAdminLoggedIn={handleAdminLoginStateChange}
             activeHouses={activeHouses}
             onAddHouse={handleAddHouse}
-            onNavigate={(tab) => setActiveTab(tab)}
-          />
-        );
-      case 'manual-posting':
-        return (
-          <PostingSection
-            transactions={transactions}
-            onAddTransaction={handleAddTransaction}
-            onDeleteTransaction={handleDeleteTransaction}
-            onUpdateTransaction={handleUpdateTransaction}
-            isAdminLoggedIn={isAdminLoggedIn}
-            setIsAdminLoggedIn={handleAdminLoginStateChange}
-            activeHouses={activeHouses}
-            onAddHouse={handleAddHouse}
-            onNavigate={(tab) => setActiveTab(tab)}
+            onNavigate={navigateTo}
           />
         );
       case 'house-donations':
@@ -686,6 +709,7 @@ export default function App() {
             donorOrders={donorOrders}
             onUpdateDonorOrder={handleUpdateDonorOrder}
             onUpdateHouses={handleUpdateHousesConfig}
+            onNavigate={navigateTo}
           />
         );
       case 'finance':
@@ -700,7 +724,7 @@ export default function App() {
             onBatchAddTransactions={handleBatchAddTransactions}
             onUpdateTransaction={handleUpdateTransaction}
             onDeleteTransaction={handleDeleteTransaction}
-            onNavigate={(tab) => setActiveTab(tab)}
+            onNavigate={navigateTo}
           />
         );
       case 'report':
@@ -770,16 +794,14 @@ export default function App() {
                 console.error(e);
               }
             }}
-            onRefreshVisitorAnalytics={() => {
-              // Pulse or refresh trigger
-            }}
-            onNavigate={(tab) => setActiveTab(tab)}
+            onRefreshVisitorAnalytics={() => {}}
+            onNavigate={navigateTo}
           />
         );
       default:
         return (
           <HomeSection
-            onNavigate={(tab) => setActiveTab(tab)}
+            onNavigate={navigateTo}
             mahfilDetails={mahfilDetails}
             scholars={scholars}
             activities={activities}
@@ -816,18 +838,19 @@ export default function App() {
       {/* Header section */}
       <Header
         activeTab={activeTab}
-        setActiveTab={setActiveTab}
+        setActiveTab={navigateTo}
+        onBack={handleBack}
         isAdminLoggedIn={isAdminLoggedIn}
         onLogout={() => handleAdminLoginStateChange(false)}
       />
 
       {/* Main Container */}
-      <main id="main-content" className="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 relative z-10">
+      <main id="main-content" className="flex-grow max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6 pb-24 md:pb-10 relative z-10">
         {renderActiveSection()}
       </main>
 
       {/* Footer section */}
-      {activeTab !== 'admin' && <Footer setActiveTab={setActiveTab} />}
+      {activeTab !== 'admin' && <Footer setActiveTab={navigateTo} />}
     </div>
   );
 }
