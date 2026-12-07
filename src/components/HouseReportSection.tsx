@@ -878,25 +878,25 @@ export default function HouseReportSection({
   if (!isAdminLoggedIn) {
     return (
       <div id="house-report-admin-gate" className="min-h-[60vh] flex items-center justify-center p-4">
-        <div className="bg-white border-2 border-[#cbd5e1] rounded-3xl p-8 max-w-md w-full shadow-xl text-center space-y-6 relative overflow-hidden">
-          <div className="absolute top-0 left-0 right-0 h-2.5 bg-gradient-to-r from-[#064e3b] via-[#0f766e] to-[#d97706]"></div>
-          <div className="w-16 h-16 bg-emerald-50 border-2 border-emerald-200 text-[#064e3b] rounded-2xl flex items-center justify-center mx-auto shadow-inner">
+        <div className="bg-white border-2 border-[#CFC9BC] rounded-3xl p-8 max-w-md w-full shadow-xl text-center space-y-6 relative overflow-hidden">
+          <div className="absolute top-0 left-0 right-0 h-2.5 bg-gradient-to-r from-[#17223B] via-[#243B6B] to-[#A97D32]"></div>
+          <div className="w-16 h-16 bg-[#EDF1F8] border-2 border-[#C9D4E8] text-[#17223B] rounded-2xl flex items-center justify-center mx-auto shadow-inner">
             <Lock className="h-8 w-8" />
           </div>
           <div className="space-y-2">
-            <h3 className="text-xl font-black text-[#064e3b]">অ্যাডমিন সংরক্ষিত বাড়ি রিপোর্ট</h3>
-            <p className="text-xs text-slate-600 leading-relaxed font-medium">
+            <h3 className="text-xl font-black text-[#17223B]">অ্যাডমিন সংরক্ষিত বাড়ি রিপোর্ট</h3>
+            <p className="text-xs text-[#4A524D] leading-relaxed font-medium">
               বাড়ি রিপোর্ট ও চাঁদা বিবরণী মেনুটি শুধুমাত্র উদযাপন পরিষদের অনুমোদিত অ্যাডমিন ও অর্থ পরিচালকদের জন্য সংরক্ষিত। অনুগ্রহ করে পাসওয়ার্ড প্রদান করে প্রবেশ করুন।
             </p>
           </div>
 
           <form onSubmit={handleAdminAuthSubmit} className="space-y-4 text-left">
             <div>
-              <label className="block text-xs font-bold text-[#0f766e] uppercase tracking-wider mb-1.5">
+              <label className="block text-xs font-bold text-[#243B6B] uppercase tracking-wider mb-1.5">
                 অ্যাডমিন পাসওয়ার্ড (Admin Password)
               </label>
               <div className="relative">
-                <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#d97706]">
+                <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#825D1D]">
                   <Key className="h-4 w-4" />
                 </div>
                 <input
@@ -906,7 +906,7 @@ export default function HouseReportSection({
                   placeholder="অ্যাডমিন পাসওয়ার্ড লিখুন..."
                   value={adminPasswordInput}
                   onChange={(e) => setAdminPasswordInput(e.target.value)}
-                  className="block w-full pl-9 pr-3 py-2.5 bg-slate-50 border border-[#cbd5e1] rounded-xl text-sm text-[#3c3c3c] placeholder-gray-400 focus:outline-none focus:border-[#0f766e] focus:bg-white focus:ring-1 focus:ring-[#0f766e] transition"
+                  className="block w-full pl-9 pr-3 py-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-sm text-[#2F343D] placeholder-gray-400 focus:outline-none focus:border-[#243B6B] focus:bg-white focus:ring-1 focus:ring-[#243B6B] transition"
                 />
               </div>
             </div>
@@ -921,7 +921,7 @@ export default function HouseReportSection({
             <button
               id="house-report-login-submit"
               type="submit"
-              className="w-full py-3 bg-[#064e3b] hover:bg-[#0f766e] text-white font-black rounded-xl text-xs transition-all shadow-md cursor-pointer"
+              className="w-full py-3 bg-[#17223B] hover:bg-[#243B6B] text-white font-black rounded-xl text-xs transition-all shadow-md cursor-pointer"
             >
               লগইন করে বাড়ি রিপোর্ট দেখুন
             </button>
@@ -932,14 +932,14 @@ export default function HouseReportSection({
               <button
                 type="button"
                 onClick={() => onNavigate('home')}
-                className="font-bold text-slate-500 hover:text-slate-800 transition cursor-pointer"
+                className="font-bold text-[#646873] hover:text-[#1A2420] transition cursor-pointer"
               >
                 ← মূল পাতা
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate('admin')}
-                className="font-bold text-[#0f766e] hover:underline transition cursor-pointer"
+                className="font-bold text-[#243B6B] hover:underline transition cursor-pointer"
               >
                 সি-প্যানেল প্রবেশদ্বার →
               </button>
@@ -951,14 +951,14 @@ export default function HouseReportSection({
   }
 
   return (
-    <div id="house-report-section" className="space-y-6 animate-fade-in text-[#3c3c3c]">
+    <div id="house-report-section" className="space-y-6 animate-fade-in text-[#2F343D]">
       {/* Top Banner & Overview Header */}
-      <div className="bg-gradient-to-r from-[#064e3b] via-[#0f766e] to-[#042f2e] rounded-2xl p-5 sm:p-6 text-white shadow-md relative overflow-hidden">
+      <div className="bg-gradient-to-r from-[#10192B] via-[#18243E] to-[#233457] rounded-2xl p-5 sm:p-6 text-white shadow-md relative overflow-hidden">
         <div className="absolute right-0 top-0 w-80 h-80 bg-amber-400/10 rounded-full blur-3xl pointer-events-none"></div>
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-1.5">
             <div className="flex items-center space-x-2.5">
-              <span className="p-2.5 bg-emerald-500/20 border border-emerald-400/30 rounded-2xl text-amber-300 shadow-sm">
+              <span className="p-2.5 bg-[#2E4B85]/20 border border-[#7E9CD0]/30 rounded-2xl text-[#E2C27D] shadow-sm">
                 <Building2 className="h-7 w-7" />
               </span>
               <div>
@@ -969,7 +969,7 @@ export default function HouseReportSection({
                     অ্যাডমিন সেকশন
                   </span>
                 </h2>
-                <p className="text-xs sm:text-sm text-emerald-100/90 font-medium">
+                <p className="text-xs sm:text-sm text-[#E6ECF6]/90 font-medium">
                   সোনারগাঁও ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ | সকল বাড়ির চাঁদা আদায় বিবরণী, প্রিন্ট ও সম্পূর্ণ PDF ডাউনলোড
                 </p>
               </div>
@@ -1007,22 +1007,22 @@ export default function HouseReportSection({
                   {toBanglaNum(duplicateGroups.sameHouseGroups.length)}
                 </span>
               ) : (
-                <span className="bg-emerald-500/40 text-emerald-100 text-[10px] px-1.5 py-0.2 rounded-full font-bold">
+                <span className="bg-[#2E4B85]/40 text-[#E6ECF6] text-[10px] px-1.5 py-0.2 rounded-full font-bold">
                   ০
                 </span>
               )}
             </button>
 
             {/* Year Filter Pill */}
-            <div className="flex items-center gap-2 bg-black/30 p-1.5 rounded-xl border border-emerald-400/30">
-              <span className="text-xs font-bold text-amber-300 px-1 flex items-center gap-1">
+            <div className="flex items-center gap-2 bg-black/30 p-1.5 rounded-xl border border-[#7E9CD0]/30">
+              <span className="text-xs font-bold text-[#E2C27D] px-1 flex items-center gap-1">
                 <Calendar className="h-3.5 w-3.5" />
                 <span>হিসাব বছর:</span>
               </span>
               <select
               value={selectedYear}
               onChange={(e) => setSelectedYear(e.target.value)}
-              className="px-3 py-1.5 bg-slate-900 text-white rounded-lg text-xs font-bold focus:outline-none border border-emerald-500/40 cursor-pointer"
+              className="px-3 py-1.5 bg-slate-900 text-white rounded-lg text-xs font-bold focus:outline-none border border-[#3B5E9E]/40 cursor-pointer"
             >
               <option value="2027">২০২৭ খ্রি.</option>
               <option value="2026">২০২৬ খ্রি.</option>
@@ -1035,21 +1035,21 @@ export default function HouseReportSection({
       </div>
 
         {/* Aggregate Stats Summary Cards */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-4 pt-4 border-t border-emerald-500/30">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-4 pt-4 border-t border-[#3B5E9E]/30">
           <div className="bg-white/10 backdrop-blur-xs rounded-xl p-3 border border-white/10">
-            <span className="text-[10px] text-emerald-200 font-bold uppercase block">মোট বাড়ি তালিকা</span>
+            <span className="text-[10px] text-[#D4E0F5] font-bold uppercase block">মোট বাড়ি তালিকা</span>
             <span className="text-lg sm:text-xl font-black text-white">{toBanglaNum(grandTotalStats.housesCount)} টি</span>
           </div>
           <div className="bg-white/10 backdrop-blur-xs rounded-xl p-3 border border-white/10">
-            <span className="text-[10px] text-emerald-200 font-bold uppercase block">মোট চাঁদা দাতা</span>
+            <span className="text-[10px] text-[#D4E0F5] font-bold uppercase block">মোট চাঁদা দাতা</span>
             <span className="text-lg sm:text-xl font-black text-white">{toBanglaNum(grandTotalStats.totalDonors)} জন</span>
           </div>
           <div className="bg-white/10 backdrop-blur-xs rounded-xl p-3 border border-white/10">
-            <span className="text-[10px] text-emerald-200 font-bold uppercase block">সর্বমোট নগদ আদায়</span>
-            <span className="text-lg sm:text-xl font-black text-amber-300">৳ {toBanglaNum(grandTotalStats.totalCash.toLocaleString('bn-BD'))}/-</span>
+            <span className="text-[10px] text-[#D4E0F5] font-bold uppercase block">সর্বমোট নগদ আদায়</span>
+            <span className="text-lg sm:text-xl font-black text-[#E2C27D]">৳ {toBanglaNum(grandTotalStats.totalCash.toLocaleString('bn-BD'))}/-</span>
           </div>
           <div className="bg-white/10 backdrop-blur-xs rounded-xl p-3 border border-white/10">
-            <span className="text-[10px] text-emerald-200 font-bold uppercase block">পণ্য সামগ্রী দান</span>
+            <span className="text-[10px] text-[#D4E0F5] font-bold uppercase block">পণ্য সামগ্রী দান</span>
             <span className="text-lg sm:text-xl font-black text-purple-200">{toBanglaNum(grandTotalStats.totalItems)} টি</span>
           </div>
         </div>
@@ -1057,8 +1057,8 @@ export default function HouseReportSection({
 
       {/* Discrepancy / Unassigned Donations Reconciliation Card */}
       {unassignedDonations.length > 0 && (
-        <div className="bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 sm:p-5 shadow-sm space-y-3 animate-fade-in">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-amber-200">
+        <div className="bg-[#FAF6EC] border-2 border-[#D8BE84] rounded-2xl p-4 sm:p-5 shadow-sm space-y-3 animate-fade-in">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b border-[#E6D5B0]">
             <div className="flex items-start space-x-2.5">
               <div className="p-2 bg-amber-500 text-white rounded-xl shadow-xs mt-0.5">
                 <AlertTriangle className="h-5 w-5" />
@@ -1068,11 +1068,11 @@ export default function HouseReportSection({
                   <h4 className="text-sm sm:text-base font-black text-amber-950">
                     বাড়ি অনির্ধারিত চাঁদা: {toBanglaNum(unassignedDonations.length)} টি (মোট ৳ {toBanglaNum(unassignedTotal.toLocaleString('bn-BD'))}/-)
                   </h4>
-                  <span className="px-2 py-0.5 bg-amber-200 text-amber-900 rounded-full text-[10px] font-bold">
+                  <span className="px-2 py-0.5 bg-amber-200 text-[#593C08] rounded-full text-[10px] font-bold">
                     হিসাব সমন্বয়
                   </span>
                 </div>
-                <p className="text-xs text-amber-800 mt-0.5 leading-relaxed">
+                <p className="text-xs text-[#704D0D] mt-0.5 leading-relaxed">
                   <strong>হিসাবের পার্থক্যের কারণ:</strong> বাড়ির রিপোর্টে বাড়ি নির্বাচিত আদায় <strong>৳ {toBanglaNum(grandTotalStats.totalCash.toLocaleString('bn-BD'))}/-</strong> দেখাচ্ছে, এবং রিপোর্ট মেনুতে সর্বমোট আয় <strong>৳ {toBanglaNum((grandTotalStats.totalCash + unassignedTotal).toLocaleString('bn-BD'))}/-</strong> দেখাচ্ছে। কারণ নিচে থাকা এই {toBanglaNum(unassignedDonations.length)}টি এন্ট্রিতে কোনো নির্দিষ্ট বাড়ির নাম উল্লেখ করা হয়নি।
                 </p>
               </div>
@@ -1089,7 +1089,7 @@ export default function HouseReportSection({
 
           {showUnassignedDrawer && (
             <div className="space-y-2.5 pt-1">
-              <div className="bg-white/80 rounded-xl p-3 border border-amber-200 text-[11.5px] text-amber-900 space-y-1">
+              <div className="bg-white/80 rounded-xl p-3 border border-[#E6D5B0] text-[11.5px] text-[#593C08] space-y-1">
                 <p className="font-bold flex items-center space-x-1.5 text-amber-950">
                   <span>📌 সমাধান পদ্ধতি:</span>
                 </p>
@@ -1108,14 +1108,14 @@ export default function HouseReportSection({
                   return (
                     <div
                       key={tx.id}
-                      className="bg-white rounded-xl p-3 border border-amber-200 shadow-xs flex flex-col justify-between space-y-2"
+                      className="bg-white rounded-xl p-3 border border-[#E6D5B0] shadow-xs flex flex-col justify-between space-y-2"
                     >
                       <div className="space-y-1">
                         <div className="flex items-start justify-between">
                           <span className="font-black text-gray-900 text-xs sm:text-sm">
                             {tx.donorName}
                           </span>
-                          <span className="font-black text-emerald-700 text-xs sm:text-sm bg-emerald-50 px-2 py-0.5 rounded-md border border-emerald-200">
+                          <span className="font-black text-[#243B6B] text-xs sm:text-sm bg-[#EDF1F8] px-2 py-0.5 rounded-md border border-[#C9D4E8]">
                             ৳ {toBanglaNum(tx.amount.toLocaleString('bn-BD'))}/-
                           </span>
                         </div>
@@ -1158,7 +1158,7 @@ export default function HouseReportSection({
                               }
                               handleAssignHouseToTx({ ...tx, houseName: chosen });
                             }}
-                            className="px-2.5 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-[10.5px] font-bold transition shrink-0 cursor-pointer disabled:opacity-50"
+                            className="px-2.5 py-1.5 bg-[#243B6B] hover:bg-[#243B6B] text-white rounded-lg text-[10.5px] font-bold transition shrink-0 cursor-pointer disabled:opacity-50"
                             title="বাড়ি নির্ধারণ করুন"
                           >
                             সেভ
@@ -1188,12 +1188,12 @@ export default function HouseReportSection({
 
       {/* Feedback Message Alert */}
       {feedbackMsg && (
-        <div className="p-3.5 bg-emerald-50 border-2 border-emerald-400 text-[#064e3b] rounded-xl text-xs font-bold flex items-center justify-between animate-fade-in shadow-xs">
+        <div className="p-3.5 bg-[#EDF1F8] border-2 border-[#7E9CD0] text-[#17223B] rounded-xl text-xs font-bold flex items-center justify-between animate-fade-in shadow-xs">
           <div className="flex items-center space-x-2">
-            <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0" />
+            <CheckCircle2 className="h-5 w-5 text-[#243B6B] shrink-0" />
             <span>{feedbackMsg}</span>
           </div>
-          <button onClick={() => setFeedbackMsg(null)} className="text-emerald-700 hover:text-black">
+          <button onClick={() => setFeedbackMsg(null)} className="text-[#243B6B] hover:text-black">
             <X className="h-4 w-4" />
           </button>
         </div>
@@ -1202,19 +1202,19 @@ export default function HouseReportSection({
       {/* Batch PDF Generation Progress Modal */}
       {isBatchGeneratingPdf && batchProgress && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl p-6 max-w-md w-full text-center space-y-4 shadow-2xl border-2 border-[#0f766e]">
-            <div className="w-16 h-16 rounded-full bg-emerald-100 text-[#0f766e] flex items-center justify-center mx-auto animate-pulse">
+          <div className="bg-white rounded-2xl p-6 max-w-md w-full text-center space-y-4 shadow-2xl border-2 border-[#243B6B]">
+            <div className="w-16 h-16 rounded-full bg-[#E6ECF6] text-[#243B6B] flex items-center justify-center mx-auto animate-pulse">
               <Download className="h-8 w-8 animate-bounce" />
             </div>
             <div className="space-y-1">
               <h3 className="text-lg font-black text-gray-900">সকল বাড়ির PDF তৈরি হচ্ছে...</h3>
               <p className="text-xs text-gray-600">
-                প্রসেসিং: <span className="font-bold text-[#0f766e]">{batchProgress.houseName}</span> ({toBanglaNum(batchProgress.current)}/{toBanglaNum(batchProgress.total)})
+                প্রসেসিং: <span className="font-bold text-[#243B6B]">{batchProgress.houseName}</span> ({toBanglaNum(batchProgress.current)}/{toBanglaNum(batchProgress.total)})
               </p>
             </div>
             <div className="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
               <div
-                className="bg-[#0f766e] h-3 rounded-full transition-all duration-300"
+                className="bg-[#243B6B] h-3 rounded-full transition-all duration-300"
                 style={{ width: `${(batchProgress.current / batchProgress.total) * 100}%` }}
               ></div>
             </div>
@@ -1228,14 +1228,14 @@ export default function HouseReportSection({
       {/* ========================================================================= */}
       {/* 1. HOUSE NAMES DIRECTORY & MENU (বাড়ির নামের মেনু ও তালিকা) */}
       {/* ========================================================================= */}
-      <div className="bg-white border border-[#cbd5e1] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+      <div className="bg-white border border-[#CFC9BC] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3 border-b border-gray-200">
           <div className="flex items-center space-x-2">
-            <span className="p-1.5 bg-[#0f766e]/10 text-[#0f766e] rounded-lg">
+            <span className="p-1.5 bg-[#243B6B]/10 text-[#243B6B] rounded-lg">
               <BookOpen className="h-5 w-5" />
             </span>
             <div>
-              <h3 className="text-base font-black text-[#064e3b] leading-tight">
+              <h3 className="text-base font-black text-[#17223B] leading-tight">
                 বাড়ির নামের মেনু ও সরাসরি অ্যাকশন
               </h3>
               <p className="text-[11px] text-gray-600 font-medium">
@@ -1264,10 +1264,10 @@ export default function HouseReportSection({
                 // Print active sheet directly
                 window.print();
               }}
-              className="px-3 py-2 bg-white hover:bg-gray-100 text-gray-800 text-xs font-bold rounded-xl border border-[#cbd5e1] shadow-2xs transition flex items-center space-x-1.5 cursor-pointer"
+              className="px-3 py-2 bg-white hover:bg-gray-100 text-gray-800 text-xs font-bold rounded-xl border border-[#CFC9BC] shadow-2xs transition flex items-center space-x-1.5 cursor-pointer"
               title="বর্তমান শিট প্রিন্ট করুন"
             >
-              <Printer className="h-4 w-4 text-[#0f766e]" />
+              <Printer className="h-4 w-4 text-[#243B6B]" />
               <span>শিট প্রিন্ট</span>
             </button>
           </div>
@@ -1283,7 +1283,7 @@ export default function HouseReportSection({
               placeholder="বাড়ির নাম দিয়ে দ্রুত খুঁজুন..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-9 pr-8 py-2 bg-[#f8fafc] border border-[#cbd5e1] focus:border-[#0f766e] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition"
+              className="w-full pl-9 pr-8 py-2 bg-[#F6F4EF] border border-[#CFC9BC] focus:border-[#243B6B] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition"
             />
             {searchQuery && (
               <button
@@ -1298,7 +1298,7 @@ export default function HouseReportSection({
           {/* Sorting Options */}
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0">
             <span className="text-[11px] font-bold text-gray-600 flex items-center gap-1 shrink-0">
-              <ArrowUpDown className="h-3 w-3 text-[#0f766e]" />
+              <ArrowUpDown className="h-3 w-3 text-[#243B6B]" />
               <span>সাজান:</span>
             </span>
             <div className="inline-flex rounded-lg border border-gray-200 bg-gray-50 p-0.5 text-[11px]">
@@ -1306,7 +1306,7 @@ export default function HouseReportSection({
                 type="button"
                 onClick={() => setHouseSortBy('order')}
                 className={`px-2.5 py-1 rounded-md font-bold transition cursor-pointer ${
-                  houseSortBy === 'order' ? 'bg-[#0f766e] text-white shadow-2xs' : 'text-gray-600 hover:text-black'
+                  houseSortBy === 'order' ? 'bg-[#243B6B] text-white shadow-2xs' : 'text-gray-600 hover:text-black'
                 }`}
               >
                 ক্রম
@@ -1315,7 +1315,7 @@ export default function HouseReportSection({
                 type="button"
                 onClick={() => setHouseSortBy('amount')}
                 className={`px-2.5 py-1 rounded-md font-bold transition cursor-pointer ${
-                  houseSortBy === 'amount' ? 'bg-[#0f766e] text-white shadow-2xs' : 'text-gray-600 hover:text-black'
+                  houseSortBy === 'amount' ? 'bg-[#243B6B] text-white shadow-2xs' : 'text-gray-600 hover:text-black'
                 }`}
               >
                 সর্বোচ্চ আদায়
@@ -1324,7 +1324,7 @@ export default function HouseReportSection({
                 type="button"
                 onClick={() => setHouseSortBy('donors')}
                 className={`px-2.5 py-1 rounded-md font-bold transition cursor-pointer ${
-                  houseSortBy === 'donors' ? 'bg-[#0f766e] text-white shadow-2xs' : 'text-gray-600 hover:text-black'
+                  houseSortBy === 'donors' ? 'bg-[#243B6B] text-white shadow-2xs' : 'text-gray-600 hover:text-black'
                 }`}
               >
                 বেশি দাতা
@@ -1333,7 +1333,7 @@ export default function HouseReportSection({
                 type="button"
                 onClick={() => setHouseSortBy('name')}
                 className={`px-2.5 py-1 rounded-md font-bold transition cursor-pointer ${
-                  houseSortBy === 'name' ? 'bg-[#0f766e] text-white shadow-2xs' : 'text-gray-600 hover:text-black'
+                  houseSortBy === 'name' ? 'bg-[#243B6B] text-white shadow-2xs' : 'text-gray-600 hover:text-black'
                 }`}
               >
                 নাম (ক-হ)
@@ -1343,7 +1343,7 @@ export default function HouseReportSection({
         </div>
 
         {/* House Grid / Cards Menu */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2.5 max-h-[360px] overflow-y-auto p-1 border border-gray-100 rounded-xl bg-[#f8fafc]/50">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2.5 max-h-[360px] overflow-y-auto p-1 border border-gray-100 rounded-xl bg-[#F6F4EF]/50">
           {displayedHouses.map((houseName, idx) => {
             const isSelected = selectedHouse === houseName;
             const stats = houseStatsMap.get(houseName) || { donorsCount: 0, cashTotal: 0, itemsCount: 0 };
@@ -1355,8 +1355,8 @@ export default function HouseReportSection({
                 onClick={() => handleSelectHouse(houseName)}
                 className={`p-3 rounded-xl border-2 transition-all duration-200 cursor-pointer flex flex-col justify-between gap-2 shadow-2xs group ${
                   isSelected
-                    ? 'bg-emerald-50/90 border-[#0f766e] shadow-md ring-1 ring-[#0f766e]/30'
-                    : 'bg-white border-gray-200 hover:border-[#0f766e]/40 hover:bg-gray-50/80'
+                    ? 'bg-[#EDF1F8]/90 border-[#243B6B] shadow-md ring-1 ring-[#243B6B]/30'
+                    : 'bg-white border-gray-200 hover:border-[#243B6B]/40 hover:bg-gray-50/80'
                 }`}
               >
                 {/* House Name & Badges */}
@@ -1364,13 +1364,13 @@ export default function HouseReportSection({
                   <div className="flex items-center space-x-2">
                     <span
                       className={`w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-black shrink-0 ${
-                        isSelected ? 'bg-[#0f766e] text-white' : 'bg-gray-100 text-gray-700'
+                        isSelected ? 'bg-[#243B6B] text-white' : 'bg-gray-100 text-gray-700'
                       }`}
                     >
                       {toBanglaNum(serialNumber)}
                     </span>
                     <div>
-                      <h4 className="text-xs sm:text-sm font-black text-gray-900 group-hover:text-[#0f766e] transition-colors leading-tight">
+                      <h4 className="text-xs sm:text-sm font-black text-gray-900 group-hover:text-[#243B6B] transition-colors leading-tight">
                         {houseName}
                       </h4>
                       <span className="text-[10px] text-gray-500 font-bold">
@@ -1380,7 +1380,7 @@ export default function HouseReportSection({
                   </div>
 
                   {isSelected && (
-                    <span className="px-1.5 py-0.5 bg-[#0f766e] text-white text-[9px] font-black rounded flex items-center gap-0.5">
+                    <span className="px-1.5 py-0.5 bg-[#243B6B] text-white text-[9px] font-black rounded flex items-center gap-0.5">
                       <Check className="h-2.5 w-2.5" />
                       <span>সক্রিয়</span>
                     </span>
@@ -1389,7 +1389,7 @@ export default function HouseReportSection({
 
                 {/* Amount and Direct Actions */}
                 <div className="flex items-center justify-between gap-1 pt-2 border-t border-gray-100 text-xs">
-                  <span className="font-extrabold text-amber-700 bg-amber-50 px-2 py-0.5 rounded border border-amber-200 text-[11px]">
+                  <span className="font-extrabold text-[#825D1D] bg-[#FAF6EC] px-2 py-0.5 rounded border border-[#E6D5B0] text-[11px]">
                     ৳ {toBanglaNum(stats.cashTotal.toLocaleString('bn-BD'))}
                   </span>
 
@@ -1397,7 +1397,7 @@ export default function HouseReportSection({
                     <button
                       type="button"
                       onClick={(e) => handleQuickDownloadHousePDF(houseName, e)}
-                      className="p-1.5 bg-[#0f766e]/10 hover:bg-[#0f766e] text-[#0f766e] hover:text-white rounded-lg transition"
+                      className="p-1.5 bg-[#243B6B]/10 hover:bg-[#243B6B] text-[#243B6B] hover:text-white rounded-lg transition"
                       title={`"${houseName}" এর PDF ডাউনলোড করুন`}
                     >
                       <Download className="h-3.5 w-3.5" />
@@ -1421,11 +1421,11 @@ export default function HouseReportSection({
       {/* ========================================================================= */}
       {/* 2. CONTROLS BAR: Selected House, Layout Switcher, Print & Export */}
       {/* ========================================================================= */}
-      <div className="bg-white border border-[#cbd5e1] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+      <div className="bg-white border border-[#CFC9BC] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-3.5 items-center">
           {/* Main House Dropdown Selector with Previous / Next */}
           <div className="md:col-span-5">
-            <label className="block text-[#0f766e] text-[11px] font-black uppercase tracking-wider mb-1">
+            <label className="block text-[#243B6B] text-[11px] font-black uppercase tracking-wider mb-1">
               বর্তমানে নির্বাচিত বাড়ি:
             </label>
             <div className="flex items-center space-x-1">
@@ -1438,7 +1438,7 @@ export default function HouseReportSection({
                     setSelectedHouse(dynamicHouses[curIdx - 1]);
                   }
                 }}
-                className="p-2 bg-[#f8fafc] hover:bg-gray-100 border border-[#cbd5e1] rounded-xl text-gray-700 disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                className="p-2 bg-[#F6F4EF] hover:bg-gray-100 border border-[#CFC9BC] rounded-xl text-gray-700 disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                 title="পূর্ববর্তী বাড়ি"
               >
                 <ChevronLeft className="h-4 w-4" />
@@ -1449,7 +1449,7 @@ export default function HouseReportSection({
                   id="house-report-main-select"
                   value={selectedHouse}
                   onChange={(e) => setSelectedHouse(e.target.value)}
-                  className="w-full px-3 py-2 bg-[#f8fafc] border-2 border-[#cbd5e1] focus:border-[#0f766e] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition shadow-2xs"
+                  className="w-full px-3 py-2 bg-[#F6F4EF] border-2 border-[#CFC9BC] focus:border-[#243B6B] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition shadow-2xs"
                 >
                   {dynamicHouses.map((h, i) => {
                     const stats = houseStatsMap.get(h) || { donorsCount: 0, cashTotal: 0 };
@@ -1471,7 +1471,7 @@ export default function HouseReportSection({
                     setSelectedHouse(dynamicHouses[curIdx + 1]);
                   }
                 }}
-                className="p-2 bg-[#f8fafc] hover:bg-gray-100 border border-[#cbd5e1] rounded-xl text-gray-700 disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                className="p-2 bg-[#F6F4EF] hover:bg-gray-100 border border-[#CFC9BC] rounded-xl text-gray-700 disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                 title="পরবর্তী বাড়ি"
               >
                 <ChevronRight className="h-4 w-4" />
@@ -1481,17 +1481,17 @@ export default function HouseReportSection({
 
           {/* Layout Format: Single House vs Dual Houses per Page */}
           <div className="md:col-span-3">
-            <label className="block text-[#0f766e] text-[11px] font-black uppercase tracking-wider mb-1">
+            <label className="block text-[#243B6B] text-[11px] font-black uppercase tracking-wider mb-1">
               শিট প্রিন্ট ফরম্যাট:
             </label>
-            <div className="grid grid-cols-2 gap-1 bg-[#f1f5f9] p-1 rounded-xl border border-[#cbd5e1]">
+            <div className="grid grid-cols-2 gap-1 bg-[#EDE9E0] p-1 rounded-xl border border-[#CFC9BC]">
               <button
                 type="button"
                 onClick={() => setSheetLayout('single')}
                 className={`py-1.5 rounded-lg text-[10.5px] font-black transition cursor-pointer text-center ${
                   sheetLayout === 'single'
-                    ? 'bg-[#0f766e] text-white shadow-xs'
-                    : 'text-gray-600 hover:text-[#064e3b]'
+                    ? 'bg-[#243B6B] text-white shadow-xs'
+                    : 'text-gray-600 hover:text-[#17223B]'
                 }`}
               >
                 একক বাড়ি (২৪ রো)
@@ -1501,8 +1501,8 @@ export default function HouseReportSection({
                 onClick={() => setSheetLayout('dual')}
                 className={`py-1.5 rounded-lg text-[10.5px] font-black transition cursor-pointer text-center ${
                   sheetLayout === 'dual'
-                    ? 'bg-[#0f766e] text-white shadow-xs'
-                    : 'text-gray-600 hover:text-[#064e3b]'
+                    ? 'bg-[#243B6B] text-white shadow-xs'
+                    : 'text-gray-600 hover:text-[#17223B]'
                 }`}
               >
                 ১ পাতায় ২ বাড়ি
@@ -1513,13 +1513,13 @@ export default function HouseReportSection({
           {/* If dual mode: 2nd House selector */}
           {sheetLayout === 'dual' && (
             <div className="md:col-span-4">
-              <label className="block text-[#0f766e] text-[11px] font-black uppercase tracking-wider mb-1">
+              <label className="block text-[#243B6B] text-[11px] font-black uppercase tracking-wider mb-1">
                 ২য় বাড়ি নির্বাচন (একই পৃষ্ঠায়):
               </label>
               <select
                 value={secondHouseForDual}
                 onChange={(e) => setSecondHouseForDual(e.target.value)}
-                className="w-full px-3 py-2 bg-[#f8fafc] border-2 border-[#cbd5e1] focus:border-[#0f766e] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition"
+                className="w-full px-3 py-2 bg-[#F6F4EF] border-2 border-[#CFC9BC] focus:border-[#243B6B] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition"
               >
                 {dynamicHouses
                   .filter((h) => h !== selectedHouse)
@@ -1534,17 +1534,17 @@ export default function HouseReportSection({
         </div>
 
         {/* Selected House Quick Metrics & Action Buttons Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#e2e8f0]">
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#E4DFD4]">
           {/* Metrics */}
           <div className="flex items-center gap-2 text-xs font-bold text-gray-700 flex-wrap">
-            <span className="bg-emerald-50 text-[#064e3b] border border-emerald-200 px-2.5 py-1 rounded-lg">
-              নির্বাচিত বাড়ি: <span className="font-black text-[#0f766e]">{selectedHouse}</span>
+            <span className="bg-[#EDF1F8] text-[#17223B] border border-[#C9D4E8] px-2.5 py-1 rounded-lg">
+              নির্বাচিত বাড়ি: <span className="font-black text-[#243B6B]">{selectedHouse}</span>
             </span>
-            <span className="bg-emerald-50 text-[#064e3b] border border-emerald-200 px-2.5 py-1 rounded-lg">
-              দাতা: <span className="font-black text-[#0f766e]">{toBanglaNum(selectedHouseDonors.length)} জন</span>
+            <span className="bg-[#EDF1F8] text-[#17223B] border border-[#C9D4E8] px-2.5 py-1 rounded-lg">
+              দাতা: <span className="font-black text-[#243B6B]">{toBanglaNum(selectedHouseDonors.length)} জন</span>
             </span>
-            <span className="bg-amber-50 text-amber-900 border border-amber-200 px-2.5 py-1 rounded-lg">
-              আদায়: <span className="font-black text-amber-700">৳ {toBanglaNum(selectedHouseDonors.reduce((s, t) => s + (t.amount || 0), 0).toLocaleString('bn-BD'))}/-</span>
+            <span className="bg-[#FAF6EC] text-[#593C08] border border-[#E6D5B0] px-2.5 py-1 rounded-lg">
+              আদায়: <span className="font-black text-[#825D1D]">৳ {toBanglaNum(selectedHouseDonors.reduce((s, t) => s + (t.amount || 0), 0).toLocaleString('bn-BD'))}/-</span>
             </span>
           </div>
 
@@ -1555,7 +1555,7 @@ export default function HouseReportSection({
               type="button"
               onClick={handleDownloadSheetPDF}
               disabled={isExportingPdf}
-              className="px-3.5 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white text-xs font-bold rounded-xl shadow-xs transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
+              className="px-3.5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white text-xs font-bold rounded-xl shadow-xs transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
             >
               <Download className={`h-4 w-4 ${isExportingPdf ? 'animate-bounce' : ''}`} />
               <span>{isExportingPdf ? 'PDF তৈরি হচ্ছে...' : 'এই বাড়ির A4 PDF'}</span>
@@ -1566,7 +1566,7 @@ export default function HouseReportSection({
               type="button"
               onClick={handleDownloadSheetJPG}
               disabled={isExportingJpg}
-              className="px-3 py-2 bg-[#f8fafc] hover:bg-gray-100 text-gray-700 text-xs font-bold rounded-xl border border-[#cbd5e1] shadow-2xs transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
+              className="px-3 py-2 bg-[#F6F4EF] hover:bg-gray-100 text-gray-700 text-xs font-bold rounded-xl border border-[#CFC9BC] shadow-2xs transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
             >
               <ImageIcon className="h-4 w-4" />
               <span>{isExportingJpg ? 'JPG তৈরি হচ্ছে...' : 'JPG ছবি'}</span>
@@ -1589,9 +1589,9 @@ export default function HouseReportSection({
               id="house-report-print-sheet-direct-btn"
               type="button"
               onClick={handleDirectPrint}
-              className="px-3 py-2 bg-white hover:bg-[#f1f5f9] text-gray-800 text-xs font-bold rounded-xl border border-[#cbd5e1] shadow-2xs transition flex items-center space-x-1.5 cursor-pointer"
+              className="px-3 py-2 bg-white hover:bg-[#EDE9E0] text-gray-800 text-xs font-bold rounded-xl border border-[#CFC9BC] shadow-2xs transition flex items-center space-x-1.5 cursor-pointer"
             >
-              <Printer className="h-4 w-4 text-[#0f766e]" />
+              <Printer className="h-4 w-4 text-[#243B6B]" />
               <span>প্রিন্ট করুন</span>
             </button>
           </div>
@@ -1601,7 +1601,7 @@ export default function HouseReportSection({
       {/* ========================================================================= */}
       {/* 3. LIVE A4 COLLECTION SHEET / HOUSE REPORT DOCUMENT PREVIEW */}
       {/* ========================================================================= */}
-      <div className="bg-[#f1f5f9] p-2 sm:p-6 rounded-2xl border border-[#cbd5e1] shadow-inner flex justify-center overflow-x-auto">
+      <div className="bg-[#EDE9E0] p-2 sm:p-6 rounded-2xl border border-[#CFC9BC] shadow-inner flex justify-center overflow-x-auto">
         <div
           id="house-report-sheet-print-area"
           className={`text-black font-sans bg-white w-full max-w-[794px] ${sheetLayout === 'single' ? 'min-h-[1100px] justify-between p-3.5 sm:p-5' : 'min-h-0 justify-start p-4 sm:p-6'} border border-gray-900 shadow-xl rounded-sm flex flex-col`}
@@ -2035,18 +2035,18 @@ export default function HouseReportSection({
       {/* ================= DONOR REORDER & MOVE MODAL ================= */}
       {showDonorReorderModal && (
         <div className="fixed inset-0 z-[110] flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs overflow-y-auto">
-          <div className="bg-white rounded-2xl shadow-2xl max-w-xl w-full overflow-hidden border border-amber-200 flex flex-col max-h-[90vh]">
+          <div className="bg-white rounded-2xl shadow-2xl max-w-xl w-full overflow-hidden border border-[#E6D5B0] flex flex-col max-h-[90vh]">
             {/* Header */}
-            <div className="bg-gradient-to-r from-[#064e3b] via-[#0f766e] to-[#064e3b] text-white px-5 py-4 flex items-center justify-between shadow-xs">
+            <div className="bg-gradient-to-r from-[#10192B] via-[#18243E] to-[#17223B] text-white px-5 py-4 flex items-center justify-between shadow-xs">
               <div className="flex items-center space-x-2.5">
                 <div className="p-2 bg-white/15 backdrop-blur-xs rounded-xl border border-white/20">
-                  <ArrowUpDown className="h-5 w-5 text-amber-300" />
+                  <ArrowUpDown className="h-5 w-5 text-[#E2C27D]" />
                 </div>
                 <div>
                   <h3 className="text-base font-black leading-tight">
                     চাঁদাদাতার ক্রম পরিবর্তন (উপরে / নিচে মুভ)
                   </h3>
-                  <p className="text-[11px] text-emerald-100 font-light mt-0.5">
+                  <p className="text-[11px] text-[#E6ECF6] font-light mt-0.5">
                     প্রিন্ট ও কালেকশন শিটের আগে দাতার নামের ক্রম সাজান
                   </p>
                 </div>
@@ -2064,12 +2064,12 @@ export default function HouseReportSection({
             {/* Target House Switcher */}
             <div className="p-3 bg-gray-50 border-b border-gray-200 flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center space-x-2">
-                <Home className="h-4 w-4 text-[#0f766e]" />
+                <Home className="h-4 w-4 text-[#243B6B]" />
                 <span className="text-xs font-bold text-gray-700">বাড়ি নির্বাচন:</span>
                 <select
                   value={donorReorderTargetHouse || selectedHouse}
                   onChange={(e) => setDonorReorderTargetHouse(e.target.value)}
-                  className="bg-white border border-gray-300 rounded-lg px-2.5 py-1 text-xs font-black text-[#064e3b] focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                  className="bg-white border border-gray-300 rounded-lg px-2.5 py-1 text-xs font-black text-[#17223B] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                 >
                   {dynamicHouses.map((h) => (
                     <option key={h} value={h}>
@@ -2089,7 +2089,7 @@ export default function HouseReportSection({
             </div>
 
             {/* Instruction Tip */}
-            <div className="px-4 py-2 bg-amber-50/80 border-b border-amber-200 text-xs text-amber-900 flex items-center justify-between">
+            <div className="px-4 py-2 bg-[#FAF6EC]/80 border-b border-[#E6D5B0] text-xs text-[#593C08] flex items-center justify-between">
               <div className="flex items-center space-x-1.5">
                 <span className="font-bold">💡 টিপস:</span>
                 <span>⬆ বা ⬇ বাটনে ক্লিক করে দাতার নাম উপরে বা নিচে নামান। এই ক্রমেই কালেকশন শিট প্রিন্ট ও ডাউনলোড হবে।</span>
@@ -2120,10 +2120,10 @@ export default function HouseReportSection({
                   return (
                     <div
                       key={donor.id}
-                      className="pt-2 pb-2 first:pt-0 flex items-center justify-between gap-2 hover:bg-emerald-50/30 px-2 rounded-xl transition"
+                      className="pt-2 pb-2 first:pt-0 flex items-center justify-between gap-2 hover:bg-[#EDF1F8]/30 px-2 rounded-xl transition"
                     >
                       <div className="flex items-center space-x-2.5 min-w-0">
-                        <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#0f766e] text-white text-xs font-black shrink-0 shadow-2xs">
+                        <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#243B6B] text-white text-xs font-black shrink-0 shadow-2xs">
                           {toBanglaNum(index + 1)}
                         </span>
                         <div className="min-w-0">
@@ -2132,11 +2132,11 @@ export default function HouseReportSection({
                           </span>
                           <div className="flex items-center space-x-2 text-[10px] text-gray-500 font-medium">
                             {donor.donationType === 'item' || donor.itemName ? (
-                              <span className="text-amber-800 font-bold bg-amber-50 px-1 rounded">
+                              <span className="text-[#704D0D] font-bold bg-[#FAF6EC] px-1 rounded">
                                 📦 {donor.itemName}
                               </span>
                             ) : (
-                              <span className="text-[#0f766e] font-black">
+                              <span className="text-[#243B6B] font-black">
                                 ৳ {toBanglaNum(donor.amount.toLocaleString('bn-BD'))}
                               </span>
                             )}
@@ -2154,7 +2154,7 @@ export default function HouseReportSection({
                           type="button"
                           disabled={isFirst}
                           onClick={() => handleMoveDonorToExtreme(donor.id, 'top', currentHouse)}
-                          className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                          className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                           title="একদম শীর্ষে নিয়ে যান"
                         >
                           <ArrowUp className="h-3 w-3" />
@@ -2166,7 +2166,7 @@ export default function HouseReportSection({
                           type="button"
                           disabled={isFirst}
                           onClick={() => handleMoveDonor(donor.id, 'up', currentHouse)}
-                          className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
+                          className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
                           title="১ ধাপ উপরে তুলুন"
                         >
                           <ChevronUp className="h-4 w-4" />
@@ -2177,7 +2177,7 @@ export default function HouseReportSection({
                           type="button"
                           disabled={isLast}
                           onClick={() => handleMoveDonor(donor.id, 'down', currentHouse)}
-                          className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
+                          className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
                           title="১ ধাপ নিচে নামান"
                         >
                           <ChevronDown className="h-4 w-4" />
@@ -2188,7 +2188,7 @@ export default function HouseReportSection({
                           type="button"
                           disabled={isLast}
                           onClick={() => handleMoveDonorToExtreme(donor.id, 'bottom', currentHouse)}
-                          className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                          className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                           title="একদম নিচে নিয়ে যান"
                         >
                           <ArrowDown className="h-3 w-3" />
@@ -2215,7 +2215,7 @@ export default function HouseReportSection({
               <button
                 type="button"
                 onClick={() => setShowDonorReorderModal(false)}
-                className="px-5 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
+                className="px-5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
               >
                 <Check className="h-4 w-4" />
                 <span>সম্পন্ন / শিট দেখুন</span>

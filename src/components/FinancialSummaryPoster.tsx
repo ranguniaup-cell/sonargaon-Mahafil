@@ -185,7 +185,7 @@ export default function FinancialSummaryPoster({
       width: 256,
       margin: 1,
       color: {
-        dark: '#064e3b',
+        dark: '#17223B',
         light: '#ffffff'
       }
     })
@@ -535,18 +535,18 @@ export default function FinancialSummaryPoster({
   return (
     <div className="space-y-6">
       {/* Top Action & Control Header */}
-      <div className="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 shadow-xs">
+      <div className="bg-white border border-[#E4DFD4] rounded-2xl p-4 sm:p-5 shadow-xs">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div>
             <div className="flex items-center space-x-2">
-              <span className="p-2 bg-emerald-100 text-[#064e3b] rounded-xl">
+              <span className="p-2 bg-[#E6ECF6] text-[#17223B] rounded-xl">
                 <FileSpreadsheet className="w-5 h-5" />
               </span>
               <div>
-                <h2 className="text-lg sm:text-xl font-black text-slate-900">
+                <h2 className="text-lg sm:text-xl font-black text-[#17223B]">
                   হিসাবের সার সংক্ষেপ (পোস্টার ডিজাইন ও জেপিজি ছবি)
                 </h2>
-                <p className="text-xs sm:text-sm text-slate-600">
+                <p className="text-xs sm:text-sm text-[#4A524D]">
                   আদর্শ পোস্টার ডিজাইনে এই অ্যাপের বাস্তব হিসাবসমূহ প্রস্তুত ও ডাউনলোড করুন
                 </p>
               </div>
@@ -554,8 +554,8 @@ export default function FinancialSummaryPoster({
 
             {/* Year Selector Pills */}
             <div className="flex flex-wrap items-center gap-2 mt-3 pt-3 border-t border-slate-100">
-              <span className="text-xs font-bold text-slate-700 mr-1 flex items-center gap-1">
-                <Calendar className="w-3.5 h-3.5 text-emerald-700" />
+              <span className="text-xs font-bold text-[#2F343D] mr-1 flex items-center gap-1">
+                <Calendar className="w-3.5 h-3.5 text-[#243B6B]" />
                 হিসাবের বছর:
               </span>
               {availableYears.map((yr) => {
@@ -568,15 +568,15 @@ export default function FinancialSummaryPoster({
                     onClick={() => handleYearSelect(yr.toString())}
                     className={`px-3 py-1 text-xs font-bold rounded-lg transition-all flex items-center space-x-1.5 ${
                       isSelected
-                        ? 'bg-[#064e3b] text-white shadow-xs scale-102'
-                        : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                        ? 'bg-[#17223B] text-white shadow-xs scale-102'
+                        : 'bg-[#EDE9E0] text-[#2F343D] hover:bg-slate-200'
                     }`}
                   >
                     <span>{toBanglaNum(yr)} সাল</span>
                     {count > 0 && (
                       <span
                         className={`text-[10px] px-1.5 py-0.2 rounded-full ${
-                          isSelected ? 'bg-emerald-800 text-emerald-100' : 'bg-slate-200 text-slate-600'
+                          isSelected ? 'bg-[#1E2F54] text-[#E6ECF6]' : 'bg-slate-200 text-[#4A524D]'
                         }`}
                       >
                         {toBanglaNum(count)} টি
@@ -590,8 +590,8 @@ export default function FinancialSummaryPoster({
                 onClick={() => handleYearSelect('all')}
                 className={`px-3 py-1 text-xs font-bold rounded-lg transition-all ${
                   currentYear === 'all'
-                    ? 'bg-[#064e3b] text-white shadow-xs'
-                    : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                    ? 'bg-[#17223B] text-white shadow-xs'
+                    : 'bg-[#EDE9E0] text-[#2F343D] hover:bg-slate-200'
                 }`}
               >
                 সব বছর
@@ -602,12 +602,12 @@ export default function FinancialSummaryPoster({
                 onClick={() => setExcludeHouseCollections(!excludeHouseCollections)}
                 className={`px-2.5 py-1 text-xs font-bold rounded-lg transition-all border flex items-center space-x-1.5 cursor-pointer ${
                   excludeHouseCollections
-                    ? 'bg-emerald-50 text-emerald-900 border-emerald-300'
-                    : 'bg-amber-50 text-amber-900 border-amber-300'
+                    ? 'bg-[#EDF1F8] text-[#10192B] border-[#AEBED9]'
+                    : 'bg-[#FAF6EC] text-[#593C08] border-[#D8BE84]'
                 }`}
                 title="বাড়ি ভিত্তিক ব্যক্তিদের চাঁদা পোস্টারে অন্তর্ভুক্ত বা বাদ দিন"
               >
-                <span className={`w-2 h-2 rounded-full ${excludeHouseCollections ? 'bg-emerald-600' : 'bg-amber-500'}`}></span>
+                <span className={`w-2 h-2 rounded-full ${excludeHouseCollections ? 'bg-[#243B6B]' : 'bg-amber-500'}`}></span>
                 <span>{excludeHouseCollections ? 'বাড়ি চাঁদা বাদ দেওয়া' : 'বাড়ি চাঁদা সহ'}</span>
               </button>
             </div>
@@ -618,9 +618,9 @@ export default function FinancialSummaryPoster({
             <button
               type="button"
               onClick={() => setShowConfigPanel(!showConfigPanel)}
-              className="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-xl text-xs font-bold flex items-center space-x-1.5 transition-colors"
+              className="px-3.5 py-2 bg-[#EDE9E0] hover:bg-slate-200 text-[#1A2420] rounded-xl text-xs font-bold flex items-center space-x-1.5 transition-colors"
             >
-              <Sliders className="w-4 h-4 text-slate-600" />
+              <Sliders className="w-4 h-4 text-[#4A524D]" />
               <span>{showConfigPanel ? 'সেটিংস বন্ধ করুন' : 'তথ্য ও অপশন পরিবর্তন'}</span>
               {showConfigPanel ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
             </button>
@@ -628,9 +628,9 @@ export default function FinancialSummaryPoster({
             <button
               type="button"
               onClick={handlePrint}
-              className="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 rounded-xl text-xs font-bold flex items-center space-x-1.5 transition-colors"
+              className="px-3.5 py-2 bg-[#EDE9E0] hover:bg-slate-200 text-[#1A2420] rounded-xl text-xs font-bold flex items-center space-x-1.5 transition-colors"
             >
-              <Printer className="w-4 h-4 text-slate-600" />
+              <Printer className="w-4 h-4 text-[#4A524D]" />
               <span>প্রিন্ট</span>
             </button>
 
@@ -638,7 +638,7 @@ export default function FinancialSummaryPoster({
               type="button"
               onClick={handleDownloadJpg}
               disabled={isExportingJpg}
-              className="px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl text-xs font-black shadow-xs flex items-center space-x-2 transition-all disabled:opacity-50"
+              className="px-4 py-2 bg-[#243B6B] hover:bg-[#1E2F54] text-white rounded-xl text-xs font-black shadow-xs flex items-center space-x-2 transition-all disabled:opacity-50"
             >
               {isExportingJpg ? (
                 <>
@@ -657,15 +657,15 @@ export default function FinancialSummaryPoster({
 
         {/* Success Alert Message */}
         {exportSuccessMsg && (
-          <div className="mt-3 p-3 bg-emerald-50 border border-emerald-200 rounded-xl flex items-center space-x-2 text-xs font-bold text-emerald-800">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+          <div className="mt-3 p-3 bg-[#EDF1F8] border border-[#C9D4E8] rounded-xl flex items-center space-x-2 text-xs font-bold text-[#17223B]">
+            <CheckCircle2 className="w-4 h-4 text-[#243B6B] shrink-0" />
             <span>{exportSuccessMsg}</span>
           </div>
         )}
 
         {/* Informational banner if selected year has 0 transactions */}
         {yearTransactions.length === 0 && (
-          <div className="mt-3 p-3 bg-amber-50 border border-amber-200 rounded-xl flex items-center justify-between text-xs font-bold text-amber-900">
+          <div className="mt-3 p-3 bg-[#FAF6EC] border border-[#E6D5B0] rounded-xl flex items-center justify-between text-xs font-bold text-[#593C08]">
             <div className="flex items-center space-x-2">
               <AlertCircle className="w-4 h-4 text-amber-600 shrink-0" />
               <span>
@@ -684,10 +684,10 @@ export default function FinancialSummaryPoster({
 
         {/* Config / Customization Panel */}
         {showConfigPanel && (
-          <div className="mt-4 pt-4 border-t border-slate-200 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 bg-slate-50/80 p-4 rounded-xl">
+          <div className="mt-4 pt-4 border-t border-[#E4DFD4] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 bg-[#F6F4EF]/80 p-4 rounded-xl">
             {/* Poster Date */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-700 mb-1">
+              <label className="block text-[11px] font-bold text-[#2F343D] mb-1">
                 📅 পোস্টারের তারিখ (ডাইনামিক):
               </label>
               <div className="flex items-center space-x-1.5">
@@ -696,75 +696,75 @@ export default function FinancialSummaryPoster({
                   value={posterDate}
                   onChange={(e) => setPosterDate(e.target.value)}
                   placeholder={getTodayBanglaDate()}
-                  className="w-full px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-emerald-700"
+                  className="w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-bold text-[#1A2420] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                 />
                 <button
                   type="button"
                   onClick={() => setPosterDate(getTodayBanglaDate())}
-                  className="text-[10px] text-emerald-800 hover:underline font-bold whitespace-nowrap px-2 py-1.5 bg-white border border-slate-300 rounded-lg"
+                  className="text-[10px] text-[#17223B] hover:underline font-bold whitespace-nowrap px-2 py-1.5 bg-white border border-[#CFC9BC] rounded-lg"
                   title="বর্তমান দিনের তারিখ সেট করুন"
                 >
                   আজকের তারিখ
                 </button>
               </div>
-              <p className="text-[10px] text-slate-500 mt-0.5">
+              <p className="text-[10px] text-[#646873] mt-0.5">
                 * স্বয়ংক্রিয়ভাবে প্রতিদিনের বর্তমান তারিখ দেখানো হয়।
               </p>
             </div>
 
             {/* Committee / Org Name */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-700 mb-1">
+              <label className="block text-[11px] font-bold text-[#2F343D] mb-1">
                 🏛️ পরিচালনা কমিটি / প্রতিষ্ঠানের নাম:
               </label>
               <input
                 type="text"
                 value={organizationName}
                 onChange={(e) => setOrganizationName(e.target.value)}
-                className="w-full px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-emerald-700"
+                className="w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-bold text-[#1A2420] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
               />
             </div>
 
             {/* Address */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-700 mb-1">
+              <label className="block text-[11px] font-bold text-[#2F343D] mb-1">
                 📍 ঠিকানা (অ্যাপের অভ্যন্তরীণ):
               </label>
               <input
                 type="text"
                 value={posterLocation}
                 onChange={(e) => setPosterLocation(e.target.value)}
-                className="w-full px-2.5 py-1.5 bg-white border border-slate-300 rounded-lg text-xs font-bold text-slate-800 focus:outline-none focus:ring-1 focus:ring-emerald-700"
+                className="w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-bold text-[#1A2420] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
               />
             </div>
 
             {/* Header Branding (Logo & QR) */}
-            <div className="p-2.5 bg-emerald-50/60 rounded-xl border border-emerald-200">
-              <label className="block text-[11px] font-bold text-emerald-950 mb-1.5">
+            <div className="p-2.5 bg-[#EDF1F8]/60 rounded-xl border border-[#C9D4E8]">
+              <label className="block text-[11px] font-bold text-[#10192B] mb-1.5">
                 🏷️ হেডিংয়ের দুই পাশের উপাদান (লোগো ও কিউআর কোড):
               </label>
               <div className="grid grid-cols-2 gap-2 mb-2">
-                <label className="flex items-center space-x-1.5 text-xs font-semibold text-slate-800 cursor-pointer">
+                <label className="flex items-center space-x-1.5 text-xs font-semibold text-[#1A2420] cursor-pointer">
                   <input
                     type="checkbox"
                     checked={showLogoInPoster}
                     onChange={(e) => setShowLogoInPoster(e.target.checked)}
-                    className="w-4 h-4 rounded text-emerald-700 focus:ring-emerald-600"
+                    className="w-4 h-4 rounded text-[#243B6B] focus:ring-[#243B6B]"
                   />
                   <span>বাম পাশে লোগো</span>
                 </label>
-                <label className="flex items-center space-x-1.5 text-xs font-semibold text-slate-800 cursor-pointer">
+                <label className="flex items-center space-x-1.5 text-xs font-semibold text-[#1A2420] cursor-pointer">
                   <input
                     type="checkbox"
                     checked={showQrInPoster}
                     onChange={(e) => setShowQrInPoster(e.target.checked)}
-                    className="w-4 h-4 rounded text-emerald-700 focus:ring-emerald-600"
+                    className="w-4 h-4 rounded text-[#243B6B] focus:ring-[#243B6B]"
                   />
                   <span>ডান পাশে কিউআর</span>
                 </label>
               </div>
               <div>
-                <label className="block text-[10px] font-bold text-slate-600 mb-0.5">
+                <label className="block text-[10px] font-bold text-[#4A524D] mb-0.5">
                   কিউআর কোডের লিংক (URL):
                 </label>
                 <div className="flex items-center space-x-1">
@@ -773,12 +773,12 @@ export default function FinancialSummaryPoster({
                     value={qrCodeLink}
                     onChange={(e) => setQrCodeLink(e.target.value)}
                     placeholder="https://..."
-                    className="flex-1 px-2 py-1 bg-white border border-slate-300 rounded text-[11px] font-mono text-slate-800 focus:outline-none focus:ring-1 focus:ring-emerald-700"
+                    className="flex-1 px-2 py-1 bg-white border border-[#CFC9BC] rounded text-[11px] font-mono text-[#1A2420] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                   />
                   <button
                     type="button"
                     onClick={() => setQrCodeLink(defaultAppUrl)}
-                    className="px-2 py-1 text-[10px] font-bold bg-white hover:bg-slate-100 text-emerald-800 border border-slate-300 rounded whitespace-nowrap"
+                    className="px-2 py-1 text-[10px] font-bold bg-white hover:bg-[#EDE9E0] text-[#17223B] border border-[#CFC9BC] rounded whitespace-nowrap"
                   >
                     ডিফল্ট
                   </button>
@@ -788,7 +788,7 @@ export default function FinancialSummaryPoster({
 
             {/* Previous Year Balance */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-700 mb-1">
+              <label className="block text-[11px] font-bold text-[#2F343D] mb-1">
                 💰 বিগত সালের জমা (হাতে নগদ):
               </label>
               <div className="flex items-center space-x-1.5 mb-1.5">
@@ -797,29 +797,29 @@ export default function FinancialSummaryPoster({
                   value={previousYearLabel}
                   onChange={(e) => setPreviousYearLabel(e.target.value)}
                   placeholder="বিগত বছর ২০২৫ সালের হাতে নগদ"
-                  className="w-1/2 px-2 py-1.5 bg-white border border-slate-300 rounded-lg text-xs font-bold"
+                  className="w-1/2 px-2 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-bold"
                 />
                 <input
                   type="number"
                   value={previousYearBalance}
                   onChange={(e) => setPreviousYearBalance(Number(e.target.value) || 0)}
-                  className="w-1/2 px-2 py-1.5 bg-white border border-slate-300 rounded-lg text-xs font-bold text-[#064e3b]"
+                  className="w-1/2 px-2 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-bold text-[#17223B]"
                 />
               </div>
               {/* Quick shortcut chips */}
               <div className="flex flex-wrap items-center gap-1 text-[10px]">
-                <span className="text-slate-500 font-bold">দ্রুত নির্বাচন:</span>
+                <span className="text-[#646873] font-bold">দ্রুত নির্বাচন:</span>
                 <button
                   type="button"
                   onClick={() => setPreviousYearLabel('বিগত বছর ২০২৫ সালের হাতে নগদ')}
-                  className="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded border border-slate-300 font-semibold"
+                  className="px-1.5 py-0.5 bg-[#EDE9E0] hover:bg-slate-200 text-[#2F343D] rounded border border-[#CFC9BC] font-semibold"
                 >
                   ২০২৫ সালের হাতে নগদ
                 </button>
                 <button
                   type="button"
                   onClick={() => setPreviousYearLabel('বিগত বছর ১০১৫ সালের হাতে নগদ')}
-                  className="px-1.5 py-0.5 bg-amber-50 hover:bg-amber-100 text-amber-800 rounded border border-amber-300 font-semibold"
+                  className="px-1.5 py-0.5 bg-[#FAF6EC] hover:bg-amber-100 text-[#704D0D] rounded border border-[#D8BE84] font-semibold"
                   title="ব্যবহারকারীর চাহিদা অনুযায়ী ১০১৫ সালের হাতে নগদ"
                 >
                   ১০১৫ সালের হাতে নগদ
@@ -827,7 +827,7 @@ export default function FinancialSummaryPoster({
                 <button
                   type="button"
                   onClick={() => setPreviousYearLabel('বিগত সালের অবশিষ্ট জমা')}
-                  className="px-1.5 py-0.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded border border-slate-300 font-semibold"
+                  className="px-1.5 py-0.5 bg-[#EDE9E0] hover:bg-slate-200 text-[#2F343D] rounded border border-[#CFC9BC] font-semibold"
                 >
                   বিগত সালের অবশিষ্ট জমা
                 </button>
@@ -836,7 +836,7 @@ export default function FinancialSummaryPoster({
 
             {/* Expense Display Mode */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-700 mb-1">
+              <label className="block text-[11px] font-bold text-[#2F343D] mb-1">
                 📋 ব্যয়ের টেবিল প্রদর্শন পদ্ধতি:
               </label>
               <div className="flex flex-wrap items-center gap-2">
@@ -846,7 +846,7 @@ export default function FinancialSummaryPoster({
                   className={`px-2.5 py-1.5 text-xs font-bold rounded-lg border transition-all ${
                     expenseDisplayMode === 'itemized'
                       ? 'bg-red-700 text-white border-red-700'
-                      : 'bg-white text-slate-700 border-slate-300'
+                      : 'bg-white text-[#2F343D] border-[#CFC9BC]'
                   }`}
                 >
                   আইটেমভিত্তিক ({toBanglaNum(rawExpenses.length)}টি)
@@ -857,7 +857,7 @@ export default function FinancialSummaryPoster({
                   className={`px-2.5 py-1.5 text-xs font-bold rounded-lg border transition-all ${
                     expenseDisplayMode === 'category'
                       ? 'bg-red-700 text-white border-red-700'
-                      : 'bg-white text-slate-700 border-slate-300'
+                      : 'bg-white text-[#2F343D] border-[#CFC9BC]'
                   }`}
                 >
                   খাতভিত্তিক সারসংক্ষেপ
@@ -865,14 +865,14 @@ export default function FinancialSummaryPoster({
                 <button
                   type="button"
                   onClick={() => setExpenseOrder(expenseOrder === 'fifo' ? 'lifo' : 'fifo')}
-                  className="px-2.5 py-1 text-xs font-bold rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 flex items-center space-x-1"
+                  className="px-2.5 py-1 text-xs font-bold rounded-lg border border-[#CFC9BC] bg-white hover:bg-[#EDE9E0] text-[#2F343D] flex items-center space-x-1"
                   title="ব্যয়ের ক্রম পরিবর্তন করুন"
                 >
                   <RefreshCw className="w-3 h-3 text-red-600" />
                   <span>ক্রম: {expenseOrder === 'fifo' ? '১নং থেকে শুরু (ডিফল্ট)' : 'বিপরীত'}</span>
                 </button>
               </div>
-              <label className="flex items-center space-x-1.5 text-xs font-bold text-slate-700 mt-2 cursor-pointer">
+              <label className="flex items-center space-x-1.5 text-xs font-bold text-[#2F343D] mt-2 cursor-pointer">
                 <input
                   type="checkbox"
                   checked={padExpensesTo15}
@@ -885,7 +885,7 @@ export default function FinancialSummaryPoster({
 
             {/* Income Display Mode */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-700 mb-1">
+              <label className="block text-[11px] font-bold text-[#2F343D] mb-1">
                 💰 আয়ের টেবিল প্রদর্শন পদ্ধতি:
               </label>
               <div className="flex flex-wrap items-center gap-1.5 mb-1.5">
@@ -894,8 +894,8 @@ export default function FinancialSummaryPoster({
                   onClick={() => setIncomeDisplayMode('items')}
                   className={`px-2.5 py-1.5 text-xs font-bold rounded-lg border transition-all ${
                     incomeDisplayMode === 'items'
-                      ? 'bg-[#064e3b] text-white border-[#064e3b]'
-                      : 'bg-white text-slate-700 border-slate-300'
+                      ? 'bg-[#17223B] text-white border-[#17223B]'
+                      : 'bg-white text-[#2F343D] border-[#CFC9BC]'
                   }`}
                 >
                   সকল দফা ({toBanglaNum(rawIncomes.length)}টি - ডিফল্ট)
@@ -905,8 +905,8 @@ export default function FinancialSummaryPoster({
                   onClick={() => setIncomeDisplayMode('receipt')}
                   className={`px-2.5 py-1.5 text-xs font-bold rounded-lg border transition-all ${
                     incomeDisplayMode === 'receipt'
-                      ? 'bg-[#064e3b] text-white border-[#064e3b]'
-                      : 'bg-white text-slate-700 border-slate-300'
+                      ? 'bg-[#17223B] text-white border-[#17223B]'
+                      : 'bg-white text-[#2F343D] border-[#CFC9BC]'
                   }`}
                 >
                   রশিদ মূলে একীভূত
@@ -916,8 +916,8 @@ export default function FinancialSummaryPoster({
                   onClick={() => setIncomeDisplayMode('category')}
                   className={`px-2.5 py-1.5 text-xs font-bold rounded-lg border transition-all ${
                     incomeDisplayMode === 'category'
-                      ? 'bg-[#064e3b] text-white border-[#064e3b]'
-                      : 'bg-white text-slate-700 border-slate-300'
+                      ? 'bg-[#17223B] text-white border-[#17223B]'
+                      : 'bg-white text-[#2F343D] border-[#CFC9BC]'
                   }`}
                 >
                   খাতভিত্তিক
@@ -927,8 +927,8 @@ export default function FinancialSummaryPoster({
                   onClick={() => setIncomeDisplayMode('slabs')}
                   className={`px-2.5 py-1.5 text-xs font-bold rounded-lg border transition-all ${
                     incomeDisplayMode === 'slabs'
-                      ? 'bg-[#064e3b] text-white border-[#064e3b]'
-                      : 'bg-white text-slate-700 border-slate-300'
+                      ? 'bg-[#17223B] text-white border-[#17223B]'
+                      : 'bg-white text-[#2F343D] border-[#CFC9BC]'
                   }`}
                 >
                   স্ল্যাবভিত্তিক
@@ -936,10 +936,10 @@ export default function FinancialSummaryPoster({
                 <button
                   type="button"
                   onClick={() => setIncomeOrder(incomeOrder === 'fifo' ? 'lifo' : 'fifo')}
-                  className="px-2.5 py-1 text-xs font-bold rounded-lg border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 flex items-center space-x-1"
+                  className="px-2.5 py-1 text-xs font-bold rounded-lg border border-[#CFC9BC] bg-white hover:bg-[#EDE9E0] text-[#2F343D] flex items-center space-x-1"
                   title="আয়ের ক্রম পরিবর্তন করুন"
                 >
-                  <RefreshCw className="w-3 h-3 text-emerald-700" />
+                  <RefreshCw className="w-3 h-3 text-[#243B6B]" />
                   <span>ক্রম: {incomeOrder === 'fifo' ? '১নং থেকে শুরু' : 'বিপরীত'}</span>
                 </button>
               </div>
@@ -950,7 +950,7 @@ export default function FinancialSummaryPoster({
                     value={receiptDonationLabel}
                     onChange={(e) => setReceiptDonationLabel(e.target.value)}
                     placeholder="রশিদ মূলে চাঁদা আদায়"
-                    className="w-full px-2 py-1 bg-white border border-slate-300 rounded text-xs font-bold text-[#064e3b]"
+                    className="w-full px-2 py-1 bg-white border border-[#CFC9BC] rounded text-xs font-bold text-[#17223B]"
                   />
                 </div>
               )}
@@ -958,16 +958,16 @@ export default function FinancialSummaryPoster({
 
             {/* Denotation Settings */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-700 mb-1">
+              <label className="block text-[11px] font-bold text-[#2F343D] mb-1">
                 📌 হিসাবের ডেনোটেশন (বিশেষ দ্রষ্টব্য):
               </label>
               <div className="space-y-1.5">
-                <label className="flex items-center space-x-2 text-xs font-bold text-slate-800">
+                <label className="flex items-center space-x-2 text-xs font-bold text-[#1A2420]">
                   <input
                     type="checkbox"
                     checked={showDenotation}
                     onChange={(e) => setShowDenotation(e.target.checked)}
-                    className="rounded text-emerald-700 focus:ring-emerald-700 w-4 h-4"
+                    className="rounded text-[#243B6B] focus:ring-[#243B6B] w-4 h-4"
                   />
                   <span>পোস্টারে ডেনোটেশন বক্স প্রদর্শন করুন</span>
                 </label>
@@ -977,7 +977,7 @@ export default function FinancialSummaryPoster({
                     value={customDenoteNote}
                     onChange={(e) => setCustomDenoteNote(e.target.value)}
                     placeholder="অতিরিক্ত বিশেষ নোট (ঐচ্ছিক, যেমন কোনো মন্তব্য)..."
-                    className="w-full px-2 py-1 bg-white border border-slate-300 rounded text-xs"
+                    className="w-full px-2 py-1 bg-white border border-[#CFC9BC] rounded text-xs"
                   />
                 )}
               </div>
@@ -985,16 +985,16 @@ export default function FinancialSummaryPoster({
 
             {/* Account Preparers Signature Settings */}
             <div className="md:col-span-2">
-              <label className="block text-[11px] font-bold text-slate-700 mb-1">
+              <label className="block text-[11px] font-bold text-[#2F343D] mb-1">
                 ✍️ হিসাব প্রস্তুতকারীগণের নাম ও স্বাক্ষর:
               </label>
               <div className="space-y-1.5">
-                <label className="flex items-center space-x-2 text-xs font-bold text-slate-800">
+                <label className="flex items-center space-x-2 text-xs font-bold text-[#1A2420]">
                   <input
                     type="checkbox"
                     checked={showPreparers}
                     onChange={(e) => setShowPreparers(e.target.checked)}
-                    className="rounded text-emerald-700 focus:ring-emerald-700 w-4 h-4"
+                    className="rounded text-[#243B6B] focus:ring-[#243B6B] w-4 h-4"
                   />
                   <span>হিসাব প্রস্তুতকারীগণের স্বাক্ষর ব্লক প্রদর্শন করুন</span>
                 </label>
@@ -1002,7 +1002,7 @@ export default function FinancialSummaryPoster({
                   <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2 pt-1">
                     {preparerNames.map((pName, idx) => (
                       <div key={idx} className="flex items-center space-x-1">
-                        <span className="text-xs font-bold text-slate-500 w-5">{toBanglaNum(idx + 1)}।</span>
+                        <span className="text-xs font-bold text-[#646873] w-5">{toBanglaNum(idx + 1)}।</span>
                         <input
                           type="text"
                           value={pName}
@@ -1012,7 +1012,7 @@ export default function FinancialSummaryPoster({
                             setPreparerNames(newNames);
                           }}
                           placeholder={`প্রস্তুতকারী #${idx + 1}`}
-                          className="flex-1 px-2 py-1 bg-white border border-slate-300 rounded text-xs font-semibold"
+                          className="flex-1 px-2 py-1 bg-white border border-[#CFC9BC] rounded text-xs font-semibold"
                         />
                       </div>
                     ))}
@@ -1035,25 +1035,25 @@ export default function FinancialSummaryPoster({
         <div
           ref={posterRef}
           id="financial-summary-poster-element"
-          className="bg-white text-slate-900 w-full max-w-[850px] shadow-2xl rounded-none p-3.5 sm:p-5 relative select-none font-sans"
+          className="bg-white text-[#17223B] w-full max-w-[850px] shadow-2xl rounded-none p-3.5 sm:p-5 relative select-none font-sans"
           style={{
             fontFamily: "'Hind Siliguri', 'Noto Sans Bengali', system-ui, sans-serif",
             backgroundColor: '#ffffff',
-            border: '6px solid #064e3b'
+            border: '6px solid #17223B'
           }}
         >
           {/* Inner Golden Line Border */}
           <div 
             className="p-3 sm:p-4 relative"
             style={{
-              border: '1.5px solid #b45309',
+              border: '1.5px solid #825D1D',
               backgroundColor: '#ffffff'
             }}
           >
             {/* Top Header Area with Logo on Left, Heading Info in Center, App QR on Right */}
             <div 
               className="relative pb-3 mb-3"
-              style={{ borderBottom: '2px solid #064e3b' }}
+              style={{ borderBottom: '2px solid #17223B' }}
             >
               <div className="flex items-center justify-between gap-2 sm:gap-4">
                 
@@ -1062,7 +1062,7 @@ export default function FinancialSummaryPoster({
                   <div className="shrink-0 flex flex-col items-center justify-center w-20 sm:w-28 text-center">
                     <div 
                       className="p-1 sm:p-1.5 rounded-full bg-white shadow-xs"
-                      style={{ border: '2px solid #064e3b' }}
+                      style={{ border: '2px solid #17223B' }}
                     >
                       <img
                         src={APP_LOGO_BASE64}
@@ -1074,7 +1074,7 @@ export default function FinancialSummaryPoster({
                     </div>
                     <span 
                       className="text-[11px] sm:text-xs font-black mt-1.5 leading-normal whitespace-nowrap block text-center"
-                      style={{ color: '#064e3b', letterSpacing: '0px' }}
+                      style={{ color: '#17223B', letterSpacing: '0px' }}
                     >
                       পরিষদ লোগো
                     </span>
@@ -1096,7 +1096,7 @@ export default function FinancialSummaryPoster({
                   {/* Organization line */}
                   <div 
                     className="text-center text-xs sm:text-sm font-black tracking-tight"
-                    style={{ color: '#064e3b' }}
+                    style={{ color: '#17223B' }}
                   >
                     {organizationName}
                   </div>
@@ -1122,7 +1122,7 @@ export default function FinancialSummaryPoster({
                   <div className="flex justify-center mt-1.5 sm:mt-2">
                     <span 
                       className="px-4 sm:px-6 py-0.5 sm:py-1 text-[11px] sm:text-xs font-black rounded-full tracking-wide text-white shadow-xs"
-                      style={{ backgroundColor: '#064e3b' }}
+                      style={{ backgroundColor: '#17223B' }}
                     >
                       তারিখ: {posterDate}
                     </span>
@@ -1134,7 +1134,7 @@ export default function FinancialSummaryPoster({
                   <div className="shrink-0 flex flex-col items-center justify-center w-28 sm:w-32 min-w-[105px] text-center">
                     <div 
                       className="p-1.5 rounded-xl bg-white shadow-xs"
-                      style={{ border: '2px solid #064e3b' }}
+                      style={{ border: '2px solid #17223B' }}
                     >
                       {qrCodeDataUrl ? (
                         <img
@@ -1144,14 +1144,14 @@ export default function FinancialSummaryPoster({
                           referrerPolicy="no-referrer"
                         />
                       ) : (
-                        <div className="w-16 h-16 sm:w-20 sm:h-20 flex items-center justify-center bg-slate-50 rounded-md">
-                          <QrCode className="w-8 h-8 text-[#064e3b]" />
+                        <div className="w-16 h-16 sm:w-20 sm:h-20 flex items-center justify-center bg-[#F6F4EF] rounded-md">
+                          <QrCode className="w-8 h-8 text-[#17223B]" />
                         </div>
                       )}
                     </div>
                     <span 
                       className="text-xs sm:text-[13px] font-black mt-1.5 leading-snug whitespace-nowrap block text-center"
-                      style={{ color: '#064e3b', whiteSpace: 'nowrap', wordBreak: 'keep-all', letterSpacing: '0px' }}
+                      style={{ color: '#17223B', whiteSpace: 'nowrap', wordBreak: 'keep-all', letterSpacing: '0px' }}
                     >
                       অ্যাপ কিউআর
                     </span>
@@ -1187,8 +1187,8 @@ export default function FinancialSummaryPoster({
                   <table className="w-full border-collapse text-xs">
                     <thead>
                       <tr 
-                        className="font-black text-slate-800"
-                        style={{ backgroundColor: '#f1f5f9', borderBottom: '1px solid #94a3b8' }}
+                        className="font-black text-[#1A2420]"
+                        style={{ backgroundColor: '#EDE9E0', borderBottom: '1px solid #94a3b8' }}
                       >
                         <th 
                           className="py-2.5 px-2 text-center w-11 font-black align-middle"
@@ -1215,7 +1215,7 @@ export default function FinancialSummaryPoster({
                         <tr>
                           <td 
                             colSpan={3} 
-                            className="py-3 px-2 text-center text-slate-500 font-bold italic align-middle"
+                            className="py-3 px-2 text-center text-[#646873] font-bold italic align-middle"
                             style={{ backgroundColor: '#ffffff', verticalAlign: 'middle' }}
                           >
                             এ বছরের কোনো ব্যয়ের রেকর্ড নেই (০ টাকা)
@@ -1226,14 +1226,14 @@ export default function FinancialSummaryPoster({
                           <tr 
                             key={item.id || idx} 
                             style={{ 
-                              backgroundColor: idx % 2 === 1 ? '#f8fafc' : '#ffffff',
-                              borderBottom: '1px solid #cbd5e1'
+                              backgroundColor: idx % 2 === 1 ? '#F6F4EF' : '#ffffff',
+                              borderBottom: '1px solid #CFC9BC'
                             }}
                           >
                             <td 
                               className="py-2 px-2 text-center font-bold align-middle"
                               style={{ 
-                                borderRight: '1px solid #cbd5e1', 
+                                borderRight: '1px solid #CFC9BC', 
                                 color: item.isEmpty ? '#94a3b8' : '#334155',
                                 verticalAlign: 'middle',
                                 lineHeight: '1.45'
@@ -1244,7 +1244,7 @@ export default function FinancialSummaryPoster({
                             <td 
                               className="py-2 px-3 font-bold text-left align-middle"
                               style={{ 
-                                borderRight: '1px solid #cbd5e1', 
+                                borderRight: '1px solid #CFC9BC', 
                                 color: item.isEmpty ? '#94a3b8' : '#0f172a',
                                 verticalAlign: 'middle',
                                 lineHeight: '1.45'
@@ -1292,19 +1292,19 @@ export default function FinancialSummaryPoster({
                 {/* সারসংক্ষেপ Table */}
                 <div 
                   className="rounded-none overflow-hidden"
-                  style={{ border: '2px solid #064e3b', backgroundColor: '#ffffff' }}
+                  style={{ border: '2px solid #17223B', backgroundColor: '#ffffff' }}
                 >
                   <div 
                     className="text-white px-3 py-1.5 text-center font-black text-xs tracking-wide"
-                    style={{ backgroundColor: '#064e3b' }}
+                    style={{ backgroundColor: '#17223B' }}
                   >
                     সারসংক্ষেপ
                   </div>
                   <table className="w-full border-collapse text-xs">
                     <thead>
                       <tr 
-                        className="font-black text-slate-800"
-                        style={{ backgroundColor: '#f1f5f9', borderBottom: '1px solid #94a3b8' }}
+                        className="font-black text-[#1A2420]"
+                        style={{ backgroundColor: '#EDE9E0', borderBottom: '1px solid #94a3b8' }}
                       >
                         <th 
                           className="py-2 px-3 text-left font-black align-middle"
@@ -1321,24 +1321,24 @@ export default function FinancialSummaryPoster({
                       </tr>
                     </thead>
                     <tbody>
-                      <tr style={{ borderBottom: '1px solid #cbd5e1', backgroundColor: '#ffffff' }}>
+                      <tr style={{ borderBottom: '1px solid #CFC9BC', backgroundColor: '#ffffff' }}>
                         <td 
-                          className="py-2 px-3 font-bold text-slate-800 align-middle"
-                          style={{ borderRight: '1px solid #cbd5e1', verticalAlign: 'middle', lineHeight: '1.45' }}
+                          className="py-2 px-3 font-bold text-[#1A2420] align-middle"
+                          style={{ borderRight: '1px solid #CFC9BC', verticalAlign: 'middle', lineHeight: '1.45' }}
                         >
                           মোট আয়
                         </td>
                         <td 
-                          className="py-2 px-3 text-right font-black text-emerald-800 align-middle"
+                          className="py-2 px-3 text-right font-black text-[#17223B] align-middle"
                           style={{ verticalAlign: 'middle', lineHeight: '1.45' }}
                         >
                           {toBanglaNum(totalIncomeAmount.toLocaleString('bn-BD'))}
                         </td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #cbd5e1', backgroundColor: '#f8fafc' }}>
+                      <tr style={{ borderBottom: '1px solid #CFC9BC', backgroundColor: '#F6F4EF' }}>
                         <td 
-                          className="py-2 px-3 font-bold text-slate-800 align-middle"
-                          style={{ borderRight: '1px solid #cbd5e1', verticalAlign: 'middle', lineHeight: '1.45' }}
+                          className="py-2 px-3 font-bold text-[#1A2420] align-middle"
+                          style={{ borderRight: '1px solid #CFC9BC', verticalAlign: 'middle', lineHeight: '1.45' }}
                         >
                           মোট ব্যয়
                         </td>
@@ -1349,12 +1349,12 @@ export default function FinancialSummaryPoster({
                           {toBanglaNum(totalExpenseAmount.toLocaleString('bn-BD'))}
                         </td>
                       </tr>
-                      <tr style={{ backgroundColor: isDeficit ? '#fef2f2' : '#f0fdf4' }}>
+                      <tr style={{ backgroundColor: isDeficit ? '#fef2f2' : '#EDF1F8' }}>
                         <td 
                           className="py-2.5 px-3 font-black align-middle"
                           style={{ 
-                            borderRight: '1px solid #cbd5e1',
-                            color: isDeficit ? '#991b1b' : '#064e3b',
+                            borderRight: '1px solid #CFC9BC',
+                            color: isDeficit ? '#991b1b' : '#17223B',
                             verticalAlign: 'middle',
                             lineHeight: '1.45'
                           }}
@@ -1364,7 +1364,7 @@ export default function FinancialSummaryPoster({
                         <td 
                           className="py-2.5 px-3 text-right font-black whitespace-nowrap align-middle"
                           style={{ 
-                            color: isDeficit ? '#991b1b' : '#064e3b',
+                            color: isDeficit ? '#991b1b' : '#17223B',
                             verticalAlign: 'middle',
                             lineHeight: '1.45'
                           }}
@@ -1391,7 +1391,7 @@ export default function FinancialSummaryPoster({
                     <span>📌</span>
                     <span>গুরুত্বপূর্ণ তথ্য:</span>
                   </div>
-                  <ul className="list-disc list-inside space-y-1 text-slate-900 font-bold pt-1">
+                  <ul className="list-disc list-inside space-y-1 text-[#17223B] font-bold pt-1">
                     <li>
                       ব্যয়ের তালিকায় মোট খরচ আইটেম{' '}
                       <span className="font-black" style={{ color: '#b91c1c' }}>
@@ -1405,10 +1405,10 @@ export default function FinancialSummaryPoster({
                     <li>
                       {incomeDisplayMode === 'receipt' ? (
                         <>
-                          <span className="font-black" style={{ color: '#064e3b' }}>
+                          <span className="font-black" style={{ color: '#17223B' }}>
                             {receiptDonationLabel}:
                           </span>{' '}
-                          <span className="font-black" style={{ color: '#064e3b' }}>
+                          <span className="font-black" style={{ color: '#17223B' }}>
                             {toBanglaNum(totalPrimaryIncome.toLocaleString('bn-BD'))} টাকা
                           </span>{' '}
                           ({toBanglaNum(primaryIncomes.length)}টি বই/উৎস হতে আদায়)।
@@ -1416,7 +1416,7 @@ export default function FinancialSummaryPoster({
                       ) : (
                         <>
                           আয়ের তালিকায় অন্তর্ভুক্ত মোট দাতা / উৎস সংখ্যা{' '}
-                          <span className="font-black" style={{ color: '#064e3b' }}>
+                          <span className="font-black" style={{ color: '#17223B' }}>
                             {toBanglaNum(totalDonorCount)} টি
                           </span>।
                         </>
@@ -1424,7 +1424,7 @@ export default function FinancialSummaryPoster({
                     </li>
                     <li>
                       সর্বমোট আয়{' '}
-                      <span className="font-black" style={{ color: '#064e3b' }}>
+                      <span className="font-black" style={{ color: '#17223B' }}>
                         {toBanglaNum(totalIncomeAmount.toLocaleString('bn-BD'))} টাকা
                       </span>{' '}
                       এবং সর্বমোট ব্যয়{' '}
@@ -1436,7 +1436,7 @@ export default function FinancialSummaryPoster({
                       অতএব, চলতি বছরের সার্বিক হিসাব অনুযায়ী{' '}
                       <span 
                         className="font-black" 
-                        style={{ color: isDeficit ? '#b91c1c' : '#064e3b' }}
+                        style={{ color: isDeficit ? '#b91c1c' : '#17223B' }}
                       >
                         {isDeficit ? 'ঘাটতি' : 'উদ্বৃত্ত'} {toBanglaNum(deficitOrSurplusAmount.toLocaleString('bn-BD'))} টাকা
                       </span>।
@@ -1452,12 +1452,12 @@ export default function FinancialSummaryPoster({
                 {/* আয়ের হিসাব Table */}
                 <div 
                   className="rounded-none overflow-hidden"
-                  style={{ border: '2px solid #064e3b', backgroundColor: '#ffffff' }}
+                  style={{ border: '2px solid #17223B', backgroundColor: '#ffffff' }}
                 >
                   {/* Dark Green Banner Header */}
                   <div 
                     className="text-white px-3 py-1.5 flex items-center justify-center space-x-2 font-black text-sm tracking-wide"
-                    style={{ backgroundColor: '#064e3b' }}
+                    style={{ backgroundColor: '#17223B' }}
                   >
                     <span>💰</span>
                     <span>আয়ের হিসাব</span>
@@ -1466,8 +1466,8 @@ export default function FinancialSummaryPoster({
                   <table className="w-full border-collapse text-xs">
                     <thead>
                       <tr 
-                        className="font-black text-slate-800"
-                        style={{ backgroundColor: '#f1f5f9', borderBottom: '1px solid #94a3b8' }}
+                        className="font-black text-[#1A2420]"
+                        style={{ backgroundColor: '#EDE9E0', borderBottom: '1px solid #94a3b8' }}
                       >
                         <th 
                           className="py-2.5 px-2 text-center w-8 font-black align-middle"
@@ -1504,7 +1504,7 @@ export default function FinancialSummaryPoster({
                             <tr>
                               <td 
                                 colSpan={3} 
-                                className="py-3 px-2 text-center text-slate-500 font-bold italic align-middle"
+                                className="py-3 px-2 text-center text-[#646873] font-bold italic align-middle"
                                 style={{ backgroundColor: '#ffffff', verticalAlign: 'middle', paddingTop: '8px', paddingBottom: '8px', lineHeight: '1.4' }}
                               >
                                 এ বছরের কোনো আয়ের রেকর্ড নেই (০ টাকা)
@@ -1515,32 +1515,32 @@ export default function FinancialSummaryPoster({
                               <tr 
                                 key={item.id || idx} 
                                 style={{ 
-                                  backgroundColor: idx % 2 === 1 ? '#f8fafc' : '#ffffff',
-                                  borderBottom: '1px solid #cbd5e1'
+                                  backgroundColor: idx % 2 === 1 ? '#F6F4EF' : '#ffffff',
+                                  borderBottom: '1px solid #CFC9BC'
                                 }}
                               >
                                 <td 
                                   className="py-2.5 px-2 text-center font-bold align-middle"
-                                  style={{ borderRight: '1px solid #cbd5e1', color: '#334155', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                                  style={{ borderRight: '1px solid #CFC9BC', color: '#334155', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                                 >
                                   {toBanglaNum(idx + 1)}
                                 </td>
                                 <td 
                                   className="py-2.5 px-3 font-bold text-left align-middle"
-                                  style={{ borderRight: '1px solid #cbd5e1', color: '#0f172a', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                                  style={{ borderRight: '1px solid #CFC9BC', color: '#0f172a', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                                 >
-                                  <div className="font-bold text-slate-900 leading-snug">
+                                  <div className="font-bold text-[#17223B] leading-snug">
                                     {item.name}
                                   </div>
                                   {item.subLabel && (
-                                    <div className="text-[10px] text-slate-500 font-semibold pt-0.5">
+                                    <div className="text-[10px] text-[#646873] font-semibold pt-0.5">
                                       {item.subLabel}
                                     </div>
                                   )}
                                 </td>
                                 <td 
                                   className="py-2.5 px-3 text-right font-black whitespace-nowrap align-middle"
-                                  style={{ color: '#064e3b', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                                  style={{ color: '#17223B', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                                 >
                                   {toBanglaNum(item.amount.toLocaleString('bn-BD'))}
                                 </td>
@@ -1551,12 +1551,12 @@ export default function FinancialSummaryPoster({
                           {/* মোট আয় Footer */}
                           <tr 
                             className="text-white font-black text-xs sm:text-sm"
-                            style={{ backgroundColor: '#064e3b' }}
+                            style={{ backgroundColor: '#17223B' }}
                           >
                             <td 
                               colSpan={2} 
                               className="py-2.5 px-3 text-center align-middle"
-                              style={{ borderRight: '1px solid #043226', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                              style={{ borderRight: '1px solid #10192B', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                             >
                               সর্বমোট আয়
                             </td>
@@ -1574,7 +1574,7 @@ export default function FinancialSummaryPoster({
                             <tr>
                               <td 
                                 colSpan={4} 
-                                className="py-3 px-2 text-center text-slate-500 font-bold italic align-middle"
+                                className="py-3 px-2 text-center text-[#646873] font-bold italic align-middle"
                                 style={{ backgroundColor: '#ffffff', verticalAlign: 'middle', paddingTop: '8px', paddingBottom: '8px', lineHeight: '1.4' }}
                               >
                                 এ বছরের কোনো চাঁদা আয়ের রেকর্ড নেই (০ টাকা)
@@ -1585,25 +1585,25 @@ export default function FinancialSummaryPoster({
                               <tr 
                                 key={idx} 
                                 style={{ 
-                                  backgroundColor: idx % 2 === 1 ? '#f8fafc' : '#ffffff',
-                                  borderBottom: '1px solid #cbd5e1'
+                                  backgroundColor: idx % 2 === 1 ? '#F6F4EF' : '#ffffff',
+                                  borderBottom: '1px solid #CFC9BC'
                                 }}
                               >
                                 <td 
                                   className="py-2.5 px-2 text-center font-bold align-middle"
-                                  style={{ borderRight: '1px solid #cbd5e1', color: '#334155', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                                  style={{ borderRight: '1px solid #CFC9BC', color: '#334155', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                                 >
                                   {toBanglaNum(idx + 1)}
                                 </td>
                                 <td 
                                   className="py-2.5 px-3 text-left font-bold align-middle"
-                                  style={{ borderRight: '1px solid #cbd5e1', color: '#0f172a', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                                  style={{ borderRight: '1px solid #CFC9BC', color: '#0f172a', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                                 >
                                   {slab.label || `${toBanglaNum(slab.amount.toLocaleString('bn-BD'))} টাকা`}
                                 </td>
                                 <td 
                                   className="py-2.5 px-2 text-center font-bold align-middle"
-                                  style={{ borderRight: '1px solid #cbd5e1', color: '#334155', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                                  style={{ borderRight: '1px solid #CFC9BC', color: '#334155', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                                 >
                                   {incomeDisplayMode === 'slabs'
                                     ? `${toBanglaNum(slab.count)} জন`
@@ -1622,18 +1622,18 @@ export default function FinancialSummaryPoster({
                           {/* মোট জনসংখ্যা ও মোট চাঁদা Footer */}
                           <tr 
                             className="text-white font-black text-xs sm:text-sm"
-                            style={{ backgroundColor: '#064e3b' }}
+                            style={{ backgroundColor: '#17223B' }}
                           >
                             <td 
                               colSpan={2} 
                               className="py-2.5 px-3 text-center align-middle"
-                              style={{ borderRight: '1px solid #043226', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                              style={{ borderRight: '1px solid #10192B', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                             >
                               {incomeDisplayMode === 'slabs' ? 'মোট জনসংখ্যা' : 'মোট সদস্য চাঁদা আয়'}
                             </td>
                             <td 
                               className="py-2.5 px-2 text-center whitespace-nowrap align-middle"
-                              style={{ borderRight: '1px solid #043226', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                              style={{ borderRight: '1px solid #10192B', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                             >
                               {toBanglaNum(totalDonorCount)} {incomeDisplayMode === 'slabs' ? 'জন' : 'টি'}
                             </td>
@@ -1654,11 +1654,11 @@ export default function FinancialSummaryPoster({
                 {incomeDisplayMode === 'slabs' && effectiveOtherIncomes.length > 0 && (
                   <div 
                     className="rounded-none overflow-hidden"
-                    style={{ border: '2px solid #0f766e', backgroundColor: '#ffffff' }}
+                    style={{ border: '2px solid #243B6B', backgroundColor: '#ffffff' }}
                   >
                     <div 
                       className="text-white px-3 py-1 flex items-center justify-center space-x-1.5 font-black text-xs tracking-wide"
-                      style={{ backgroundColor: '#0f766e' }}
+                      style={{ backgroundColor: '#243B6B' }}
                     >
                       <span>🪙</span>
                       <span>অন্যান্য আয়</span>
@@ -1667,8 +1667,8 @@ export default function FinancialSummaryPoster({
                     <table className="w-full border-collapse text-xs">
                       <thead>
                         <tr 
-                          className="font-black text-slate-800"
-                          style={{ backgroundColor: '#f1f5f9', borderBottom: '1px solid #94a3b8' }}
+                          className="font-black text-[#1A2420]"
+                          style={{ backgroundColor: '#EDE9E0', borderBottom: '1px solid #94a3b8' }}
                         >
                           <th 
                             className="py-2.5 px-3 text-left font-black align-middle"
@@ -1689,7 +1689,7 @@ export default function FinancialSummaryPoster({
                           <tr>
                             <td 
                               colSpan={2} 
-                              className="py-2.5 px-3 text-center text-slate-500 font-bold italic align-middle"
+                              className="py-2.5 px-3 text-center text-[#646873] font-bold italic align-middle"
                               style={{ backgroundColor: '#ffffff', verticalAlign: 'middle', paddingTop: '8px', paddingBottom: '8px', lineHeight: '1.4' }}
                             >
                               অন্যান্য আয়ের কোনো এন্ট্রি নেই (০ টাকা)
@@ -1700,18 +1700,18 @@ export default function FinancialSummaryPoster({
                             <tr 
                               key={item.id || idx}
                               style={{ 
-                                backgroundColor: idx % 2 === 1 ? '#f8fafc' : '#ffffff',
-                                borderBottom: '1px solid #cbd5e1'
+                                backgroundColor: idx % 2 === 1 ? '#F6F4EF' : '#ffffff',
+                                borderBottom: '1px solid #CFC9BC'
                               }}
                             >
                               <td 
-                                className="py-2.5 px-3 font-bold text-slate-800 text-left align-middle"
-                                style={{ borderRight: '1px solid #cbd5e1', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                                className="py-2.5 px-3 font-bold text-[#1A2420] text-left align-middle"
+                                style={{ borderRight: '1px solid #CFC9BC', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                               >
                                 {item.title}
                               </td>
                               <td 
-                                className="py-2.5 px-3 text-right font-black text-slate-900 whitespace-nowrap align-middle"
+                                className="py-2.5 px-3 text-right font-black text-[#17223B] whitespace-nowrap align-middle"
                                 style={{ verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                               >
                                 {toBanglaNum(item.amount.toLocaleString('bn-BD'))}
@@ -1721,11 +1721,11 @@ export default function FinancialSummaryPoster({
                         )}
                         <tr 
                           className="text-white font-black text-xs"
-                          style={{ backgroundColor: '#064e3b' }}
+                          style={{ backgroundColor: '#17223B' }}
                         >
                           <td 
                             className="py-2.5 px-3 text-center align-middle"
-                            style={{ borderRight: '1px solid #043226', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                            style={{ borderRight: '1px solid #10192B', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                           >
                             সর্বমোট আয় (চাঁদা + অন্যান্য)
                           </td>
@@ -1757,8 +1757,8 @@ export default function FinancialSummaryPoster({
                   <table className="w-full border-collapse text-xs">
                     <thead>
                       <tr 
-                        className="font-black text-slate-800"
-                        style={{ backgroundColor: '#f1f5f9', borderBottom: '1px solid #94a3b8' }}
+                        className="font-black text-[#1A2420]"
+                        style={{ backgroundColor: '#EDE9E0', borderBottom: '1px solid #94a3b8' }}
                       >
                         <th 
                           className="py-2.5 px-3 text-left font-black align-middle"
@@ -1775,26 +1775,26 @@ export default function FinancialSummaryPoster({
                       </tr>
                     </thead>
                     <tbody>
-                      <tr style={{ borderBottom: '1px solid #cbd5e1', backgroundColor: '#ffffff' }}>
+                      <tr style={{ borderBottom: '1px solid #CFC9BC', backgroundColor: '#ffffff' }}>
                         <td 
-                          className="py-2.5 px-3 font-bold text-slate-800 text-left align-middle"
-                          style={{ borderRight: '1px solid #cbd5e1', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
+                          className="py-2.5 px-3 font-bold text-[#1A2420] text-left align-middle"
+                          style={{ borderRight: '1px solid #CFC9BC', verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                         >
                           {previousYearLabel}
                         </td>
                         <td 
-                          className="py-2.5 px-3 text-right font-black text-slate-900 align-middle"
+                          className="py-2.5 px-3 text-right font-black text-[#17223B] align-middle"
                           style={{ verticalAlign: 'middle', paddingTop: '7px', paddingBottom: '7px', lineHeight: '1.4' }}
                         >
                           {toBanglaNum(previousYearBalance.toLocaleString('bn-BD'))}
                         </td>
                       </tr>
-                      <tr style={{ borderBottom: '1px solid #cbd5e1', backgroundColor: '#f8fafc' }}>
+                      <tr style={{ borderBottom: '1px solid #CFC9BC', backgroundColor: '#F6F4EF' }}>
                         <td 
                           className="py-2.5 px-3 font-bold text-left align-middle"
                           style={{ 
-                            borderRight: '1px solid #cbd5e1',
-                            color: isDeficit ? '#991b1b' : '#064e3b',
+                            borderRight: '1px solid #CFC9BC',
+                            color: isDeficit ? '#991b1b' : '#17223B',
                             verticalAlign: 'middle',
                             paddingTop: '7px',
                             paddingBottom: '7px',
@@ -1806,7 +1806,7 @@ export default function FinancialSummaryPoster({
                         <td 
                           className="py-2.5 px-3 text-right font-black align-middle"
                           style={{ 
-                            color: isDeficit ? '#991b1b' : '#064e3b',
+                            color: isDeficit ? '#991b1b' : '#17223B',
                             verticalAlign: 'middle',
                             paddingTop: '7px',
                             paddingBottom: '7px',
@@ -1842,28 +1842,28 @@ export default function FinancialSummaryPoster({
                   <div 
                     className="rounded-none p-2.5 text-xs leading-relaxed space-y-1"
                     style={{ 
-                      border: '2px solid #064e3b',
-                      backgroundColor: '#f0fdf4'
+                      border: '2px solid #17223B',
+                      backgroundColor: '#EDF1F8'
                     }}
                   >
                     <div 
                       className="flex items-center justify-between font-black text-xs pb-1"
-                      style={{ color: '#064e3b', borderBottom: '1.5px solid #86efac' }}
+                      style={{ color: '#17223B', borderBottom: '1.5px solid #AEBED9' }}
                     >
                       <div className="flex items-center space-x-1.5">
                         <span>📌</span>
                         <span>হিসাবের ডেনোট (বিশেষ দ্রষ্টব্য):</span>
                       </div>
-                      <span className="text-[10px] bg-emerald-100 text-emerald-900 px-2 py-0.5 rounded font-black">
+                      <span className="text-[10px] bg-[#E6ECF6] text-[#10192B] px-2 py-0.5 rounded font-black">
                         সারসংক্ষেপ নোট
                       </span>
                     </div>
 
-                    <div className="text-slate-800 text-[11px] font-bold space-y-1.5 pt-1">
+                    <div className="text-[#1A2420] text-[11px] font-bold space-y-1.5 pt-1">
                       <div className="flex items-start space-x-1.5">
-                        <span className="text-[#064e3b] font-black text-xs leading-none mt-0.5">•</span>
+                        <span className="text-[#17223B] font-black text-xs leading-none mt-0.5">•</span>
                         <p>
-                          <span className="font-black text-[#064e3b]">{receiptDonationLabel}:</span> রসিদ বহিসমূহের মাধ্যমে আদায়কৃত সর্বমোট সাধারণ ও সদস্য চাঁদা একীভূতভাবে <span className="font-black text-[#064e3b]">{toBanglaNum(totalPrimaryIncome.toLocaleString('bn-BD'))} টাকা</span> হিসাবভুক্ত করা হয়েছে।
+                          <span className="font-black text-[#17223B]">{receiptDonationLabel}:</span> রসিদ বহিসমূহের মাধ্যমে আদায়কৃত সর্বমোট সাধারণ ও সদস্য চাঁদা একীভূতভাবে <span className="font-black text-[#17223B]">{toBanglaNum(totalPrimaryIncome.toLocaleString('bn-BD'))} টাকা</span> হিসাবভুক্ত করা হয়েছে।
                         </p>
                       </div>
                       <div className="flex items-start space-x-1.5">
@@ -1874,8 +1874,8 @@ export default function FinancialSummaryPoster({
                       </div>
                       {customDenoteNote && (
                         <div className="flex items-start space-x-1.5">
-                          <span className="text-slate-700 font-black text-xs leading-none mt-0.5">•</span>
-                          <p className="text-slate-700">
+                          <span className="text-[#2F343D] font-black text-xs leading-none mt-0.5">•</span>
+                          <p className="text-[#2F343D]">
                             {customDenoteNote}
                           </p>
                         </div>
@@ -1889,13 +1889,13 @@ export default function FinancialSummaryPoster({
                   <div 
                     className="p-2.5 sm:p-3 rounded-none text-center mt-2.5"
                     style={{ 
-                      border: '1.5px solid #064e3b',
-                      backgroundColor: '#f8fafc'
+                      border: '1.5px solid #17223B',
+                      backgroundColor: '#F6F4EF'
                     }}
                   >
                     <div 
                       className="font-black text-xs pb-1.5 mb-2.5 flex items-center justify-center space-x-1.5"
-                      style={{ color: '#064e3b', borderBottom: '1px dashed #cbd5e1' }}
+                      style={{ color: '#17223B', borderBottom: '1px dashed #CFC9BC' }}
                     >
                       <span>✍️</span>
                       <span>হিসাব প্রস্তুতকারীগণের স্বাক্ষর:</span>
@@ -1913,10 +1913,10 @@ export default function FinancialSummaryPoster({
                           />
                           {/* Name & Title */}
                           <div className="pt-1.5 text-center">
-                            <p className="font-black text-xs sm:text-[13px] text-slate-900 leading-snug">
+                            <p className="font-black text-xs sm:text-[13px] text-[#17223B] leading-snug">
                               {toBanglaNum(idx + 1)}। {name}
                             </p>
-                            <p className="text-[10px] font-bold text-slate-600 leading-none pt-0.5">
+                            <p className="text-[10px] font-bold text-[#4A524D] leading-none pt-0.5">
                               হিসাব প্রস্তুতকারী
                             </p>
                           </div>
@@ -1932,8 +1932,8 @@ export default function FinancialSummaryPoster({
             <div 
               className="mt-4 pt-2.5 text-white py-2 px-3 text-center rounded-none shadow-xs"
               style={{
-                borderTop: '2px solid #064e3b',
-                backgroundColor: '#064e3b'
+                borderTop: '2px solid #17223B',
+                backgroundColor: '#17223B'
               }}
             >
               <p 

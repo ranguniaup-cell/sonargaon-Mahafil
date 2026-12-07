@@ -364,28 +364,28 @@ export default function PostingSection({
   };
 
   return (
-    <div id="posting-section" className="max-w-4xl mx-auto space-y-8 animate-fade-in text-[#3c3c3c] pb-12">
+    <div id="posting-section" className="max-w-4xl mx-auto space-y-8 animate-fade-in text-[#2F343D] pb-12">
       
       {/* Top Header & Year Selection */}
-      <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pb-2 border-b border-slate-200">
+      <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pb-2 border-b border-[#E4DFD4]">
         <div>
-          <h1 className="text-xl sm:text-2xl font-black text-[#064e3b] flex items-center gap-2">
+          <h1 className="text-xl sm:text-2xl font-black text-[#17223B] flex items-center gap-2">
             <Send className="w-6 h-6 text-[#2563eb] -rotate-12" />
             <span>দৈনিক আয়-ব্যয় পোস্টিং</span>
           </h1>
-          <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
+          <p className="text-xs sm:text-sm text-[#646873] mt-0.5">
             সহজেই আয় বা ব্যয়ের তথ্য এন্ট্রি করুন এবং তাত্ক্ষণিক হিসাব হালনাগাদ রাখুন
           </p>
         </div>
 
         {/* Year Selector & Admin Status Badge */}
         <div className="flex items-center gap-2.5">
-          <div className="flex items-center bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 shadow-xs">
-            <span className="text-xs font-bold text-slate-600 mr-2">অর্থবছর:</span>
+          <div className="flex items-center bg-white border border-[#E4DFD4] rounded-xl px-2.5 py-1.5 shadow-xs">
+            <span className="text-xs font-bold text-[#4A524D] mr-2">অর্থবছর:</span>
             <select
               value={selectedYear}
               onChange={(e) => setSelectedYear(e.target.value)}
-              className="bg-transparent font-black text-sm text-[#064e3b] outline-none cursor-pointer"
+              className="bg-transparent font-black text-sm text-[#17223B] outline-none cursor-pointer"
             >
               <option value="2027">২০২৭</option>
               <option value="2026">২০২৬</option>
@@ -398,17 +398,17 @@ export default function PostingSection({
           {!isAdminLoggedIn && (
             <button
               onClick={() => setShowPasswordModal(true)}
-              className="px-3 py-1.5 bg-amber-50 hover:bg-amber-100 border border-amber-300 text-amber-900 rounded-xl text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
+              className="px-3 py-1.5 bg-[#FAF6EC] hover:bg-amber-100 border border-[#D8BE84] text-[#593C08] rounded-xl text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
               title="পোস্টিং করতে অ্যাডমিন হিসেবে আনলক করুন"
             >
-              <Lock className="w-3.5 h-3.5 text-amber-700" />
+              <Lock className="w-3.5 h-3.5 text-[#825D1D]" />
               <span>আনলক করুন</span>
             </button>
           )}
 
           {isAdminLoggedIn && (
-            <div className="px-2.5 py-1.5 bg-emerald-50 border border-emerald-300 text-emerald-800 rounded-xl text-xs font-bold flex items-center gap-1">
-              <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+            <div className="px-2.5 py-1.5 bg-[#EDF1F8] border border-[#AEBED9] text-[#17223B] rounded-xl text-xs font-bold flex items-center gap-1">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#243B6B]" />
               <span>অ্যাডমিন সক্রিয়</span>
             </div>
           )}
@@ -417,8 +417,8 @@ export default function PostingSection({
 
       {/* Success Notification Alert */}
       {successMessage && (
-        <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl flex items-center gap-3 text-emerald-900 animate-fade-in shadow-xs">
-          <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
+        <div className="p-4 bg-[#EDF1F8] border border-[#C9D4E8] rounded-2xl flex items-center gap-3 text-[#10192B] animate-fade-in shadow-xs">
+          <CheckCircle2 className="w-5 h-5 text-[#243B6B] shrink-0" />
           <span className="text-sm font-bold">{successMessage}</span>
         </div>
       )}
@@ -429,21 +429,21 @@ export default function PostingSection({
       <div className="max-w-xl mx-auto space-y-4">
         
         {/* 1. TOP CARD: পোস্টিং তারিখ */}
-        <div className="bg-white rounded-2xl border border-slate-200 shadow-xs p-3.5 sm:p-4 flex items-center justify-between gap-4">
+        <div className="bg-white rounded-2xl border border-[#E4DFD4] shadow-xs p-3.5 sm:p-4 flex items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <Calendar className="w-5 h-5 text-[#2563eb] shrink-0" />
-            <label htmlFor="posting-date-input" className="text-slate-800 font-extrabold text-sm sm:text-base select-none">
+            <label htmlFor="posting-date-input" className="text-[#1A2420] font-extrabold text-sm sm:text-base select-none">
               পোস্টিং তারিখ:
             </label>
           </div>
 
           {/* Date Picker Display Box */}
           <div className="relative">
-            <div className="border border-slate-300 hover:border-blue-500 rounded-xl px-3.5 py-1.5 bg-white flex items-center gap-2 cursor-pointer transition-colors shadow-2xs">
-              <span className="font-bold text-slate-800 text-sm sm:text-base tracking-wide">
+            <div className="border border-[#CFC9BC] hover:border-blue-500 rounded-xl px-3.5 py-1.5 bg-white flex items-center gap-2 cursor-pointer transition-colors shadow-2xs">
+              <span className="font-bold text-[#1A2420] text-sm sm:text-base tracking-wide">
                 {formatDisplayDate(date)}
               </span>
-              <ChevronDown className="w-4 h-4 text-slate-500 pointer-events-none" />
+              <ChevronDown className="w-4 h-4 text-[#646873] pointer-events-none" />
             </div>
             {/* Transparent Native Date Picker over the display box */}
             <input
@@ -458,18 +458,18 @@ export default function PostingSection({
 
         {/* 2. MAIN TABLE CARD */}
         <form onSubmit={handleSubmit} className="space-y-4">
-          <div className="bg-white rounded-2xl border border-slate-300 shadow-xs">
+          <div className="bg-white rounded-2xl border border-[#CFC9BC] shadow-xs">
             
             {/* Header Row: [ বিবরণ ] | [ ✓ আয় ] [ ব্যয় ] */}
-            <div className="grid grid-cols-[105px_1fr] sm:grid-cols-[130px_1fr] border-b border-slate-200">
+            <div className="grid grid-cols-[105px_1fr] sm:grid-cols-[130px_1fr] border-b border-[#E4DFD4]">
               
               {/* Left Column: Solid Vibrant Blue Header */}
-              <div className="bg-[#2563eb] text-white font-black text-sm sm:text-base flex items-center justify-center py-3.5 px-3 border-r border-slate-200 select-none">
+              <div className="bg-[#2563eb] text-white font-black text-sm sm:text-base flex items-center justify-center py-3.5 px-3 border-r border-[#E4DFD4] select-none">
                 বিবরণ
               </div>
 
               {/* Right Column: Toggle Switches for আয় and ব্যয় */}
-              <div className="bg-slate-50/60 p-2 sm:p-2.5 flex items-center justify-around gap-2">
+              <div className="bg-[#F6F4EF]/60 p-2 sm:p-2.5 flex items-center justify-around gap-2">
                 
                 {/* Income Toggle Button */}
                 <button
@@ -477,8 +477,8 @@ export default function PostingSection({
                   onClick={() => setType('income')}
                   className={`flex-1 max-w-[140px] py-2 px-4 rounded-xl font-bold text-sm sm:text-base transition-all duration-150 flex items-center justify-center gap-1.5 cursor-pointer ${
                     type === 'income'
-                      ? 'bg-[#059669] text-white shadow-xs'
-                      : 'bg-transparent text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+                      ? 'bg-[#243B6B] text-white shadow-xs'
+                      : 'bg-transparent text-[#4A524D] hover:bg-[#EDE9E0] hover:text-[#17223B]'
                   }`}
                 >
                   {type === 'income' && <Check className="w-4 h-4 stroke-[3]" />}
@@ -503,8 +503,8 @@ export default function PostingSection({
             </div>
 
             {/* Row 1: টাকার পরিমাণ */}
-            <div className="grid grid-cols-[105px_1fr] sm:grid-cols-[130px_1fr] border-b border-slate-200">
-              <div className="p-3.5 sm:p-4 border-r border-slate-200 flex items-center font-bold text-slate-800 text-sm sm:text-base bg-white select-none">
+            <div className="grid grid-cols-[105px_1fr] sm:grid-cols-[130px_1fr] border-b border-[#E4DFD4]">
+              <div className="p-3.5 sm:p-4 border-r border-[#E4DFD4] flex items-center font-bold text-[#1A2420] text-sm sm:text-base bg-white select-none">
                 টাকার পরিমাণ
               </div>
               <div className="p-3 sm:p-4 flex flex-col justify-center bg-white space-y-2">
@@ -521,7 +521,7 @@ export default function PostingSection({
                     value={amount}
                     onChange={(e) => setAmount(cleanNumericInput(e.target.value))}
                     placeholder="টাকার পরিমাণ লিখুন"
-                    className="w-full text-slate-900 font-extrabold text-base sm:text-lg outline-none placeholder:text-slate-400 placeholder:font-normal bg-transparent"
+                    className="w-full text-[#17223B] font-extrabold text-base sm:text-lg outline-none placeholder:text-slate-400 placeholder:font-normal bg-transparent"
                   />
                 </div>
 
@@ -533,7 +533,7 @@ export default function PostingSection({
                       key={quickVal}
                       type="button"
                       onClick={() => setAmount(quickVal.toString())}
-                      className="px-2 py-0.5 bg-slate-100 hover:bg-blue-50 hover:text-blue-700 border border-slate-200 hover:border-blue-300 rounded-lg text-[11px] font-bold text-slate-700 transition-colors cursor-pointer select-none active:scale-95"
+                      className="px-2 py-0.5 bg-[#EDE9E0] hover:bg-blue-50 hover:text-blue-700 border border-[#E4DFD4] hover:border-blue-300 rounded-lg text-[11px] font-bold text-[#2F343D] transition-colors cursor-pointer select-none active:scale-95"
                     >
                       +{toBanglaNum(quickVal)}
                     </button>
@@ -552,8 +552,8 @@ export default function PostingSection({
             </div>
 
             {/* Row 2: চাঁদা দাতার নাম (for income) / প্রাপক বা ব্যয়ের খাত (for expense) */}
-            <div className="grid grid-cols-[105px_1fr] sm:grid-cols-[130px_1fr] border-b border-slate-200">
-              <div className="p-3.5 sm:p-4 border-r border-slate-200 flex items-center font-bold text-slate-800 text-sm sm:text-base bg-white select-none">
+            <div className="grid grid-cols-[105px_1fr] sm:grid-cols-[130px_1fr] border-b border-[#E4DFD4]">
+              <div className="p-3.5 sm:p-4 border-r border-[#E4DFD4] flex items-center font-bold text-[#1A2420] text-sm sm:text-base bg-white select-none">
                 {type === 'income' ? 'চাঁদা দাতার নাম' : 'ব্যয়ের খাত / প্রাপক'}
               </div>
               <div className="p-3 sm:p-4 flex items-center bg-white">
@@ -566,14 +566,14 @@ export default function PostingSection({
                       ? 'চাঁদা দাতার নাম লিখুন (ঐচ্ছিক)'
                       : 'প্রাপকের নাম বা ব্যয়ের খাত লিখুন'
                   }
-                  className="w-full text-slate-900 font-semibold text-sm sm:text-base outline-none placeholder:text-slate-400 placeholder:font-normal bg-transparent"
+                  className="w-full text-[#17223B] font-semibold text-sm sm:text-base outline-none placeholder:text-slate-400 placeholder:font-normal bg-transparent"
                 />
               </div>
             </div>
 
             {/* Row 3: বিবরণ (আয়ের ক্ষেত্রে চাঁদা দাতার নাম ও বিবরণে বাড়ির নাম সিলেক্ট করার ব্যবস্থা) */}
             <div className="grid grid-cols-[105px_1fr] sm:grid-cols-[130px_1fr]">
-              <div className="p-3.5 sm:p-4 border-r border-slate-200 flex items-center font-bold text-slate-800 text-sm sm:text-base bg-white select-none">
+              <div className="p-3.5 sm:p-4 border-r border-[#E4DFD4] flex items-center font-bold text-[#1A2420] text-sm sm:text-base bg-white select-none">
                 বিবরণ
               </div>
               
@@ -582,10 +582,10 @@ export default function PostingSection({
                 {/* Income: Searchable House Selector & Description */}
                 {type === 'income' ? (
                   <>
-                    <div className="space-y-2 bg-slate-50/80 p-2.5 sm:p-3.5 rounded-2xl border border-slate-200">
+                    <div className="space-y-2 bg-[#F6F4EF]/80 p-2.5 sm:p-3.5 rounded-2xl border border-[#E4DFD4]">
                       
                       <div className="flex items-center justify-between gap-2 flex-wrap">
-                        <label htmlFor="house-select-dropdown" className="text-xs font-black text-slate-800 flex items-center gap-1.5 select-none">
+                        <label htmlFor="house-select-dropdown" className="text-xs font-black text-[#1A2420] flex items-center gap-1.5 select-none">
                           <Building2 className="w-4 h-4 text-blue-600" />
                           <span>বাড়ির নাম নির্বাচন করুন:</span>
                         </label>
@@ -638,7 +638,7 @@ export default function PostingSection({
                                 setNewHouseInput('');
                                 setNewHouseError('');
                               }}
-                              className="text-slate-400 hover:text-slate-700 p-0.5 cursor-pointer"
+                              className="text-slate-400 hover:text-[#2F343D] p-0.5 cursor-pointer"
                               title="বন্ধ করুন"
                             >
                               <X className="w-3.5 h-3.5" />
@@ -661,7 +661,7 @@ export default function PostingSection({
                                 }
                               }}
                               placeholder="নতুন বাড়ির নাম লিখুন (যেমন: কবিরাজ বাড়ী)..."
-                              className="flex-1 bg-white border border-blue-300 rounded-lg px-3 py-1.5 text-xs sm:text-sm font-bold text-slate-900 outline-none focus:ring-2 focus:ring-blue-500 shadow-2xs"
+                              className="flex-1 bg-white border border-blue-300 rounded-lg px-3 py-1.5 text-xs sm:text-sm font-bold text-[#17223B] outline-none focus:ring-2 focus:ring-blue-500 shadow-2xs"
                             />
                             <button
                               type="button"
@@ -693,13 +693,13 @@ export default function PostingSection({
                           value={houseSearchQuery}
                           onChange={(e) => setHouseSearchQuery(e.target.value)}
                           placeholder="বাড়ির নাম দিয়ে সার্চ করুন (যেমন: বৈদ্য, চৌধুরী, খান...)"
-                          className="w-full bg-white border border-slate-300 rounded-xl pl-9 pr-8 py-2 text-xs sm:text-sm font-semibold text-slate-900 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition-all placeholder:text-slate-400 placeholder:font-normal"
+                          className="w-full bg-white border border-[#CFC9BC] rounded-xl pl-9 pr-8 py-2 text-xs sm:text-sm font-semibold text-[#17223B] outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 transition-all placeholder:text-slate-400 placeholder:font-normal"
                         />
                         {houseSearchQuery && (
                           <button
                             type="button"
                             onClick={() => setHouseSearchQuery('')}
-                            className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 p-1 cursor-pointer"
+                            className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-[#2F343D] p-1 cursor-pointer"
                             title="সার্চ মুছুন"
                           >
                             <X className="w-3.5 h-3.5" />
@@ -709,8 +709,8 @@ export default function PostingSection({
 
                       {/* Quick Action when search term is not an existing house */}
                       {houseSearchQuery.trim() && !allHouses.some(h => h.trim().toLowerCase() === houseSearchQuery.trim().toLowerCase()) && (
-                        <div className="p-2 bg-amber-50 border border-amber-200 rounded-xl flex items-center justify-between gap-2 animate-fade-in">
-                          <span className="text-xs text-amber-900 font-medium truncate">
+                        <div className="p-2 bg-[#FAF6EC] border border-[#E6D5B0] rounded-xl flex items-center justify-between gap-2 animate-fade-in">
+                          <span className="text-xs text-[#593C08] font-medium truncate">
                             💡 <strong className="font-bold">"{houseSearchQuery.trim()}"</strong> তালিকায় নেই
                           </span>
                           <button
@@ -738,7 +738,7 @@ export default function PostingSection({
                               setSelectedHouse(val);
                             }
                           }}
-                          className="w-full bg-white border border-slate-300 rounded-xl px-3 py-2.5 text-slate-800 text-xs sm:text-sm font-bold focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none cursor-pointer shadow-2xs"
+                          className="w-full bg-white border border-[#CFC9BC] rounded-xl px-3 py-2.5 text-[#1A2420] text-xs sm:text-sm font-bold focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none cursor-pointer shadow-2xs"
                         >
                           <option value="">-- ড্রপডাউন মেনু থেকে বাড়ি বেছে নিন ({filteredHouses.length}টি বাড়ি) --</option>
                           <option value="">🚫 কোনো নির্দিষ্ট বাড়ি নয় (সাধারণ অনুদান)</option>
@@ -757,7 +757,7 @@ export default function PostingSection({
 
                       {/* 3. Interactive Quick-Tap House Pills */}
                       <div className="pt-1">
-                        <div className="flex items-center justify-between text-[11px] text-slate-500 font-bold mb-1.5 px-0.5 select-none">
+                        <div className="flex items-center justify-between text-[11px] text-[#646873] font-bold mb-1.5 px-0.5 select-none">
                           <span>বা সরাসরি ট্যাপ করুন:</span>
                           {selectedHouse && (
                             <button
@@ -774,14 +774,14 @@ export default function PostingSection({
                           )}
                         </div>
 
-                        <div className="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto p-1.5 bg-white border border-slate-200 rounded-xl">
+                        <div className="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto p-1.5 bg-white border border-[#E4DFD4] rounded-xl">
                           <button
                             type="button"
                             onClick={() => setSelectedHouse('')}
                             className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer select-none active:scale-95 ${
                               !selectedHouse
                                 ? 'bg-slate-800 text-white shadow-xs'
-                                : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                                : 'bg-[#EDE9E0] text-[#4A524D] hover:bg-slate-200'
                             }`}
                           >
                             সাধারণ অনুদান
@@ -799,7 +799,7 @@ export default function PostingSection({
                                 className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer select-none flex items-center gap-1 active:scale-95 ${
                                   isSel
                                     ? 'bg-blue-600 text-white shadow-xs ring-2 ring-blue-300'
-                                    : 'bg-slate-100 text-slate-800 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200'
+                                    : 'bg-[#EDE9E0] text-[#1A2420] hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200'
                                 }`}
                               >
                                 <span>🏡</span>
@@ -813,9 +813,9 @@ export default function PostingSection({
                             <button
                               type="button"
                               onClick={() => handleCreateHouse(houseSearchQuery.trim())}
-                              className="px-3 py-1.5 bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300 rounded-lg text-xs font-bold cursor-pointer flex items-center gap-1.5 shadow-2xs active:scale-95"
+                              className="px-3 py-1.5 bg-amber-100 hover:bg-amber-200 text-[#593C08] border border-[#D8BE84] rounded-lg text-xs font-bold cursor-pointer flex items-center gap-1.5 shadow-2xs active:scale-95"
                             >
-                              <Plus className="w-3.5 h-3.5 text-amber-700" />
+                              <Plus className="w-3.5 h-3.5 text-[#825D1D]" />
                               <span>+ "{houseSearchQuery.trim()}" নতুন বাড়ি হিসেবে সৃষ্টি ও সিলেক্ট করুন</span>
                             </button>
                           )}
@@ -829,14 +829,14 @@ export default function PostingSection({
                       value={description}
                       onChange={(e) => setDescription(e.target.value)}
                       placeholder="আয়ের কারণ বা অতিরিক্ত বিবরণ (যেমন: বাৎসরিক অনুদান / ৫ম কিস্তি)"
-                      className="w-full text-slate-800 font-medium text-xs sm:text-sm outline-none placeholder:text-slate-400 bg-white border border-slate-200 rounded-xl px-3 py-2 focus:border-blue-400 focus:bg-white transition-all shadow-2xs"
+                      className="w-full text-[#1A2420] font-medium text-xs sm:text-sm outline-none placeholder:text-slate-400 bg-white border border-[#E4DFD4] rounded-xl px-3 py-2 focus:border-blue-400 focus:bg-white transition-all shadow-2xs"
                     />
                   </>
                 ) : (
                   /* Expense: Category selection & detailed description (Both 100% optional, no auto-selection) */
-                  <div className="space-y-2 bg-slate-50/80 p-2.5 sm:p-3.5 rounded-2xl border border-slate-200">
+                  <div className="space-y-2 bg-[#F6F4EF]/80 p-2.5 sm:p-3.5 rounded-2xl border border-[#E4DFD4]">
                     <div className="flex items-center justify-between gap-2 flex-wrap">
-                      <label htmlFor="expense-category-select" className="text-xs font-black text-slate-800 flex items-center gap-1.5 select-none">
+                      <label htmlFor="expense-category-select" className="text-xs font-black text-[#1A2420] flex items-center gap-1.5 select-none">
                         <span>ব্যয়ের খাত নির্বাচন (ঐচ্ছিক):</span>
                       </label>
                       {expenseCategory && (
@@ -856,7 +856,7 @@ export default function PostingSection({
                         id="expense-category-select"
                         value={expenseCategory}
                         onChange={(e) => setExpenseCategory(e.target.value)}
-                        className="w-full bg-white border border-slate-300 rounded-xl px-3 py-2.5 text-slate-800 text-xs sm:text-sm font-bold focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none cursor-pointer transition-all shadow-2xs"
+                        className="w-full bg-white border border-[#CFC9BC] rounded-xl px-3 py-2.5 text-[#1A2420] text-xs sm:text-sm font-bold focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none cursor-pointer transition-all shadow-2xs"
                       >
                         <option value="">-- ব্যয়ের খাত বেছে নিন (ঐচ্ছিক, স্বয়ংক্রিয় নয়) --</option>
                         {GENERAL_EXPENSE_CATEGORIES.map((cat) => (
@@ -873,7 +873,7 @@ export default function PostingSection({
                       value={description}
                       onChange={(e) => setDescription(e.target.value)}
                       placeholder="ব্যয়ের কারণ বা বিবরণ লিখুন (ঐচ্ছিক - খালি রেখেও পোস্টিং করা যাবে)"
-                      className="w-full text-slate-800 font-medium text-xs sm:text-sm outline-none placeholder:text-slate-400 bg-white border border-slate-200 rounded-xl px-3 py-2 focus:border-red-400 focus:bg-white transition-all shadow-2xs"
+                      className="w-full text-[#1A2420] font-medium text-xs sm:text-sm outline-none placeholder:text-slate-400 bg-white border border-[#E4DFD4] rounded-xl px-3 py-2 focus:border-red-400 focus:bg-white transition-all shadow-2xs"
                     />
                   </div>
                 )}
@@ -911,13 +911,13 @@ export default function PostingSection({
           FINANCIAL SUMMARY CARDS (CURRENT YEAR)
           ======================================================== */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4">
-        <div className="bg-white border border-emerald-200 rounded-2xl p-4 shadow-2xs flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+        <div className="bg-white border border-[#C9D4E8] rounded-2xl p-4 shadow-2xs flex items-center gap-3">
+          <div className="w-10 h-10 rounded-xl bg-[#EDF1F8] text-[#243B6B] flex items-center justify-center shrink-0">
             <TrendingUp className="w-5 h-5" />
           </div>
           <div>
-            <p className="text-[11px] font-bold text-emerald-800">মোট জমা / আয় ({toBanglaNum(selectedYear)})</p>
-            <p className="text-base sm:text-lg font-black text-emerald-900">
+            <p className="text-[11px] font-bold text-[#17223B]">মোট জমা / আয় ({toBanglaNum(selectedYear)})</p>
+            <p className="text-base sm:text-lg font-black text-[#10192B]">
               ৳ {toBanglaNum(totalIncome.toLocaleString('bn-BD'))}
             </p>
           </div>
@@ -951,31 +951,31 @@ export default function PostingSection({
       {/* ========================================================
           RECENT POSTINGS LIST (সাম্প্রতিক পোস্টিং সমূহ)
           ======================================================== */}
-      <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
+      <div className="bg-white rounded-2xl border border-[#E4DFD4] overflow-hidden shadow-xs">
         
         {/* List Header & Search Filter */}
-        <div className="p-4 bg-slate-50 border-b border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div className="p-4 bg-[#F6F4EF] border-b border-[#E4DFD4] flex flex-col sm:flex-row items-center justify-between gap-3">
           <div>
-            <h3 className="font-black text-slate-900 text-sm sm:text-base flex items-center gap-2">
+            <h3 className="font-black text-[#17223B] text-sm sm:text-base flex items-center gap-2">
               <Receipt className="w-4 h-4 text-blue-600" />
               <span>সাম্প্রতিক পোস্টিং রেকর্ড ({toBanglaNum(selectedYear)})</span>
-              <span className="text-xs bg-slate-200 text-slate-700 px-2 py-0.5 rounded-full font-bold">
+              <span className="text-xs bg-slate-200 text-[#2F343D] px-2 py-0.5 rounded-full font-bold">
                 {toBanglaNum(filteredRecentPostings.length)} টি
               </span>
             </h3>
-            <p className="text-xs text-slate-500 mt-0.5">
+            <p className="text-xs text-[#646873] mt-0.5">
               সর্বশেষ এন্ট্রি করা পোস্টিংগুলো এখানে প্রদর্শিত হচ্ছে
             </p>
           </div>
 
           <div className="flex items-center gap-2 w-full sm:w-auto">
             {/* Type Filter Pills */}
-            <div className="flex bg-white border border-slate-200 rounded-xl p-0.5 text-xs font-bold">
+            <div className="flex bg-white border border-[#E4DFD4] rounded-xl p-0.5 text-xs font-bold">
               <button
                 type="button"
                 onClick={() => setPostingFilter('all')}
                 className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
-                  postingFilter === 'all' ? 'bg-slate-800 text-white' : 'text-slate-600 hover:text-slate-900'
+                  postingFilter === 'all' ? 'bg-slate-800 text-white' : 'text-[#4A524D] hover:text-[#17223B]'
                 }`}
               >
                 সকল
@@ -984,7 +984,7 @@ export default function PostingSection({
                 type="button"
                 onClick={() => setPostingFilter('income')}
                 className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
-                  postingFilter === 'income' ? 'bg-emerald-600 text-white' : 'text-slate-600 hover:text-emerald-700'
+                  postingFilter === 'income' ? 'bg-[#243B6B] text-white' : 'text-[#4A524D] hover:text-[#243B6B]'
                 }`}
               >
                 আয়
@@ -993,7 +993,7 @@ export default function PostingSection({
                 type="button"
                 onClick={() => setPostingFilter('expense')}
                 className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
-                  postingFilter === 'expense' ? 'bg-red-600 text-white' : 'text-slate-600 hover:text-red-700'
+                  postingFilter === 'expense' ? 'bg-red-600 text-white' : 'text-[#4A524D] hover:text-red-700'
                 }`}
               >
                 ব্যয়
@@ -1008,7 +1008,7 @@ export default function PostingSection({
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 placeholder="খুঁজুন..."
-                className="w-full bg-white border border-slate-200 rounded-xl pl-8 pr-3 py-1 text-xs outline-none focus:border-blue-500"
+                className="w-full bg-white border border-[#E4DFD4] rounded-xl pl-8 pr-3 py-1 text-xs outline-none focus:border-blue-500"
               />
             </div>
           </div>
@@ -1016,14 +1016,14 @@ export default function PostingSection({
 
         {/* Table / List */}
         {filteredRecentPostings.length === 0 ? (
-          <div className="p-8 text-center text-slate-500">
+          <div className="p-8 text-center text-[#646873]">
             <p className="font-bold text-sm">এই বছরে কোনো পোস্টিং পাওয়া যায়নি</p>
             <p className="text-xs text-slate-400 mt-1">উপরের ফর্ম থেকে নতুন পোস্টিং সংরক্ষণ করুন</p>
           </div>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs sm:text-sm">
-              <thead className="bg-slate-100/75 border-b border-slate-200 text-slate-700 font-extrabold">
+              <thead className="bg-[#EDE9E0]/75 border-b border-[#E4DFD4] text-[#2F343D] font-extrabold">
                 <tr>
                   <th className="py-2.5 px-3 text-center w-10">ক্রম</th>
                   <th className="py-2.5 px-3">তারিখ</th>
@@ -1036,30 +1036,30 @@ export default function PostingSection({
               </thead>
               <tbody className="divide-y divide-slate-100">
                 {filteredRecentPostings.map((tx, idx) => (
-                  <tr key={tx.id} className="hover:bg-slate-50/80 transition-colors">
-                    <td className="py-2.5 px-3 text-center font-bold text-slate-500">
+                  <tr key={tx.id} className="hover:bg-[#F6F4EF]/80 transition-colors">
+                    <td className="py-2.5 px-3 text-center font-bold text-[#646873]">
                       {toBanglaNum(idx + 1)}
                     </td>
-                    <td className="py-2.5 px-3 font-semibold text-slate-800 whitespace-nowrap">
+                    <td className="py-2.5 px-3 font-semibold text-[#1A2420] whitespace-nowrap">
                       {formatDisplayDate(tx.date)}
                     </td>
                     <td className="py-2.5 px-3 text-center whitespace-nowrap">
                       <span
                         className={`inline-block px-2 py-0.5 rounded-md font-extrabold text-[11px] ${
                           tx.type === 'income'
-                            ? 'bg-emerald-100 text-emerald-800'
+                            ? 'bg-[#E6ECF6] text-[#17223B]'
                             : 'bg-red-100 text-red-800'
                         }`}
                       >
                         {tx.type === 'income' ? 'আয়' : 'ব্যয়'}
                       </span>
                     </td>
-                    <td className="py-2.5 px-3 font-bold text-slate-900">
+                    <td className="py-2.5 px-3 font-bold text-[#17223B]">
                       {tx.donorName || '-'}
                     </td>
-                    <td className="py-2.5 px-3 text-slate-700">
+                    <td className="py-2.5 px-3 text-[#2F343D]">
                       <div className="flex flex-col">
-                        <span className="font-semibold text-slate-900">{tx.description || tx.category}</span>
+                        <span className="font-semibold text-[#17223B]">{tx.description || tx.category}</span>
                         {tx.houseName && (
                           <span className="text-[11px] text-blue-700 font-bold flex items-center gap-1 mt-0.5">
                             <Building2 className="w-3 h-3 inline" /> {tx.houseName}
@@ -1068,7 +1068,7 @@ export default function PostingSection({
                       </div>
                     </td>
                     <td className="py-2.5 px-3 text-right font-black whitespace-nowrap">
-                      <span className={tx.type === 'income' ? 'text-emerald-700' : 'text-red-600'}>
+                      <span className={tx.type === 'income' ? 'text-[#243B6B]' : 'text-red-600'}>
                         {tx.type === 'income' ? '+' : '-'} ৳ {toBanglaNum(tx.amount.toLocaleString('bn-BD'))}
                       </span>
                     </td>
@@ -1107,7 +1107,7 @@ export default function PostingSection({
         <button
           type="button"
           onClick={() => onNavigate && onNavigate('house-donations')}
-          className="text-xs font-bold text-emerald-700 hover:text-emerald-900 flex items-center gap-1.5 cursor-pointer"
+          className="text-xs font-bold text-[#243B6B] hover:text-[#10192B] flex items-center gap-1.5 cursor-pointer"
         >
           <span>বাড়িভিত্তিক চাঁদা তালিকা ও কালেকশন</span>
           <ArrowRight className="w-3.5 h-3.5" />
@@ -1119,14 +1119,14 @@ export default function PostingSection({
           ======================================================== */}
       {showPasswordModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs animate-fade-in">
-          <div className="bg-white rounded-3xl p-6 sm:p-8 max-w-sm w-full shadow-2xl border border-slate-200 text-center space-y-4">
-            <div className="w-12 h-12 rounded-2xl bg-amber-50 border border-amber-200 text-amber-600 flex items-center justify-center mx-auto">
+          <div className="bg-white rounded-3xl p-6 sm:p-8 max-w-sm w-full shadow-2xl border border-[#E4DFD4] text-center space-y-4">
+            <div className="w-12 h-12 rounded-2xl bg-[#FAF6EC] border border-[#E6D5B0] text-amber-600 flex items-center justify-center mx-auto">
               <KeyRound className="w-6 h-6" />
             </div>
 
             <div>
-              <h3 className="font-extrabold text-slate-900 text-lg">অ্যাডমিন পাসওয়ার্ড</h3>
-              <p className="text-xs text-slate-500 mt-1">
+              <h3 className="font-extrabold text-[#17223B] text-lg">অ্যাডমিন পাসওয়ার্ড</h3>
+              <p className="text-xs text-[#646873] mt-1">
                 পোস্টিং সংরক্ষণ করতে অনুগ্রহ করে নির্ধারিত অ্যাডমিন পাসওয়ার্ড প্রদান করুন
               </p>
             </div>
@@ -1139,7 +1139,7 @@ export default function PostingSection({
                 value={passwordInput}
                 onChange={(e) => setPasswordInput(e.target.value)}
                 placeholder="পাসওয়ার্ড লিখুন..."
-                className="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-2.5 text-center font-bold text-slate-900 outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl px-4 py-2.5 text-center font-bold text-[#17223B] outline-none focus:ring-2 focus:ring-blue-500"
               />
 
               {passwordError && (
@@ -1154,7 +1154,7 @@ export default function PostingSection({
                     setPasswordInput('');
                     setPasswordError('');
                   }}
-                  className="flex-1 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-bold hover:bg-slate-50 cursor-pointer"
+                  className="flex-1 py-2 rounded-xl border border-[#CFC9BC] text-[#2F343D] text-xs font-bold hover:bg-[#F6F4EF] cursor-pointer"
                 >
                   বাতিল
                 </button>

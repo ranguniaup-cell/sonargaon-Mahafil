@@ -123,7 +123,7 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
   }, [mahfilDetails.targetDate]);
 
   return (
-    <div id="home-section" className="space-y-10 pb-16 animate-fade-in text-[#3c3c3c]">
+    <div id="home-section" className="space-y-10 pb-16 animate-fade-in text-[#2F343D]">
       {/* 1st Top Section: Pure Clean Photo Gallery Slider */}
       {photos.length > 0 && (
         <PhotoGallerySection
@@ -134,50 +134,50 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
       )}
 
       {/* Hero Banner Section */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#064e3b] via-[#0d9488] to-[#0f766e] border-2 border-[#d97706] p-5 sm:p-6 md:pb-12 lg:py-8 lg:px-10 shadow-xl text-center">
+      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#10192B] via-[#18243E] to-[#233457] border border-[#A97D32]/45 p-5 sm:p-6 md:pb-14 lg:py-10 lg:px-10 shadow-xl text-center">
         {/* Share and QR Code in the upper right corner */}
-        <div className="absolute top-3 right-3 flex items-center space-x-1.5 z-20">
+        <div className="absolute top-3.5 right-3.5 flex items-center space-x-2 z-20">
           <button
             onClick={handleShareClick}
-            className={`flex items-center space-x-1 px-2.5 py-1.5 rounded-lg font-bold border text-[10px] sm:text-xs cursor-pointer shadow-sm transition duration-200 ${
+            className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-lg font-bold border text-[11px] sm:text-xs cursor-pointer shadow-xs transition duration-150 ${
               copied
-                ? 'bg-emerald-600 text-white border-emerald-500'
-                : 'bg-white/95 hover:bg-white text-[#064e3b] border-[#cbd5e1]'
+                ? 'bg-[#243B6B] text-white border-[#E2C27D]'
+                : 'bg-[#F6F4EF]/95 hover:bg-white text-[#17223B] border-[#CFC9BC]'
             }`}
             title="লিংক কপি করুন"
           >
-            {copied ? <Check className="h-3.5 w-3.5 animate-pulse" /> : <Share2 className="h-3.5 w-3.5 text-[#d97706]" />}
+            {copied ? <Check className="h-3.5 w-3.5 text-[#E2C27D]" /> : <Share2 className="h-3.5 w-3.5 text-[#825D1D]" />}
             <span>{copied ? 'কপিড!' : 'শেয়ার'}</span>
           </button>
 
           <div className="relative">
             <button
               onClick={() => setShowQrPopover(!showQrPopover)}
-              className={`flex items-center space-x-1 px-2.5 py-1.5 rounded-lg font-bold border text-[10px] sm:text-xs cursor-pointer shadow-sm transition duration-200 ${
+              className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-lg font-bold border text-[11px] sm:text-xs cursor-pointer shadow-xs transition duration-150 ${
                 showQrPopover
-                  ? 'bg-[#d97706] text-white border-[#d97706]'
-                  : 'bg-white/95 hover:bg-white text-[#064e3b] border-[#cbd5e1]'
+                  ? 'bg-[#A97D32] text-white border-[#A97D32]'
+                  : 'bg-[#F6F4EF]/95 hover:bg-white text-[#17223B] border-[#CFC9BC]'
               }`}
               title="কিউ আর কোড দেখুন"
             >
-              <QrCode className="h-3.5 w-3.5 text-[#0f766e]" />
+              <QrCode className={`h-3.5 w-3.5 ${showQrPopover ? 'text-white' : 'text-[#243B6B]'}`} />
               <span>QR Code</span>
             </button>
 
             {showQrPopover && (
-              <div className="absolute right-0 mt-2 w-48 bg-white border-2 border-[#d97706] rounded-xl p-3 shadow-xl z-30 animate-fade-in text-center flex flex-col items-center">
-                <span className="text-[10px] font-bold text-[#064e3b] mb-1.5 block">মোবাইলে স্ক্যান করুন:</span>
+              <div className="absolute right-0 mt-2 w-48 bg-white border border-[#A97D32] rounded-xl p-3 shadow-xl z-30 animate-fade-in text-center flex flex-col items-center">
+                <span className="text-[10px] font-bold text-[#17223B] mb-1.5 block">মোবাইলে স্ক্যান করুন:</span>
                 <img
                   src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://sonargaon-celebration-council-435217603340.asia-southeast1.run.app"
                   alt="QR Code"
-                  className="w-32 h-32 border border-gray-100 p-1 bg-white rounded-lg shadow-sm"
+                  className="w-32 h-32 border border-[#E4DFD4] p-1 bg-white rounded-lg shadow-xs"
                 />
-                <p className="text-[9px] text-gray-500 mt-1.5 leading-tight font-light">
+                <p className="text-[9px] text-[#646873] mt-1.5 leading-tight font-light">
                   এই কিউআর কোডটি স্ক্যান করে যেকোনো মোবাইলে সরাসরি সাইটটি ওপেন করুন।
                 </p>
                 <button
                   onClick={() => setShowQrPopover(false)}
-                  className="text-[9px] text-[#0f766e] font-bold mt-2 hover:underline cursor-pointer"
+                  className="text-[10px] text-[#243B6B] font-bold mt-2 hover:underline cursor-pointer"
                 >
                   বন্ধ করুন
                 </button>
@@ -186,54 +186,53 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
           </div>
         </div>
 
-        {/* Decorative elements */}
-        <div className="absolute top-0 left-0 w-32 h-32 bg-[#d97706]/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-0 right-0 w-48 h-48 bg-[#f8fafc]/10 rounded-full blur-3xl"></div>
+        {/* Subtle Architectural Radial Glow */}
+        <div className="absolute -top-12 -left-12 w-56 h-56 bg-[#A97D32]/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div className="absolute -bottom-16 -right-12 w-64 h-64 bg-[#E2C27D]/10 rounded-full blur-3xl pointer-events-none"></div>
         
-        <div className="max-w-3xl mx-auto flex flex-col items-center">
+        <div className="max-w-3xl mx-auto flex flex-col items-center relative z-10">
           {/* Official Parishad Logo */}
-          <div className="relative mb-3.5 group">
-            <div className="absolute -inset-1.5 bg-gradient-to-r from-[#d97706] to-[#f59e0b] rounded-full blur-md opacity-75 group-hover:opacity-100 transition duration-300"></div>
+          <div className="mb-4">
             <img
               src={logo}
               onError={handleLogoError}
               alt="পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ লোগো"
-              className="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full border-3 border-[#d97706] object-cover shadow-2xl bg-white p-0.5"
+              className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full border-2 border-[#E2C27D] ring-4 ring-[#E2C27D]/20 object-cover shadow-xl bg-white p-0.5"
               referrerPolicy="no-referrer"
             />
           </div>
 
-          <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white border border-white/20 mb-3 tracking-wide font-mono shadow-inner">
+          <span className="inline-flex items-center px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-[#10192B]/60 text-[#E2C27D] border border-[#E2C27D]/30 mb-3 tracking-wide font-serif">
             بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
           </span>
 
-          <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-extrabold text-[#f8fafc] tracking-tight leading-tight mb-2 drop-shadow-md">
+          <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-extrabold text-[#F6F4EF] tracking-tight leading-tight mb-2.5 text-balance">
             সোনার গাঁও পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ
           </h1>
 
-          <p className="text-[#f8fafc]/90 text-[11px] sm:text-xs md:text-sm max-w-2xl leading-relaxed mb-4 font-light">
+          <p className="text-[#F6F4EF]/85 text-[11px] sm:text-xs md:text-sm max-w-2xl leading-relaxed mb-5 font-light">
             “সোনারগাঁও, রাঙ্গুনিয়া, চট্টগ্রাম” এর ঐতিহ্যবাহী ঈদে মিলাদুন্নবী (দঃ) উদযাপন ও জশনে জুলুস বর্ণাঢ্য এবং সুশৃঙ্খলভাবে সম্পন্ন করার লক্ষ্যে গঠিত উদযাপন পরিষদ।
           </p>
 
-          <div className="flex flex-row flex-wrap justify-center gap-2 mt-1 md:absolute md:bottom-3 md:right-4">
+          <div className="flex flex-row flex-wrap justify-center gap-2.5 mt-1 md:absolute md:bottom-0 md:right-0">
             <button
               onClick={() => onNavigate('committee')}
-              className="flex items-center justify-center space-x-1 px-3.5 py-1.5 bg-[#d97706] hover:bg-[#a38c5b] text-white font-bold rounded-lg shadow-md transition duration-200 text-xs cursor-pointer"
+              className="flex items-center justify-center space-x-1.5 px-4 py-2 bg-[#A97D32] hover:bg-[#8F6824] text-white font-bold rounded-lg shadow-sm transition duration-150 text-xs cursor-pointer"
             >
               <span>পরিষদ কমিটি দেখুন</span>
-              <ChevronRight className="h-3 w-3" />
+              <ChevronRight className="h-3.5 w-3.5" />
             </button>
             {isAdminLoggedIn && (
               <button
                 onClick={() => onNavigate('house-report')}
-                className="flex items-center justify-center space-x-1 px-3.5 py-1.5 bg-[#064e3b] hover:bg-[#042f2e] border border-[#d97706]/40 hover:border-[#d97706] text-white rounded-lg font-bold transition duration-200 text-xs cursor-pointer shadow-md"
+                className="flex items-center justify-center space-x-1.5 px-4 py-2 bg-[#10192B]/80 hover:bg-[#10192B] border border-[#E2C27D]/40 hover:border-[#E2C27D] text-[#F6F4EF] rounded-lg font-bold transition duration-150 text-xs cursor-pointer shadow-sm"
               >
                 <span>বাড়ি রিপোর্ট ও শিট</span>
               </button>
             )}
             <button
               onClick={() => onNavigate('finance')}
-              className="flex items-center justify-center space-x-1 px-3.5 py-1.5 bg-[#0f766e]/80 hover:bg-[#0f766e] border border-[#d97706]/30 hover:border-[#d97706] text-white rounded-lg font-bold transition duration-200 text-xs cursor-pointer"
+              className="flex items-center justify-center space-x-1.5 px-4 py-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white rounded-lg font-bold transition duration-150 text-xs cursor-pointer"
             >
               <span>আয়-ব্যয় হিসাব</span>
             </button>
@@ -242,64 +241,62 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
       </section>
 
       {/* Islamic Verse / Quote Block */}
-      <section className="bg-[#f1f5f9] border border-[#cbd5e1] rounded-2xl p-6 sm:p-8 relative">
-        <div className="absolute top-4 left-4 text-4xl text-[#d97706]/10 font-serif">“</div>
-        <div className="text-center max-w-3xl mx-auto space-y-4">
-          <p className="text-[#064e3b] text-lg sm:text-xl font-bold font-serif leading-relaxed italic">
+      <section className="bg-[#EDE9E0] border border-[#CFC9BC] rounded-2xl p-6 sm:p-8 relative">
+        <div className="text-center max-w-3xl mx-auto space-y-3.5">
+          <p className="text-[#17223B] text-lg sm:text-xl font-bold font-serif leading-relaxed">
             "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ"
           </p>
-          <p className="text-[#3c3c3c] text-base sm:text-lg font-medium leading-relaxed">
+          <p className="text-[#2F343D] text-base sm:text-lg font-medium leading-relaxed">
             "আমি আপনাকে সমগ্র বিশ্বজগতের জন্য রহমতস্বরূপই প্রেরণ করেছি।"
           </p>
-          <p className="text-[#0f766e] text-xs font-mono tracking-wider font-semibold">
+          <p className="text-[#825D1D] text-xs tracking-wide font-semibold">
             — আল-কুরআন, সূরা আল-আম্বিয়া, আয়াত: ১০৭
           </p>
         </div>
-        <div className="absolute bottom-2 right-4 text-4xl text-[#d97706]/10 font-serif">”</div>
       </section>
 
       {/* Countdown & Event Details Panel */}
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
         {/* Grand Mahfil Information Card */}
-        <div className="lg:col-span-7 bg-white/60 border border-[#cbd5e1] rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-sm">
+        <div className="lg:col-span-7 bg-white border border-[#E4DFD4] rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-xs">
           <div>
-            <h2 className="text-xl sm:text-2xl font-bold text-[#064e3b] border-b border-[#cbd5e1] pb-3 mb-6 flex items-center space-x-2">
-              <Calendar className="h-5 w-5 text-[#0f766e]" />
+            <h2 className="text-xl sm:text-2xl font-bold text-[#17223B] border-b border-[#E4DFD4] pb-3.5 mb-6 flex items-center space-x-2.5">
+              <Calendar className="h-5 w-5 text-[#243B6B]" />
               <span>আসন্ন পবিত্র মাহফিল ও জুলুস বিবরণী</span>
             </h2>
 
             <div className="space-y-5">
               <div className="flex items-start space-x-4">
-                <div className="p-3 bg-[#f1f5f9] border border-[#cbd5e1] rounded-xl text-[#0f766e]">
+                <div className="p-3 bg-[#EDE9E0] border border-[#E4DFD4] rounded-xl text-[#243B6B]">
                   <Calendar className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="text-xs text-[#0f766e] font-semibold">নির্ধারিত তারিখ</h4>
-                  <p className="text-[#3c3c3c] text-sm sm:text-base font-bold mt-0.5">
+                  <h4 className="text-xs text-[#825D1D] font-semibold">নির্ধারিত তারিখ</h4>
+                  <p className="text-[#17223B] text-sm sm:text-base font-bold mt-0.5">
                     {mahfilDetails.date}
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start space-x-4">
-                <div className="p-3 bg-[#f1f5f9] border border-[#cbd5e1] rounded-xl text-[#0f766e]">
+                <div className="p-3 bg-[#EDE9E0] border border-[#E4DFD4] rounded-xl text-[#243B6B]">
                   <Clock className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="text-xs text-[#0f766e] font-semibold">সময়সূচী</h4>
-                  <p className="text-[#3c3c3c] text-sm sm:text-base font-bold mt-0.5">
+                  <h4 className="text-xs text-[#825D1D] font-semibold">সময়সূচী</h4>
+                  <p className="text-[#17223B] text-sm sm:text-base font-bold mt-0.5">
                     {mahfilDetails.time}
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start space-x-4">
-                <div className="p-3 bg-[#f1f5f9] border border-[#cbd5e1] rounded-xl text-[#0f766e]">
+                <div className="p-3 bg-[#EDE9E0] border border-[#E4DFD4] rounded-xl text-[#243B6B]">
                   <MapPin className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="text-xs text-[#0f766e] font-semibold">মাহফিল ময়দান</h4>
-                  <p className="text-[#3c3c3c] text-sm sm:text-base font-bold mt-0.5">
+                  <h4 className="text-xs text-[#825D1D] font-semibold">মাহফিল ময়দান</h4>
+                  <p className="text-[#17223B] text-sm sm:text-base font-bold mt-0.5">
                     {mahfilDetails.location}
                   </p>
                 </div>
@@ -307,58 +304,58 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
             </div>
           </div>
 
-          <div className="mt-8 pt-6 border-t border-[#cbd5e1] flex items-center justify-between text-xs text-[#0f766e]">
+          <div className="mt-8 pt-5 border-t border-[#E4DFD4] flex items-center justify-between text-xs text-[#243B6B] font-medium">
             <span>সকল ধর্মপ্রাণ মুসলমানকে যথাসময়ে উপস্থিত হওয়ার জন্য বিনীত অনুরোধ রইল।</span>
           </div>
         </div>
 
         {/* Countdown Timer */}
-        <div className="lg:col-span-5 bg-[#0f766e] text-[#f8fafc] rounded-2xl p-6 sm:p-8 flex flex-col justify-center items-center text-center shadow-lg relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-24 h-24 bg-[#f8fafc]/5 rounded-full blur-2xl"></div>
+        <div className="lg:col-span-5 bg-[#18243E] border border-[#A97D32]/40 text-[#F6F4EF] rounded-2xl p-6 sm:p-8 flex flex-col justify-center items-center text-center shadow-md relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-32 h-32 bg-[#E2C27D]/5 rounded-full blur-2xl pointer-events-none"></div>
           
-          <h3 className="text-[#d97706] font-bold text-lg mb-2 tracking-wide flex items-center space-x-2 justify-center">
-            <span>জুলুস ও মাহফিলের বাকি সময়</span>
+          <h3 className="text-[#E2C27D] font-bold text-lg mb-3 tracking-wide">
+            জুলুস ও মাহফিলের বাকি সময়
           </h3>
           
-          <div className="text-[#f8fafc] text-xs sm:text-xs md:text-sm font-semibold bg-[#064e3b]/50 px-4 py-2 sm:py-2.5 rounded-xl border border-white/10 mb-6 w-full max-w-sm space-y-1 sm:space-y-1.5">
-            <div className="flex flex-col sm:flex-row items-center justify-center sm:space-x-1.5 text-[#f8fafc]/95">
-              <span>🕌 হিজরী তারিখ:</span>
-              <span className="text-[#d97706] font-extrabold">{mahfilDetails.date.split('(')[0].trim()}</span>
+          <div className="text-[#F6F4EF] text-xs md:text-sm font-semibold bg-[#10192B]/60 px-4 py-2.5 rounded-xl border border-[#E2C27D]/20 mb-6 w-full max-w-sm space-y-1.5">
+            <div className="flex flex-col sm:flex-row items-center justify-center sm:space-x-1.5 text-[#F6F4EF]/90">
+              <span>হিজরী তারিখ:</span>
+              <span className="text-[#E2C27D] font-bold">{mahfilDetails.date.split('(')[0].trim()}</span>
             </div>
-            <div className="flex flex-col sm:flex-row items-center justify-center sm:space-x-1.5 border-t border-white/5 pt-1 sm:pt-1.5">
-              <span>📅 ইংরেজি তারিখ:</span>
-              <span className="text-[#d97706] font-extrabold">{getEnglishDateInBangla(mahfilDetails.targetDate)}</span>
+            <div className="flex flex-col sm:flex-row items-center justify-center sm:space-x-1.5 border-t border-white/10 pt-1.5">
+              <span>ইংরেজি তারিখ:</span>
+              <span className="text-[#E2C27D] font-bold">{getEnglishDateInBangla(mahfilDetails.targetDate)}</span>
             </div>
           </div>
 
           <div className="grid grid-cols-4 gap-3 w-full max-w-sm mb-6">
-            <div className="bg-[#064e3b]/40 border border-white/10 p-3 sm:p-4 rounded-xl flex flex-col justify-center items-center shadow-inner">
-              <span className="text-xl sm:text-3xl font-extrabold text-[#f8fafc] font-mono">
+            <div className="bg-[#213152] border border-[#E2C27D]/20 p-3 sm:p-4 rounded-xl flex flex-col justify-center items-center">
+              <span className="text-xl sm:text-3xl font-extrabold text-[#F6F4EF] font-mono tabular-nums">
                 {toBanglaNum(timeLeft.days)}
               </span>
-              <span className="text-[10px] sm:text-xs text-[#f8fafc]/80 mt-1">দিন</span>
+              <span className="text-[10px] sm:text-xs text-[#F6F4EF]/75 mt-1">দিন</span>
             </div>
-            <div className="bg-[#064e3b]/40 border border-white/10 p-3 sm:p-4 rounded-xl flex flex-col justify-center items-center shadow-inner">
-              <span className="text-xl sm:text-3xl font-extrabold text-[#f8fafc] font-mono">
+            <div className="bg-[#213152] border border-[#E2C27D]/20 p-3 sm:p-4 rounded-xl flex flex-col justify-center items-center">
+              <span className="text-xl sm:text-3xl font-extrabold text-[#F6F4EF] font-mono tabular-nums">
                 {toBanglaNum(timeLeft.hours)}
               </span>
-              <span className="text-[10px] sm:text-xs text-[#f8fafc]/80 mt-1">ঘণ্টা</span>
+              <span className="text-[10px] sm:text-xs text-[#F6F4EF]/75 mt-1">ঘণ্টা</span>
             </div>
-            <div className="bg-[#064e3b]/40 border border-white/10 p-3 sm:p-4 rounded-xl flex flex-col justify-center items-center shadow-inner">
-              <span className="text-xl sm:text-3xl font-extrabold text-[#f8fafc] font-mono">
+            <div className="bg-[#213152] border border-[#E2C27D]/20 p-3 sm:p-4 rounded-xl flex flex-col justify-center items-center">
+              <span className="text-xl sm:text-3xl font-extrabold text-[#F6F4EF] font-mono tabular-nums">
                 {toBanglaNum(timeLeft.minutes)}
               </span>
-              <span className="text-[10px] sm:text-xs text-[#f8fafc]/80 mt-1">মিনিট</span>
+              <span className="text-[10px] sm:text-xs text-[#F6F4EF]/75 mt-1">মিনিট</span>
             </div>
-            <div className="bg-[#064e3b]/40 border border-white/10 p-3 sm:p-4 rounded-xl flex flex-col justify-center items-center shadow-inner">
-              <span className="text-xl sm:text-3xl font-extrabold text-[#d97706] font-mono">
+            <div className="bg-[#213152] border border-[#E2C27D]/20 p-3 sm:p-4 rounded-xl flex flex-col justify-center items-center">
+              <span className="text-xl sm:text-3xl font-extrabold text-[#E2C27D] font-mono tabular-nums">
                 {toBanglaNum(timeLeft.seconds)}
               </span>
-              <span className="text-[10px] sm:text-xs text-[#f8fafc]/80 mt-1">সেকেন্ড</span>
+              <span className="text-[10px] sm:text-xs text-[#F6F4EF]/75 mt-1">সেকেন্ড</span>
             </div>
           </div>
 
-          <p className="text-[#f8fafc]/95 text-xs sm:text-sm leading-relaxed font-light">
+          <p className="text-[#F6F4EF]/85 text-xs sm:text-sm leading-relaxed font-light">
             রাসূল সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম এর শুভাগমনকে স্মরণ করে আকিদা রক্ষার্থে জুলুস উদযাপন করা আমাদের ঈমানী দায়িত্ব।
           </p>
         </div>
@@ -366,56 +363,54 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
 
       {/* Invited Scholars section */}
       <section className="space-y-6">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between border-b border-[#cbd5e1] pb-3">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#064e3b] flex items-center space-x-2">
-            <Mic className="h-6 w-6 text-[#d97706]" />
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between border-b border-[#CFC9BC] pb-3">
+          <h2 className="text-xl sm:text-2xl font-bold text-[#17223B] flex items-center space-x-2.5">
+            <Mic className="h-5 w-5 text-[#825D1D]" />
             <span>২০২৬ সালের দাওয়াতকৃত ওলামায়ে কেরাম ও মেহমানদের তালিকা</span>
           </h2>
-          <span className="inline-flex items-center mt-2 sm:mt-0 px-2.5 py-1 rounded-full text-[10px] font-bold bg-[#0f766e]/10 text-[#0f766e] border border-[#0f766e]/20 animate-pulse">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#0f766e] mr-1.5"></span>
-            লাইভ আপডেট
+          <span className="inline-flex items-center mt-2 sm:mt-0 text-xs font-semibold text-[#243B6B]">
+            লাইভ আপডেটকৃত তালিকা
           </span>
         </div>
 
         {scholars.length === 0 ? (
-          <div className="bg-white/40 border border-dashed border-[#cbd5e1] p-8 text-center rounded-2xl text-[#0f766e] text-sm">
+          <div className="bg-white border border-dashed border-[#CFC9BC] p-8 text-center rounded-2xl text-[#646873] text-sm">
             আপাতত হুজুরদের তালিকা নির্ধারিত হচ্ছে। অতি শীঘ্রই আপডেট করা হবে ইনশাআল্লাহ।
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {scholars.map((sch, idx) => (
-              <div key={sch.id} className="relative bg-white/75 border border-[#cbd5e1] rounded-2xl p-5 hover:border-[#d97706] hover:shadow-md transition duration-300 flex flex-col justify-between overflow-hidden group">
-                {/* Visual badge indicator */}
-                <div className="absolute top-0 right-0 bg-gradient-to-l from-[#d97706]/10 to-transparent p-6 rounded-bl-full pointer-events-none group-hover:bg-[#d97706]/20 transition duration-300"></div>
-                
+            {scholars.map((sch) => (
+              <div key={sch.id} className="relative bg-white border border-[#E4DFD4] rounded-2xl p-5 hover:border-[#A97D32] hover:shadow-md transition duration-200 flex flex-col justify-between overflow-hidden group">
                 <div className="space-y-3 relative z-10">
-                  <div className="flex items-center space-x-3">
-                    <div className="h-10 w-10 bg-[#f1f5f9] rounded-full border border-[#d97706] flex items-center justify-center text-[#0f766e] font-bold font-mono text-xs shadow-inner">
-                      {toBanglaNum(sch.serialNo)}
+                  <div className="flex items-center justify-between border-b border-[#EDE9E0] pb-3">
+                    <div className="flex items-center space-x-2.5">
+                      <span className="h-8 w-8 bg-[#EDE9E0] rounded-lg border border-[#CFC9BC] flex items-center justify-center text-[#17223B] font-bold font-mono tabular-nums text-xs">
+                        {toBanglaNum(sch.serialNo)}
+                      </span>
+                      <span className="text-xs font-bold text-[#825D1D]">
+                        {sch.serialNo === 1 ? 'সভাপতিত্ব করবেন' : 
+                         sch.serialNo === 2 ? 'প্রধান মেহমান' : 
+                         sch.serialNo === 3 ? 'প্রধান বক্তা' : 
+                         sch.serialNo === 4 ? 'উদ্বোধক' : 
+                         sch.serialNo === 5 ? 'সংবর্ধেয় অতিথি' : 
+                         'আমন্ত্রিত বক্তা'}
+                      </span>
                     </div>
-                    <span className="text-xs font-bold text-[#d97706] bg-[#f1f5f9] px-2.5 py-0.5 rounded-full border border-[#cbd5e1]">
-                      {sch.serialNo === 1 ? 'সভাপতিত্ব করবেন' : 
-                       sch.serialNo === 2 ? 'প্রধান মেহমান' : 
-                       sch.serialNo === 3 ? 'প্রধান বক্তা' : 
-                       sch.serialNo === 4 ? 'উদ্বোধক' : 
-                       sch.serialNo === 5 ? 'সংবর্ধেয় অতিথি' : 
-                       'আমন্ত্রিত বক্তা'}
-                    </span>
                   </div>
 
-                  <h3 className="text-base font-black text-[#064e3b] tracking-tight group-hover:text-[#0f766e] transition duration-300 leading-snug">
+                  <h3 className="text-base font-extrabold text-[#17223B] tracking-tight group-hover:text-[#243B6B] transition duration-150 leading-snug">
                     {sch.name}
                   </h3>
-                  <p className="text-[#3c3c3c] text-xs font-medium leading-relaxed bg-[#f8fafc]/60 p-2.5 rounded-lg border border-[#e2e8f0]">
+                  <p className="text-[#2F343D]/85 text-xs font-medium leading-relaxed bg-[#F6F4EF] p-2.5 rounded-lg border border-[#E4DFD4]">
                     {sch.title}
                   </p>
                 </div>
 
                 {sch.topic && (
-                  <div className="mt-4 pt-3 border-t border-dashed border-[#e2e8f0] text-[11px] text-[#0f766e] font-semibold flex items-center space-x-1.5">
-                    <Sparkles className="h-3.5 w-3.5 text-[#d97706] flex-shrink-0" />
-                    <span className="text-[#3c3c3c] font-light">আলোচনার বিষয়:</span>
-                    <span className="italic text-[#064e3b]">“{sch.topic}”</span>
+                  <div className="mt-4 pt-3 border-t border-[#E4DFD4] text-[11px] text-[#243B6B] font-semibold flex items-center space-x-1.5">
+                    <Sparkles className="h-3.5 w-3.5 text-[#825D1D] flex-shrink-0" />
+                    <span className="text-[#646873] font-normal">আলোচনার বিষয়:</span>
+                    <span className="italic text-[#17223B]">“{sch.topic}”</span>
                   </div>
                 )}
               </div>
@@ -426,18 +421,17 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
 
       {/* 2026 Mahfil Full Programs Schedule Section */}
       <section className="space-y-6">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between border-b border-[#cbd5e1] pb-3">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between border-b border-[#CFC9BC] pb-3">
           <div>
-            <h2 className="text-xl sm:text-2xl font-bold text-[#064e3b] flex items-center space-x-2">
-              <Clock className="h-6 w-6 text-[#d97706]" />
+            <h2 className="text-xl sm:text-2xl font-bold text-[#17223B] flex items-center space-x-2.5">
+              <Clock className="h-5 w-5 text-[#825D1D]" />
               <span>২০২৬ সালের পবিত্র আজিমুশশান মাহফিলের পূর্ণাঙ্গ কর্মসূচি ও সময়সূচী</span>
             </h2>
-            <p className="text-xs text-[#64748b] mt-1">
+            <p className="text-xs text-[#646873] mt-1">
               ১২ই রবিউল আউয়াল সকাল থেকে রাত পর্যন্ত অনুষ্ঠিতব্য সকল মোবারক কার্যক্রমের ধারাবাহিক সূচী
             </p>
           </div>
-          <span className="inline-flex items-center mt-2 sm:mt-0 px-3 py-1 rounded-full text-xs font-bold bg-[#0f766e]/10 text-[#0f766e] border border-[#0f766e]/20">
-            <Sparkles className="h-3.5 w-3.5 mr-1 text-[#d97706]" />
+          <span className="inline-flex items-center mt-2 sm:mt-0 text-xs font-bold text-[#243B6B]">
             নির্ধারিত কার্যক্রম
           </span>
         </div>
@@ -446,34 +440,32 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
           {((mahfilDetails.programs && mahfilDetails.programs.length > 0) ? mahfilDetails.programs : initial2026Programs).map((prog, idx) => (
             <div 
               key={prog.id || idx} 
-              className="bg-white/90 border border-[#cbd5e1] hover:border-[#d97706] rounded-2xl p-5 shadow-xs hover:shadow-md transition duration-300 flex flex-col justify-between group relative overflow-hidden"
+              className="bg-white border border-[#E4DFD4] hover:border-[#A97D32] rounded-2xl p-5 shadow-xs hover:shadow-md transition duration-200 flex flex-col justify-between group relative overflow-hidden"
             >
-              <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-bl from-[#0f766e]/5 to-transparent rounded-bl-3xl pointer-events-none group-hover:from-[#d97706]/10 transition"></div>
-              
               <div className="space-y-3 relative z-10">
                 <div className="flex items-center justify-between">
-                  <span className="inline-flex items-center text-xs font-bold px-2.5 py-1 rounded-lg bg-[#0f766e] text-white shadow-xs">
-                    <Clock className="h-3 w-3 mr-1 text-amber-200" />
+                  <span className="inline-flex items-center text-xs font-bold px-2.5 py-1 rounded-md bg-[#243B6B] text-white">
+                    <Clock className="h-3 w-3 mr-1 text-[#E2C27D]" />
                     {prog.time}
                   </span>
-                  <span className="text-[11px] font-bold text-[#d97706] bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200">
+                  <span className="text-[11px] font-bold text-[#825D1D] tabular-nums">
                     পর্ব {toBanglaNum(idx + 1)}
                   </span>
                 </div>
 
-                <h3 className="text-base font-bold text-[#064e3b] group-hover:text-[#0f766e] transition leading-snug">
+                <h3 className="text-base font-bold text-[#17223B] group-hover:text-[#243B6B] transition leading-snug">
                   {prog.title}
                 </h3>
 
                 {prog.speaker && (
-                  <div className="bg-[#f8fafc] border border-slate-200/80 rounded-xl p-2.5 text-xs text-[#334155]">
-                    <span className="font-bold text-[#0f766e] block text-[11px] mb-0.5">পরিচালনা / আলোচক:</span>
+                  <div className="bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl p-2.5 text-xs text-[#2F343D]">
+                    <span className="font-bold text-[#243B6B] block text-[11px] mb-0.5">পরিচালনা / আলোচক:</span>
                     <span>{prog.speaker}</span>
                   </div>
                 )}
 
                 {prog.details && (
-                  <p className="text-xs text-[#475569] leading-relaxed">
+                  <p className="text-xs text-[#646873] leading-relaxed">
                     {prog.details}
                   </p>
                 )}
@@ -486,34 +478,34 @@ export default function HomeSection({ onNavigate, mahfilDetails, scholars = [], 
       {/* Core Activities & Values Section */}
       <section className="space-y-6">
         <div className="text-center space-y-1">
-          <h2 className="text-2xl font-bold text-[#064e3b] flex items-center justify-center space-x-2">
-            <Award className="h-6 w-6 text-[#d97706]" />
+          <h2 className="text-2xl font-bold text-[#17223B] flex items-center justify-center space-x-2">
+            <Award className="h-6 w-6 text-[#825D1D]" />
             <span>আমাদের বার্ষিক ও নিয়মিত কার্যক্রম ও সেবাসমূহ</span>
           </h2>
-          <p className="text-xs text-[#64748b]">
+          <p className="text-xs text-[#646873]">
             সোনারগাঁও পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদের সামাজিক, দ্বীনি ও কল্যাণমুখী উদ্যোগ
           </p>
         </div>
 
         {activities.length === 0 ? (
-          <div className="bg-white/40 border border-dashed border-[#cbd5e1] p-8 text-center rounded-2xl text-[#0f766e] text-sm">
+          <div className="bg-white border border-dashed border-[#CFC9BC] p-8 text-center rounded-2xl text-[#646873] text-sm">
             কোনো কার্যক্রম বা সেবা পাওয়া যায়নি।
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {activities.map((act, idx) => {
               // Cycle through representative icons
-              const icons = [<BookOpen className="h-6 w-6" />, <Heart className="h-6 w-6" />, <ShieldCheck className="h-6 w-6" />, <Users className="h-6 w-6" />];
+              const icons = [<BookOpen className="h-5 w-5" />, <Heart className="h-5 w-5" />, <ShieldCheck className="h-5 w-5" />, <Users className="h-5 w-5" />];
               const icon = icons[idx % icons.length];
               
               return (
-                <div key={act.id} className="bg-white/50 border border-[#cbd5e1] rounded-2xl p-6 hover:border-[#d97706] hover:shadow-md transition duration-300 group flex flex-col h-full justify-between">
+                <div key={act.id} className="bg-white border border-[#E4DFD4] rounded-2xl p-6 hover:border-[#A97D32] hover:shadow-md transition duration-200 group flex flex-col h-full justify-between">
                   <div>
-                    <div className="h-12 w-12 bg-[#f1f5f9] rounded-xl flex items-center justify-center text-[#0f766e] mb-4 group-hover:scale-110 transition duration-300 border border-[#e2e8f0]">
+                    <div className="h-11 w-11 bg-[#EDE9E0] rounded-xl flex items-center justify-center text-[#243B6B] mb-4 group-hover:bg-[#EDF1F8] transition duration-200 border border-[#E4DFD4]">
                       {icon}
                     </div>
-                    <h3 className="text-lg font-bold text-[#064e3b] mb-2">{act.title}</h3>
-                    <p className="text-[#3c3c3c]/90 text-sm leading-relaxed font-light">
+                    <h3 className="text-lg font-bold text-[#17223B] mb-2">{act.title}</h3>
+                    <p className="text-[#2F343D]/85 text-sm leading-relaxed">
                       {act.description}
                     </p>
                   </div>

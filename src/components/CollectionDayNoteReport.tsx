@@ -353,27 +353,27 @@ export default function CollectionDayNoteReport({
   };
 
   return (
-    <div id="collection-day-note-report-root" className="space-y-8 animate-fade-in text-[#3c3c3c]">
+    <div id="collection-day-note-report-root" className="space-y-8 animate-fade-in text-[#2F343D]">
       {/* 1. Header & Controls Card (Hidden on Print) */}
-      <div className="print:hidden bg-white border border-[#cbd5e1] rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-[#e2e8f0]">
+      <div className="print:hidden bg-white border border-[#CFC9BC] rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-[#E4DFD4]">
           <div className="flex items-start space-x-4">
-            <div className="p-3.5 bg-gradient-to-br from-[#064e3b] to-[#0f766e] text-white rounded-2xl shadow-md shrink-0">
-              <Coins className="h-8 w-8 text-amber-300" />
+            <div className="p-3.5 bg-gradient-to-br from-[#17223B] to-[#243B6B] text-white rounded-2xl shadow-md shrink-0">
+              <Coins className="h-8 w-8 text-[#E2C27D]" />
             </div>
             <div>
               <div className="flex flex-wrap items-center gap-2 mb-1">
-                <span className="text-[11px] font-black uppercase tracking-wider text-white bg-[#064e3b] px-3 py-0.5 rounded-full shadow-xs">
+                <span className="text-[11px] font-black uppercase tracking-wider text-white bg-[#17223B] px-3 py-0.5 rounded-full shadow-xs">
                   কালেকশন ডিনোমিনেশন
                 </span>
-                <span className="text-[11px] font-extrabold text-[#d97706] bg-[#d97706]/15 border border-[#d97706]/30 px-2.5 py-0.5 rounded-full">
+                <span className="text-[11px] font-extrabold text-[#825D1D] bg-[#A97D32]/15 border border-[#A97D32]/30 px-2.5 py-0.5 rounded-full">
                   {selectedYear === '2026' ? '২০২৬ বিশেষ ডে নোট' : `${toBanglaNum(selectedYear)} খ্রি.`}
                 </span>
               </div>
-              <h2 className="text-xl sm:text-2xl font-black text-[#064e3b]">
+              <h2 className="text-xl sm:text-2xl font-black text-[#17223B]">
                 মাহফিল চাঁদা কালেকশন ডে নোট (Denomination Report)
               </h2>
-              <p className="text-xs sm:text-sm text-slate-600 font-medium mt-0.5">
+              <p className="text-xs sm:text-sm text-[#4A524D] font-medium mt-0.5">
                 কোন অংকের নোটে কতজন দাতা কত টাকা প্রদান করেছেন তার সুনির্দিষ্ট স্ল্যাব ভিত্তিক তথ্য ও বিশ্লেষণ।
               </p>
             </div>
@@ -387,19 +387,19 @@ export default function CollectionDayNoteReport({
               onClick={handleCopyDayNoteText}
               className={`px-4 py-2.5 rounded-xl text-xs font-bold border transition cursor-pointer flex items-center space-x-2 shadow-xs ${
                 isCopied 
-                  ? 'bg-emerald-50 text-emerald-800 border-emerald-300' 
-                  : 'bg-white hover:bg-slate-50 text-slate-700 border-[#cbd5e1]'
+                  ? 'bg-[#EDF1F8] text-[#17223B] border-[#AEBED9]' 
+                  : 'bg-white hover:bg-[#F6F4EF] text-[#2F343D] border-[#CFC9BC]'
               }`}
               title="WhatsApp ও মেসেজে পাঠানোর জন্য টেক্সট কপি করুন"
             >
               {isCopied ? (
                 <>
-                  <Check className="h-4 w-4 text-emerald-600" />
+                  <Check className="h-4 w-4 text-[#243B6B]" />
                   <span>ডে নোট কপি হয়েছে!</span>
                 </>
               ) : (
                 <>
-                  <Copy className="h-4 w-4 text-[#0f766e]" />
+                  <Copy className="h-4 w-4 text-[#243B6B]" />
                   <span>মেসেজ কপি করুন</span>
                 </>
               )}
@@ -409,9 +409,9 @@ export default function CollectionDayNoteReport({
               id="print-day-note-btn"
               type="button"
               onClick={handlePrint}
-              className="px-4 py-2.5 bg-white hover:bg-slate-50 text-slate-700 border border-[#cbd5e1] rounded-xl text-xs font-bold transition cursor-pointer flex items-center space-x-2 shadow-xs"
+              className="px-4 py-2.5 bg-white hover:bg-[#F6F4EF] text-[#2F343D] border border-[#CFC9BC] rounded-xl text-xs font-bold transition cursor-pointer flex items-center space-x-2 shadow-xs"
             >
-              <Printer className="h-4 w-4 text-[#0f766e]" />
+              <Printer className="h-4 w-4 text-[#243B6B]" />
               <span>প্রিন্ট ভিউ</span>
             </button>
 
@@ -420,7 +420,7 @@ export default function CollectionDayNoteReport({
               type="button"
               onClick={handleDownloadPDF}
               disabled={isExportingPDF}
-              className="px-5 py-2.5 bg-[#0f766e] hover:bg-[#064e3b] disabled:bg-slate-300 text-white rounded-xl text-xs sm:text-sm font-extrabold shadow-md hover:shadow-lg transition cursor-pointer flex items-center space-x-2"
+              className="px-5 py-2.5 bg-[#243B6B] hover:bg-[#17223B] disabled:bg-slate-300 text-white rounded-xl text-xs sm:text-sm font-extrabold shadow-md hover:shadow-lg transition cursor-pointer flex items-center space-x-2"
             >
               {isExportingPDF ? (
                 <>
@@ -429,7 +429,7 @@ export default function CollectionDayNoteReport({
                 </>
               ) : (
                 <>
-                  <Download className="h-4 w-4 text-amber-300" />
+                  <Download className="h-4 w-4 text-[#E2C27D]" />
                   <span>ডে নোট PDF ডাউনলোড</span>
                 </>
               )}
@@ -438,10 +438,10 @@ export default function CollectionDayNoteReport({
         </div>
 
         {/* Year Selector Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-4 bg-slate-50 border border-slate-200 rounded-2xl p-4">
+        <div className="flex flex-wrap items-center justify-between gap-4 bg-[#F6F4EF] border border-[#E4DFD4] rounded-2xl p-4">
           <div className="flex items-center space-x-2">
-            <Calendar className="h-4 w-4 text-[#0f766e]" />
-            <span className="text-xs sm:text-sm font-bold text-[#064e3b]">হিসাবের বছর নির্বাচন করুন:</span>
+            <Calendar className="h-4 w-4 text-[#243B6B]" />
+            <span className="text-xs sm:text-sm font-bold text-[#17223B]">হিসাবের বছর নির্বাচন করুন:</span>
           </div>
 
           <div className="flex flex-wrap gap-2">
@@ -452,8 +452,8 @@ export default function CollectionDayNoteReport({
                 onClick={() => setSelectedYear(yr)}
                 className={`px-4 py-2 rounded-xl text-xs font-black transition cursor-pointer flex items-center space-x-1.5 shadow-xs ${
                   selectedYear === yr
-                    ? 'bg-[#064e3b] text-white shadow-sm'
-                    : 'bg-white hover:bg-slate-100 text-slate-700 border border-slate-300'
+                    ? 'bg-[#17223B] text-white shadow-sm'
+                    : 'bg-white hover:bg-[#EDE9E0] text-[#2F343D] border border-[#CFC9BC]'
                 }`}
               >
                 <span>{yr === '2027' ? '২০২৭ (১৪৪৯ হিজরী)' : yr === '2026' ? '২০২৬ (১৪৪৮ হিজরী)' : yr === '2025' ? '২০২৫ (১৪৪৭ হিজরী)' : `${toBanglaNum(yr)} সন`}</span>
@@ -470,8 +470,8 @@ export default function CollectionDayNoteReport({
               onClick={() => setSelectedYear('all')}
               className={`px-4 py-2 rounded-xl text-xs font-black transition cursor-pointer flex items-center space-x-1 shadow-xs ${
                 selectedYear === 'all'
-                  ? 'bg-[#064e3b] text-white shadow-sm'
-                  : 'bg-white hover:bg-slate-100 text-slate-700 border border-slate-300'
+                  ? 'bg-[#17223B] text-white shadow-sm'
+                  : 'bg-white hover:bg-[#EDE9E0] text-[#2F343D] border border-[#CFC9BC]'
               }`}
             >
               <span>সকল বছর একত্রে</span>
@@ -489,7 +489,7 @@ export default function CollectionDayNoteReport({
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="টাকার পরিমাণ (যেমন: ২০০০০, ১০০০) বা দাতার নাম খুঁজুন..."
-              className="w-full pl-9 pr-4 py-2.5 bg-white border border-[#cbd5e1] focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/20 rounded-xl text-xs sm:text-sm outline-hidden transition"
+              className="w-full pl-9 pr-4 py-2.5 bg-white border border-[#CFC9BC] focus:border-[#243B6B] focus:ring-2 focus:ring-[#243B6B]/20 rounded-xl text-xs sm:text-sm outline-hidden transition"
             />
           </div>
 
@@ -498,7 +498,7 @@ export default function CollectionDayNoteReport({
             <select
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
-              className="w-full px-3.5 py-2.5 bg-white border border-[#cbd5e1] focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/20 rounded-xl text-xs sm:text-sm outline-hidden transition cursor-pointer"
+              className="w-full px-3.5 py-2.5 bg-white border border-[#CFC9BC] focus:border-[#243B6B] focus:ring-2 focus:ring-[#243B6B]/20 rounded-xl text-xs sm:text-sm outline-hidden transition cursor-pointer"
             >
               <option value="all">সকল চাঁদা ও অনুদানের খাত</option>
               {availableCategories.map((cat) => (
@@ -512,7 +512,7 @@ export default function CollectionDayNoteReport({
             <select
               value={sortOrder}
               onChange={(e) => setSortOrder(e.target.value as any)}
-              className="w-full px-3.5 py-2.5 bg-white border border-[#cbd5e1] focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/20 rounded-xl text-xs sm:text-sm outline-hidden transition cursor-pointer font-medium"
+              className="w-full px-3.5 py-2.5 bg-white border border-[#CFC9BC] focus:border-[#243B6B] focus:ring-2 focus:ring-[#243B6B]/20 rounded-xl text-xs sm:text-sm outline-hidden transition cursor-pointer font-medium"
             >
               <option value="amount-desc">টাকার অংক (বড় থেকে ছোট)</option>
               <option value="amount-asc">টাকার অংক (ছোট থেকে বড়)</option>
@@ -524,7 +524,7 @@ export default function CollectionDayNoteReport({
 
         {/* Slab Tier Quick Pills */}
         <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100">
-          <span className="text-xs font-bold text-slate-500 flex items-center space-x-1">
+          <span className="text-xs font-bold text-[#646873] flex items-center space-x-1">
             <Filter className="h-3.5 w-3.5" />
             <span>স্ল্যাব ফিল্টার:</span>
           </span>
@@ -533,8 +533,8 @@ export default function CollectionDayNoteReport({
             onClick={() => setActiveTierFilter('all')}
             className={`px-3 py-1 rounded-full text-xs font-bold transition cursor-pointer ${
               activeTierFilter === 'all'
-                ? 'bg-[#0f766e] text-white'
-                : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
+                ? 'bg-[#243B6B] text-white'
+                : 'bg-[#EDE9E0] hover:bg-slate-200 text-[#2F343D]'
             }`}
           >
             সব স্ল্যাব ({rawSlabs.length}টি)
@@ -544,8 +544,8 @@ export default function CollectionDayNoteReport({
             onClick={() => setActiveTierFilter('high')}
             className={`px-3 py-1 rounded-full text-xs font-bold transition cursor-pointer ${
               activeTierFilter === 'high'
-                ? 'bg-[#064e3b] text-white'
-                : 'bg-emerald-50 hover:bg-emerald-100 text-[#064e3b] border border-emerald-200'
+                ? 'bg-[#17223B] text-white'
+                : 'bg-[#EDF1F8] hover:bg-[#E6ECF6] text-[#17223B] border border-[#C9D4E8]'
             }`}
           >
             বড় অনুদান (৫,০০০+ টাকা)
@@ -555,8 +555,8 @@ export default function CollectionDayNoteReport({
             onClick={() => setActiveTierFilter('mid')}
             className={`px-3 py-1 rounded-full text-xs font-bold transition cursor-pointer ${
               activeTierFilter === 'mid'
-                ? 'bg-[#0f766e] text-white'
-                : 'bg-teal-50 hover:bg-teal-100 text-teal-800 border border-teal-200'
+                ? 'bg-[#243B6B] text-white'
+                : 'bg-[#EDF1F8] hover:bg-[#DCE4F2] text-[#243B6B] border border-[#C9D4E8]'
             }`}
           >
             মাঝারি চাঁদা (২,০০০ - ৪,০০০ টাকা)
@@ -567,7 +567,7 @@ export default function CollectionDayNoteReport({
             className={`px-3 py-1 rounded-full text-xs font-bold transition cursor-pointer ${
               activeTierFilter === 'standard'
                 ? 'bg-amber-700 text-white'
-                : 'bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200'
+                : 'bg-[#FAF6EC] hover:bg-amber-100 text-[#593C08] border border-[#E6D5B0]'
             }`}
           >
             সাধারণ চাঁদা (১,০০০ - ১,৫০০ টাকা)
@@ -578,7 +578,7 @@ export default function CollectionDayNoteReport({
             className={`px-3 py-1 rounded-full text-xs font-bold transition cursor-pointer ${
               activeTierFilter === 'small'
                 ? 'bg-slate-700 text-white'
-                : 'bg-slate-100 hover:bg-slate-200 text-slate-700'
+                : 'bg-[#EDE9E0] hover:bg-slate-200 text-[#2F343D]'
             }`}
           >
             খুচরা অনুদান (১০০ - ৬০০ টাকা)
@@ -589,66 +589,66 @@ export default function CollectionDayNoteReport({
       {/* 2. Key Performance Indicators (KPI Cards) */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
         {/* Total Cash Collection */}
-        <div className="bg-gradient-to-br from-emerald-900 to-[#064e3b] text-white rounded-3xl p-5 sm:p-6 shadow-md relative overflow-hidden">
+        <div className="bg-gradient-to-br from-[#17223B] to-[#17223B] text-white rounded-3xl p-5 sm:p-6 shadow-md relative overflow-hidden">
           <div className="absolute top-0 right-0 w-24 h-24 bg-white/5 rounded-full blur-xl pointer-events-none"></div>
           <div className="flex items-center space-x-3 mb-2">
-            <div className="p-2 bg-emerald-500/20 text-emerald-300 rounded-xl border border-emerald-400/30">
+            <div className="p-2 bg-[#2E4B85]/20 text-[#B8CBEB] rounded-xl border border-[#7E9CD0]/30">
               <TrendingUp className="h-5 w-5" />
             </div>
-            <span className="text-xs font-bold uppercase tracking-wider text-emerald-200">সর্বমোট নগদ আদায়</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-[#D4E0F5]">সর্বমোট নগদ আদায়</span>
           </div>
           <div className="text-2xl sm:text-3xl font-black text-white mt-1">
             ৳ {toBanglaNum(totalCashAmount.toLocaleString('bn-BD'))}/-
           </div>
-          <p className="text-[11px] text-emerald-200/80 font-light mt-1">
+          <p className="text-[11px] text-[#D4E0F5]/80 font-light mt-1">
             {selectedYear === 'all' ? 'সকল বছরের সর্বমোট নগদ চাঁদা' : `${toBanglaNum(selectedYear)} সালের নগদ অর্থ সংগ্রহ`}
           </p>
         </div>
 
         {/* Total Donors Count */}
-        <div className="bg-white border border-[#cbd5e1] rounded-3xl p-5 sm:p-6 shadow-sm">
+        <div className="bg-white border border-[#CFC9BC] rounded-3xl p-5 sm:p-6 shadow-sm">
           <div className="flex items-center space-x-3 mb-2">
             <div className="p-2 bg-blue-50 text-blue-700 rounded-xl border border-blue-100">
               <Users className="h-5 w-5" />
             </div>
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-500">মোট দাতা / রশিদ</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-[#646873]">মোট দাতা / রশিদ</span>
           </div>
-          <div className="text-2xl sm:text-3xl font-black text-[#064e3b] mt-1">
+          <div className="text-2xl sm:text-3xl font-black text-[#17223B] mt-1">
             {toBanglaNum(totalCashDonors)} জন
           </div>
-          <p className="text-[11px] text-slate-500 font-light mt-1">
+          <p className="text-[11px] text-[#646873] font-light mt-1">
             গড় অনুদান: ৳ {toBanglaNum(averageDonation.toLocaleString('bn-BD'))}/-
           </p>
         </div>
 
         {/* Distinct Denomination Slabs */}
-        <div className="bg-white border border-[#cbd5e1] rounded-3xl p-5 sm:p-6 shadow-sm">
+        <div className="bg-white border border-[#CFC9BC] rounded-3xl p-5 sm:p-6 shadow-sm">
           <div className="flex items-center space-x-3 mb-2">
-            <div className="p-2 bg-amber-50 text-amber-700 rounded-xl border border-amber-100">
+            <div className="p-2 bg-[#FAF6EC] text-[#825D1D] rounded-xl border border-amber-100">
               <Coins className="h-5 w-5" />
             </div>
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-500">মোট স্ল্যাব / নোট</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-[#646873]">মোট স্ল্যাব / নোট</span>
           </div>
-          <div className="text-2xl sm:text-3xl font-black text-[#d97706] mt-1">
+          <div className="text-2xl sm:text-3xl font-black text-[#825D1D] mt-1">
             {toBanglaNum(rawSlabs.length)} টি
           </div>
-          <p className="text-[11px] text-slate-500 font-light mt-1">
+          <p className="text-[11px] text-[#646873] font-light mt-1">
             সর্বোচ্চ দাতা: ৳ {toBanglaNum(mostPopularSlab?.amount.toLocaleString('bn-BD') || 0)} নোটে ({toBanglaNum(mostPopularSlab?.count || 0)} জন)
           </p>
         </div>
 
         {/* Max Donation & Commodity Donations */}
-        <div className="bg-white border border-[#cbd5e1] rounded-3xl p-5 sm:p-6 shadow-sm">
+        <div className="bg-white border border-[#CFC9BC] rounded-3xl p-5 sm:p-6 shadow-sm">
           <div className="flex items-center space-x-3 mb-2">
             <div className="p-2 bg-purple-50 text-purple-700 rounded-xl border border-purple-100">
               <Award className="h-5 w-5" />
             </div>
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-500">সর্বোচ্চ একক অনুদান</span>
+            <span className="text-xs font-bold uppercase tracking-wider text-[#646873]">সর্বোচ্চ একক অনুদান</span>
           </div>
           <div className="text-2xl sm:text-3xl font-black text-purple-800 mt-1">
             ৳ {toBanglaNum(highestSlab?.amount.toLocaleString('bn-BD') || 0)}/-
           </div>
-          <p className="text-[11px] text-slate-500 font-light mt-1">
+          <p className="text-[11px] text-[#646873] font-light mt-1">
             {toBanglaNum(highestSlab?.count || 0)} জন দাতা | পণ্য সামগ্রী দান: {toBanglaNum(itemTransactions.length)} জন
           </p>
         </div>
@@ -657,37 +657,37 @@ export default function CollectionDayNoteReport({
       {/* 3. Printable Formal Day Note Area */}
       <div 
         id="collection-day-note-print-area" 
-        className="bg-white border border-[#cbd5e1] rounded-3xl p-6 sm:p-10 shadow-sm space-y-8 print:border-none print:shadow-none print:p-0"
+        className="bg-white border border-[#CFC9BC] rounded-3xl p-6 sm:p-10 shadow-sm space-y-8 print:border-none print:shadow-none print:p-0"
       >
         {/* Institutional Pad Header */}
-        <div className="text-center pb-6 border-b-2 border-[#064e3b] space-y-2 relative">
+        <div className="text-center pb-6 border-b-2 border-[#17223B] space-y-2 relative">
           <div className="flex items-center justify-center space-x-3">
             <img 
               src={logo} 
               alt="Logo" 
               onError={handleLogoError}
-              className="h-16 w-16 object-contain rounded-full border border-[#cbd5e1] shadow-xs" 
+              className="h-16 w-16 object-contain rounded-full border border-[#CFC9BC] shadow-xs" 
             />
             <div className="text-left">
-              <div className="text-xs font-black text-[#d97706] tracking-widest uppercase">
+              <div className="text-xs font-black text-[#825D1D] tracking-widest uppercase">
                 বিসমিল্লাহির রাহমানির রাহিম
               </div>
-              <h1 className="text-xl sm:text-2xl font-black text-[#064e3b]">
+              <h1 className="text-xl sm:text-2xl font-black text-[#17223B]">
                 পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ
               </h1>
-              <p className="text-xs text-slate-600 font-medium">
+              <p className="text-xs text-[#4A524D] font-medium">
                 {mahfilDetails?.location || 'সোনারগাঁও, তুপ্পারপাড়, ধামাইর হাট, রাঙ্গুনিয়া, চট্টগ্রাম।'}
               </p>
             </div>
           </div>
 
-          <div className="inline-block mt-3 px-6 py-1.5 bg-[#064e3b] text-white rounded-full text-xs sm:text-sm font-black shadow-xs tracking-wide">
+          <div className="inline-block mt-3 px-6 py-1.5 bg-[#17223B] text-white rounded-full text-xs sm:text-sm font-black shadow-xs tracking-wide">
             {selectedYear === 'all' 
               ? 'সর্বমোট চাঁদা কালেকশন ডে নোট (ডিনোমিনেশন রিপোর্ট)' 
               : `${selectedYear === '2026' ? '২০২৬ (১৪৪৮ হিজরী)' : `${toBanglaNum(selectedYear)} খ্রি.`} মাহফিলের চাঁদা কালেকশন ডে নোট`}
           </div>
 
-          <div className="flex flex-wrap items-center justify-between text-xs text-slate-500 pt-2 font-medium">
+          <div className="flex flex-wrap items-center justify-between text-xs text-[#646873] pt-2 font-medium">
             <span>রিপোর্ট প্রকাশের তারিখ: {getTodayBanglaDate()}</span>
             <span>নগদ আদায়: ৳ {toBanglaNum(totalCashAmount.toLocaleString('bn-BD'))}/- | মোট দাতা: {toBanglaNum(totalCashDonors)} জন</span>
           </div>
@@ -695,8 +695,8 @@ export default function CollectionDayNoteReport({
 
         {/* Expand / Collapse Control Buttons (Hidden on Print) */}
         <div className="print:hidden flex flex-wrap items-center justify-between gap-4">
-          <div className="flex items-center space-x-2 text-xs font-bold text-slate-700">
-            <FileSpreadsheet className="h-4 w-4 text-[#0f766e]" />
+          <div className="flex items-center space-x-2 text-xs font-bold text-[#2F343D]">
+            <FileSpreadsheet className="h-4 w-4 text-[#243B6B]" />
             <span>টাকার পরিমাণ অনুযায়ী বিস্তারিত তালিকা ({toBanglaNum(processedSlabs.length)} টি স্ল্যাব প্রদর্শিত)</span>
           </div>
 
@@ -704,7 +704,7 @@ export default function CollectionDayNoteReport({
             <button
               type="button"
               onClick={() => handleToggleAllSlabs(true)}
-              className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg text-xs font-bold transition cursor-pointer flex items-center space-x-1"
+              className="px-3 py-1.5 bg-[#EDE9E0] hover:bg-slate-200 text-[#2F343D] rounded-lg text-xs font-bold transition cursor-pointer flex items-center space-x-1"
             >
               <ChevronDown className="h-3.5 w-3.5" />
               <span>সব দাতা উন্মোচন করুন</span>
@@ -712,7 +712,7 @@ export default function CollectionDayNoteReport({
             <button
               type="button"
               onClick={() => handleToggleAllSlabs(false)}
-              className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg text-xs font-bold transition cursor-pointer flex items-center space-x-1"
+              className="px-3 py-1.5 bg-[#EDE9E0] hover:bg-slate-200 text-[#2F343D] rounded-lg text-xs font-bold transition cursor-pointer flex items-center space-x-1"
             >
               <ChevronUp className="h-3.5 w-3.5" />
               <span>সংকোচন করুন</span>
@@ -724,7 +724,7 @@ export default function CollectionDayNoteReport({
         <div className="overflow-x-auto">
           <table className="w-full border-collapse text-left text-xs sm:text-sm">
             <thead>
-              <tr className="bg-[#064e3b] text-white border border-[#064e3b]">
+              <tr className="bg-[#17223B] text-white border border-[#17223B]">
                 <th className="py-3 px-3 text-center w-12 font-bold">ক্রমিক</th>
                 <th className="py-3 px-4 font-bold">টাকার পরিমাণ (স্ল্যাব / নোট)</th>
                 <th className="py-3 px-4 text-center font-bold">দাতা / রশিদ সংখ্যা</th>
@@ -741,46 +741,46 @@ export default function CollectionDayNoteReport({
                     <React.Fragment key={slab.amount}>
                       <tr 
                         onClick={() => toggleSlabExpand(slab.amount)}
-                        className={`border-b border-slate-200 transition cursor-pointer ${
+                        className={`border-b border-[#E4DFD4] transition cursor-pointer ${
                           isExpanded 
-                            ? 'bg-emerald-50/70' 
+                            ? 'bg-[#EDF1F8]/70' 
                             : index % 2 === 0 
-                              ? 'bg-white hover:bg-slate-50' 
-                              : 'bg-slate-50/60 hover:bg-slate-100/70'
+                              ? 'bg-white hover:bg-[#F6F4EF]' 
+                              : 'bg-[#F6F4EF]/60 hover:bg-[#EDE9E0]/70'
                         }`}
                       >
-                        <td className="py-3.5 px-3 text-center font-mono font-bold text-slate-600">
+                        <td className="py-3.5 px-3 text-center font-mono font-bold text-[#4A524D]">
                           {toBanglaNum(index + 1)}
                         </td>
-                        <td className="py-3.5 px-4 font-extrabold text-[#064e3b]">
+                        <td className="py-3.5 px-4 font-extrabold text-[#17223B]">
                           <div className="flex items-center space-x-2">
-                            <span className="h-2 w-2 rounded-full bg-[#d97706]"></span>
+                            <span className="h-2 w-2 rounded-full bg-[#A97D32]"></span>
                             <span className="text-sm sm:text-base font-black">
                               ৳ {toBanglaNum(slab.amount.toLocaleString('bn-BD'))}/-
                             </span>
                             {slab.amount >= 10000 && (
-                              <span className="text-[10px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.2 rounded-full print:hidden">
+                              <span className="text-[10px] font-bold bg-amber-100 text-[#593C08] border border-[#D8BE84] px-1.5 py-0.2 rounded-full print:hidden">
                                 বিশেষ
                               </span>
                             )}
                           </div>
                         </td>
                         <td className="py-3.5 px-4 text-center">
-                          <span className="inline-flex items-center justify-center px-3 py-1 rounded-full text-xs font-black bg-[#0f766e]/10 text-[#0f766e] border border-[#0f766e]/20">
+                          <span className="inline-flex items-center justify-center px-3 py-1 rounded-full text-xs font-black bg-[#243B6B]/10 text-[#243B6B] border border-[#243B6B]/20">
                             {toBanglaNum(slab.count)} জন
                           </span>
                         </td>
-                        <td className="py-3.5 px-4 text-right font-black text-slate-900 text-sm sm:text-base">
+                        <td className="py-3.5 px-4 text-right font-black text-[#17223B] text-sm sm:text-base">
                           ৳ {toBanglaNum(slab.totalAmount.toLocaleString('bn-BD'))}/-
                         </td>
                         <td className="py-3.5 px-4 text-center">
                           <div className="space-y-1 max-w-[140px] mx-auto">
-                            <div className="text-[11px] font-extrabold text-slate-700">
+                            <div className="text-[11px] font-extrabold text-[#2F343D]">
                               {toBanglaNum(slab.percentage.toFixed(2))}%
                             </div>
                             <div className="w-full bg-slate-200 rounded-full h-1.5 overflow-hidden">
                               <div 
-                                className="bg-[#0f766e] h-1.5 rounded-full" 
+                                className="bg-[#243B6B] h-1.5 rounded-full" 
                                 style={{ width: `${Math.min(100, Math.max(5, slab.percentage))}%` }}
                               ></div>
                             </div>
@@ -793,7 +793,7 @@ export default function CollectionDayNoteReport({
                               e.stopPropagation();
                               setSelectedModalSlab(slab);
                             }}
-                            className="p-1.5 bg-white hover:bg-slate-100 border border-[#cbd5e1] text-[#064e3b] rounded-lg text-xs font-bold transition shadow-2xs"
+                            className="p-1.5 bg-white hover:bg-[#EDE9E0] border border-[#CFC9BC] text-[#17223B] rounded-lg text-xs font-bold transition shadow-2xs"
                             title="সম্পূর্ণ দাতা তালিকা পপআপে দেখুন"
                           >
                             <Eye className="h-4 w-4" />
@@ -803,17 +803,17 @@ export default function CollectionDayNoteReport({
 
                       {/* Inline Expanded Donors View */}
                       {isExpanded && (
-                        <tr className="bg-emerald-50/40 border-b border-emerald-200">
+                        <tr className="bg-[#EDF1F8]/40 border-b border-[#C9D4E8]">
                           <td colSpan={6} className="p-4 sm:p-6">
-                            <div className="bg-white border border-emerald-200 rounded-2xl p-4 sm:p-5 shadow-inner space-y-3">
+                            <div className="bg-white border border-[#C9D4E8] rounded-2xl p-4 sm:p-5 shadow-inner space-y-3">
                               <div className="flex items-center justify-between border-b border-slate-100 pb-2">
-                                <div className="text-xs sm:text-sm font-bold text-[#064e3b] flex items-center space-x-2">
-                                  <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                                <div className="text-xs sm:text-sm font-bold text-[#17223B] flex items-center space-x-2">
+                                  <CheckCircle2 className="h-4 w-4 text-[#243B6B]" />
                                   <span>
                                     ৳ {toBanglaNum(slab.amount.toLocaleString('bn-BD'))}/- নোটের {toBanglaNum(slab.count)} জন দাতার তালিকা:
                                   </span>
                                 </div>
-                                <span className="text-xs font-bold text-slate-500">
+                                <span className="text-xs font-bold text-[#646873]">
                                   মোট: ৳ {toBanglaNum(slab.totalAmount.toLocaleString('bn-BD'))}/-
                                 </span>
                               </div>
@@ -822,25 +822,25 @@ export default function CollectionDayNoteReport({
                                 {slab.donors.map((donor, dIdx) => (
                                   <div 
                                     key={donor.id || dIdx} 
-                                    className="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-1 text-xs"
+                                    className="p-3 bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl space-y-1 text-xs"
                                   >
                                     <div className="flex items-start justify-between">
-                                      <span className="font-extrabold text-[#064e3b] text-sm">
+                                      <span className="font-extrabold text-[#17223B] text-sm">
                                         {toBanglaNum(dIdx + 1)}. {donor.donorName || 'বেনামী দাতা'}
                                       </span>
                                       {donor.receiptNo && (
-                                        <span className="font-mono text-[10px] bg-slate-200 text-slate-700 px-1.5 py-0.2 rounded font-bold">
+                                        <span className="font-mono text-[10px] bg-slate-200 text-[#2F343D] px-1.5 py-0.2 rounded font-bold">
                                           রশিদ #{toBanglaNum(donor.receiptNo)}
                                         </span>
                                       )}
                                     </div>
-                                    <div className="text-slate-600 flex items-center space-x-1">
+                                    <div className="text-[#4A524D] flex items-center space-x-1">
                                       <Building2 className="h-3 w-3 text-slate-400 shrink-0" />
                                       <span className="truncate">{donor.houseName || donor.category || 'সাধারণ দান'}</span>
                                     </div>
-                                    <div className="flex items-center justify-between text-[11px] text-slate-500 pt-1 border-t border-slate-200/60">
+                                    <div className="flex items-center justify-between text-[11px] text-[#646873] pt-1 border-t border-[#E4DFD4]/60">
                                       <span>{toBanglaDate(donor.date)}</span>
-                                      <span className="font-bold text-emerald-700">৳ {toBanglaNum(donor.amount.toLocaleString('bn-BD'))}</span>
+                                      <span className="font-bold text-[#243B6B]">৳ {toBanglaNum(donor.amount.toLocaleString('bn-BD'))}</span>
                                     </div>
                                   </div>
                                 ))}
@@ -863,7 +863,7 @@ export default function CollectionDayNoteReport({
 
             {/* Grand Total Footer */}
             <tfoot>
-              <tr className="bg-[#064e3b] text-white font-black text-xs sm:text-sm border-t-2 border-[#064e3b]">
+              <tr className="bg-[#17223B] text-white font-black text-xs sm:text-sm border-t-2 border-[#17223B]">
                 <td className="py-3.5 px-3 text-center">✓</td>
                 <td className="py-3.5 px-4 font-black">
                   সর্বমোট নগদ আদায় (Grand Total)
@@ -871,13 +871,13 @@ export default function CollectionDayNoteReport({
                 <td className="py-3.5 px-4 text-center font-black">
                   {toBanglaNum(totalCashDonors)} জন
                 </td>
-                <td className="py-3.5 px-4 text-right font-black text-amber-300 text-sm sm:text-base">
+                <td className="py-3.5 px-4 text-right font-black text-[#E2C27D] text-sm sm:text-base">
                   ৳ {toBanglaNum(totalCashAmount.toLocaleString('bn-BD'))}/-
                 </td>
                 <td className="py-3.5 px-4 text-center font-black">
                   ১০০.০০%
                 </td>
-                <td className="py-3.5 px-3 print:hidden text-center text-[10px] text-emerald-200">
+                <td className="py-3.5 px-3 print:hidden text-center text-[10px] text-[#D4E0F5]">
                   সম্পূর্ণ হিসাব
                 </td>
               </tr>
@@ -887,15 +887,15 @@ export default function CollectionDayNoteReport({
 
         {/* 4. Non-Cash / Commodity Donations (চাল, ধান ইত্যাদি) */}
         {itemTransactions.length > 0 && (
-          <div className="pt-6 border-t-2 border-slate-200 space-y-4">
+          <div className="pt-6 border-t-2 border-[#E4DFD4] space-y-4">
             <div className="flex items-center justify-between">
               <div className="flex items-center space-x-2">
                 <Package className="h-5 w-5 text-amber-600" />
-                <h3 className="text-base font-extrabold text-[#064e3b]">
+                <h3 className="text-base font-extrabold text-[#17223B]">
                   পণ্য ও দ্রব্য সামগ্রী অনুদান বিবরণী ({toBanglaNum(itemTransactions.length)} জন)
                 </h3>
               </div>
-              <span className="text-xs text-slate-500 font-medium">
+              <span className="text-xs text-[#646873] font-medium">
                 নগদ অর্থের অতিরিক্ত দানকৃত পণ্য তালিকা
               </span>
             </div>
@@ -903,7 +903,7 @@ export default function CollectionDayNoteReport({
             <div className="overflow-x-auto">
               <table className="w-full border-collapse text-left text-xs sm:text-sm">
                 <thead>
-                  <tr className="bg-slate-100 text-slate-800 border-b border-slate-300">
+                  <tr className="bg-[#EDE9E0] text-[#1A2420] border-b border-[#CFC9BC]">
                     <th className="py-2.5 px-3 text-center w-12 font-bold">ক্রমিক</th>
                     <th className="py-2.5 px-4 font-bold">দাতার নাম</th>
                     <th className="py-2.5 px-4 font-bold">দানকৃত পণ্য ও পরিমাণ</th>
@@ -913,20 +913,20 @@ export default function CollectionDayNoteReport({
                 </thead>
                 <tbody>
                   {itemTransactions.map((item, idx) => (
-                    <tr key={item.id || idx} className="border-b border-slate-200 hover:bg-slate-50 transition">
-                      <td className="py-2.5 px-3 text-center font-mono font-bold text-slate-500">
+                    <tr key={item.id || idx} className="border-b border-[#E4DFD4] hover:bg-[#F6F4EF] transition">
+                      <td className="py-2.5 px-3 text-center font-mono font-bold text-[#646873]">
                         {toBanglaNum(idx + 1)}
                       </td>
-                      <td className="py-2.5 px-4 font-extrabold text-[#064e3b]">
+                      <td className="py-2.5 px-4 font-extrabold text-[#17223B]">
                         {item.donorName || 'বেনামী দাতা'}
                       </td>
-                      <td className="py-2.5 px-4 font-black text-amber-800">
+                      <td className="py-2.5 px-4 font-black text-[#704D0D]">
                         {item.itemName || item.description || 'পণ্য দান'}
                       </td>
-                      <td className="py-2.5 px-4 text-slate-600">
+                      <td className="py-2.5 px-4 text-[#4A524D]">
                         {item.houseName || item.category || 'সাধারণ'}
                       </td>
-                      <td className="py-2.5 px-3 text-center text-slate-500 font-mono">
+                      <td className="py-2.5 px-3 text-center text-[#646873] font-mono">
                         {toBanglaDate(item.date)}
                       </td>
                     </tr>
@@ -938,30 +938,30 @@ export default function CollectionDayNoteReport({
         )}
 
         {/* 5. Official Signatures Section for Printing & PDF */}
-        <div className="pt-12 mt-8 border-t-2 border-slate-200 grid grid-cols-2 sm:grid-cols-4 gap-6 text-center text-xs">
+        <div className="pt-12 mt-8 border-t-2 border-[#E4DFD4] grid grid-cols-2 sm:grid-cols-4 gap-6 text-center text-xs">
           <div className="space-y-1">
-            <div className="border-t border-slate-400 pt-2 font-black text-[#064e3b]">
+            <div className="border-t border-slate-400 pt-2 font-black text-[#17223B]">
               সভাপতি
             </div>
-            <p className="text-[10px] text-slate-500">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</p>
+            <p className="text-[10px] text-[#646873]">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</p>
           </div>
           <div className="space-y-1">
-            <div className="border-t border-slate-400 pt-2 font-black text-[#064e3b]">
+            <div className="border-t border-slate-400 pt-2 font-black text-[#17223B]">
               সাধারণ সম্পাদক
             </div>
-            <p className="text-[10px] text-slate-500">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</p>
+            <p className="text-[10px] text-[#646873]">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</p>
           </div>
           <div className="space-y-1">
-            <div className="border-t border-slate-400 pt-2 font-black text-[#064e3b]">
+            <div className="border-t border-slate-400 pt-2 font-black text-[#17223B]">
               অর্থ সম্পাদক / ক্যাশিয়ার
             </div>
-            <p className="text-[10px] text-slate-500">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</p>
+            <p className="text-[10px] text-[#646873]">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</p>
           </div>
           <div className="space-y-1">
-            <div className="border-t border-slate-400 pt-2 font-black text-[#064e3b]">
+            <div className="border-t border-slate-400 pt-2 font-black text-[#17223B]">
               হিসাব নিরীক্ষক (অডিটর)
             </div>
-            <p className="text-[10px] text-slate-500">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</p>
+            <p className="text-[10px] text-[#646873]">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</p>
           </div>
         </div>
       </div>
@@ -969,11 +969,11 @@ export default function CollectionDayNoteReport({
       {/* 6. Donor Details Modal Dialog */}
       {selectedModalSlab && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-xs animate-fade-in print:hidden">
-          <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+          <div className="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-[#E4DFD4] overflow-hidden">
             {/* Modal Header */}
-            <div className="p-5 sm:p-6 bg-gradient-to-r from-[#064e3b] to-[#0f766e] text-white flex items-center justify-between">
+            <div className="p-5 sm:p-6 bg-gradient-to-r from-[#17223B] to-[#243B6B] text-white flex items-center justify-between">
               <div>
-                <span className="text-xs font-bold text-emerald-200 uppercase tracking-wider">
+                <span className="text-xs font-bold text-[#D4E0F5] uppercase tracking-wider">
                   স্ল্যাব ভিত্তিক দাতা বিবরণী
                 </span>
                 <h3 className="text-lg sm:text-xl font-black text-white">
@@ -991,32 +991,32 @@ export default function CollectionDayNoteReport({
 
             {/* Modal Scrollable Body */}
             <div className="p-5 sm:p-6 overflow-y-auto space-y-3 flex-1">
-              <div className="flex items-center justify-between text-xs bg-slate-50 p-3 rounded-xl border border-slate-200">
-                <span className="font-bold text-slate-700">মোট সংগৃহীত অর্থ:</span>
-                <span className="font-black text-base text-[#064e3b]">
+              <div className="flex items-center justify-between text-xs bg-[#F6F4EF] p-3 rounded-xl border border-[#E4DFD4]">
+                <span className="font-bold text-[#2F343D]">মোট সংগৃহীত অর্থ:</span>
+                <span className="font-black text-base text-[#17223B]">
                   ৳ {toBanglaNum(selectedModalSlab.totalAmount.toLocaleString('bn-BD'))}/-
                 </span>
               </div>
 
-              <div className="divide-y divide-slate-100 border border-slate-200 rounded-2xl overflow-hidden">
+              <div className="divide-y divide-slate-100 border border-[#E4DFD4] rounded-2xl overflow-hidden">
                 {selectedModalSlab.donors.map((donor, idx) => (
-                  <div key={donor.id || idx} className="p-3.5 hover:bg-slate-50 transition flex items-center justify-between gap-3 text-xs sm:text-sm">
+                  <div key={donor.id || idx} className="p-3.5 hover:bg-[#F6F4EF] transition flex items-center justify-between gap-3 text-xs sm:text-sm">
                     <div className="space-y-0.5">
-                      <div className="font-extrabold text-[#064e3b] flex items-center space-x-1.5">
+                      <div className="font-extrabold text-[#17223B] flex items-center space-x-1.5">
                         <span>{toBanglaNum(idx + 1)}.</span>
                         <span>{donor.donorName || 'বেনামী দাতা'}</span>
                       </div>
-                      <div className="text-xs text-slate-500 flex items-center space-x-2">
+                      <div className="text-xs text-[#646873] flex items-center space-x-2">
                         <span>{donor.houseName || donor.category || 'সাধারণ চাঁদা'}</span>
                         {donor.receiptNo && (
-                          <span className="text-[11px] font-mono bg-slate-100 text-slate-600 px-1 rounded">
+                          <span className="text-[11px] font-mono bg-[#EDE9E0] text-[#4A524D] px-1 rounded">
                             রশিদ #{toBanglaNum(donor.receiptNo)}
                           </span>
                         )}
                       </div>
                     </div>
                     <div className="text-right">
-                      <div className="font-black text-slate-900">
+                      <div className="font-black text-[#17223B]">
                         ৳ {toBanglaNum(donor.amount.toLocaleString('bn-BD'))}/-
                       </div>
                       <div className="text-[11px] text-slate-400 font-mono">
@@ -1029,11 +1029,11 @@ export default function CollectionDayNoteReport({
             </div>
 
             {/* Modal Footer */}
-            <div className="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
+            <div className="p-4 bg-[#F6F4EF] border-t border-[#E4DFD4] flex justify-end">
               <button
                 type="button"
                 onClick={() => setSelectedModalSlab(null)}
-                className="px-5 py-2 bg-[#064e3b] hover:bg-[#0f766e] text-white rounded-xl text-xs font-bold transition cursor-pointer"
+                className="px-5 py-2 bg-[#17223B] hover:bg-[#243B6B] text-white rounded-xl text-xs font-bold transition cursor-pointer"
               >
                 বন্ধ করুন
               </button>

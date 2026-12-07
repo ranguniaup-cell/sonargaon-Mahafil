@@ -219,13 +219,13 @@ export default function DuplicateAuditModal({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs p-3 sm:p-4 animate-fade-in text-slate-900">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-xs p-3 sm:p-4 animate-fade-in text-[#17223B]">
       <div className="bg-white rounded-2xl shadow-2xl max-w-4xl w-full overflow-hidden flex flex-col max-h-[90vh] border border-gray-200">
         
         {/* Modal Header */}
-        <div className="p-4 sm:p-5 bg-gradient-to-r from-slate-950 via-slate-900 to-emerald-950 text-white flex items-center justify-between border-b border-emerald-500/30">
+        <div className="p-4 sm:p-5 bg-gradient-to-r from-slate-950 via-slate-900 to-[#10192B] text-white flex items-center justify-between border-b border-[#3B5E9E]/30">
           <div className="flex items-center space-x-3">
-            <span className="p-2.5 bg-amber-400/20 text-amber-300 rounded-xl border border-amber-400/30 shadow-inner">
+            <span className="p-2.5 bg-amber-400/20 text-[#E2C27D] rounded-xl border border-amber-400/30 shadow-inner">
               <Copy className="h-6 w-6" />
             </span>
             <div>
@@ -254,7 +254,7 @@ export default function DuplicateAuditModal({
         </div>
 
         {/* Action & Filter Toolbar */}
-        <div className="p-3 sm:p-4 bg-slate-50 border-b border-gray-200 flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
+        <div className="p-3 sm:p-4 bg-[#F6F4EF] border-b border-gray-200 flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
           {/* Search box */}
           <div className="relative flex-1">
             <Search className="absolute left-3 top-2.5 h-4 w-4 text-gray-400 pointer-events-none" />
@@ -263,7 +263,7 @@ export default function DuplicateAuditModal({
               placeholder="দাতার নাম, বাড়ি বা টাকার অংক দিয়ে খুঁজুন..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-9 pr-8 py-2 bg-white border border-gray-300 rounded-xl text-xs text-slate-800 placeholder-gray-400 focus:outline-none focus:border-[#0f766e] focus:ring-1 focus:ring-[#0f766e] transition"
+              className="w-full pl-9 pr-8 py-2 bg-white border border-gray-300 rounded-xl text-xs text-[#1A2420] placeholder-gray-400 focus:outline-none focus:border-[#243B6B] focus:ring-1 focus:ring-[#243B6B] transition"
             />
             {searchQuery && (
               <button
@@ -278,14 +278,14 @@ export default function DuplicateAuditModal({
 
           {/* Year selector */}
           <div className="flex items-center gap-2 shrink-0">
-            <span className="text-xs font-bold text-slate-600 flex items-center gap-1">
-              <Calendar className="h-3.5 w-3.5 text-[#0f766e]" />
+            <span className="text-xs font-bold text-[#4A524D] flex items-center gap-1">
+              <Calendar className="h-3.5 w-3.5 text-[#243B6B]" />
               <span>বছর:</span>
             </span>
             <select
               value={selectedYear}
               onChange={(e) => setSelectedYear(e.target.value)}
-              className="px-3 py-1.5 bg-white border border-gray-300 rounded-xl text-xs font-bold text-slate-800 focus:outline-none focus:border-[#0f766e] cursor-pointer"
+              className="px-3 py-1.5 bg-white border border-gray-300 rounded-xl text-xs font-bold text-[#1A2420] focus:outline-none focus:border-[#243B6B] cursor-pointer"
             >
               <option value="2026">২০২৬ খ্রি.</option>
               <option value="2025">২০২৫ খ্রি.</option>
@@ -321,7 +321,7 @@ export default function DuplicateAuditModal({
             onClick={() => setActiveTab('sameHouse')}
             className={`px-3.5 py-2.5 text-xs font-bold rounded-t-xl transition cursor-pointer flex items-center gap-2 border-b-2 whitespace-nowrap ${
               activeTab === 'sameHouse'
-                ? 'border-amber-600 text-amber-800 bg-white shadow-xs font-black'
+                ? 'border-amber-600 text-[#704D0D] bg-white shadow-xs font-black'
                 : 'border-transparent text-gray-600 hover:text-gray-900 hover:bg-gray-200/60'
             }`}
           >
@@ -337,7 +337,7 @@ export default function DuplicateAuditModal({
             onClick={() => setActiveTab('allMatches')}
             className={`px-3.5 py-2.5 text-xs font-bold rounded-t-xl transition cursor-pointer flex items-center gap-2 border-b-2 whitespace-nowrap ${
               activeTab === 'allMatches'
-                ? 'border-[#0f766e] text-[#0f766e] bg-white shadow-xs font-black'
+                ? 'border-[#243B6B] text-[#243B6B] bg-white shadow-xs font-black'
                 : 'border-transparent text-gray-600 hover:text-gray-900 hover:bg-gray-200/60'
             }`}
           >
@@ -347,15 +347,15 @@ export default function DuplicateAuditModal({
 
         {/* Success Notice */}
         {successNotice && (
-          <div className="mx-4 mt-3 p-3 bg-emerald-50 border border-emerald-300 rounded-xl text-xs font-bold text-emerald-900 flex items-center justify-between">
+          <div className="mx-4 mt-3 p-3 bg-[#EDF1F8] border border-[#AEBED9] rounded-xl text-xs font-bold text-[#10192B] flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
+              <CheckCircle2 className="h-4 w-4 text-[#243B6B] shrink-0" />
               <span>{successNotice}</span>
             </div>
             <button
               type="button"
               onClick={() => setSuccessNotice(null)}
-              className="text-emerald-700 hover:text-emerald-900"
+              className="text-[#243B6B] hover:text-[#10192B]"
             >
               <X className="h-4 w-4" />
             </button>
@@ -380,9 +380,9 @@ export default function DuplicateAuditModal({
           )}
 
           {activeTab === 'sameHouse' && (
-            <div className="p-3.5 bg-amber-50/80 border border-amber-200 rounded-xl text-xs text-amber-900 flex items-start gap-2.5">
+            <div className="p-3.5 bg-[#FAF6EC]/80 border border-[#E6D5B0] rounded-xl text-xs text-[#593C08] flex items-start gap-2.5">
               <Info className="h-5 w-5 text-amber-600 shrink-0 mt-0.5" />
-              <p className="text-[11px] text-amber-800 leading-relaxed">
+              <p className="text-[11px] text-[#704D0D] leading-relaxed">
                 একই পরিবারের/বাড়ির অধীনে একই ব্যক্তির নামে একাধিক এন্ট্রি থাকলে এখানে প্রদর্শিত হবে।
               </p>
             </div>
@@ -404,14 +404,14 @@ export default function DuplicateAuditModal({
 
           {/* Group List */}
           {displayedGroups.length === 0 ? (
-            <div className="p-10 text-center bg-emerald-50/50 rounded-2xl border border-emerald-200 space-y-3">
-              <div className="w-14 h-14 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto shadow-inner">
+            <div className="p-10 text-center bg-[#EDF1F8]/50 rounded-2xl border border-[#C9D4E8] space-y-3">
+              <div className="w-14 h-14 bg-[#E6ECF6] text-[#243B6B] rounded-full flex items-center justify-center mx-auto shadow-inner">
                 <CheckCircle2 className="h-7 w-7" />
               </div>
-              <h4 className="text-base font-black text-emerald-950">
+              <h4 className="text-base font-black text-[#10192B]">
                 কোনো ডুপ্লিকেট পোস্টিং পাওয়া যায়নি!
               </h4>
-              <p className="text-xs text-emerald-800 max-w-md mx-auto leading-relaxed">
+              <p className="text-xs text-[#17223B] max-w-md mx-auto leading-relaxed">
                 আলহামদুলিল্লাহ, নির্বাচিত ফিল্টারে কোনো অনাকাঙ্ক্ষিত ডুপ্লিকেট রেকর্ড নেই। সকল হিসাব পরিচ্ছন্ন ও সঠিক রয়েছে।
               </p>
             </div>
@@ -425,17 +425,17 @@ export default function DuplicateAuditModal({
                     className={`bg-white rounded-2xl border-2 transition-all shadow-xs overflow-hidden ${
                       isExactCandidate
                         ? 'border-red-300 hover:border-red-400'
-                        : 'border-slate-200 hover:border-slate-300'
+                        : 'border-[#E4DFD4] hover:border-[#CFC9BC]'
                     }`}
                   >
                     {/* Group Header */}
                     <div className={`px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 border-b ${
                       isExactCandidate
                         ? 'bg-red-50 border-red-200 text-red-950'
-                        : 'bg-slate-100 border-slate-200 text-slate-900'
+                        : 'bg-[#EDE9E0] border-[#E4DFD4] text-[#17223B]'
                     }`}>
                       <div className="flex items-center gap-2">
-                        <User className="h-4 w-4 text-[#0f766e]" />
+                        <User className="h-4 w-4 text-[#243B6B]" />
                         <span className="font-black text-sm">{group.name}</span>
                         {group.amount !== undefined && (
                           <span className="text-xs font-bold text-red-700 bg-red-100 px-2 py-0.5 rounded-md">
@@ -450,11 +450,11 @@ export default function DuplicateAuditModal({
                       </div>
 
                       <div className="flex items-center gap-2">
-                        <span className="text-xs text-slate-600 font-bold">
+                        <span className="text-xs text-[#4A524D] font-bold">
                           মোট {toBanglaNum(group.transactions.length)} টি এন্ট্রি
                         </span>
                         <span className="text-xs text-slate-400">|</span>
-                        <span className="text-xs text-slate-600 font-medium">
+                        <span className="text-xs text-[#4A524D] font-medium">
                           বাড়ি: {group.houses.join(', ')}
                         </span>
                       </div>
@@ -465,20 +465,20 @@ export default function DuplicateAuditModal({
                       {group.transactions.map((tx, idx) => (
                         <div
                           key={tx.id}
-                          className="p-3 bg-slate-50/70 hover:bg-slate-100/80 rounded-xl transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-slate-200/60"
+                          className="p-3 bg-[#F6F4EF]/70 hover:bg-[#EDE9E0]/80 rounded-xl transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 border border-[#E4DFD4]/60"
                         >
                           <div className="space-y-1 text-xs">
                             <div className="flex items-center gap-2 flex-wrap">
-                              <span className="text-[11px] font-black text-slate-500 bg-white px-2 py-0.5 rounded border border-slate-200">
+                              <span className="text-[11px] font-black text-[#646873] bg-white px-2 py-0.5 rounded border border-[#E4DFD4]">
                                 #{toBanglaNum(idx + 1)}
                               </span>
-                              <span className="font-bold text-[#064e3b] text-sm">
+                              <span className="font-bold text-[#17223B] text-sm">
                                 ৳ {toBanglaNum(tx.amount.toLocaleString('bn-BD'))}/-
                               </span>
-                              <span className="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-emerald-100 text-[#064e3b]">
+                              <span className="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-[#E6ECF6] text-[#17223B]">
                                 {tx.houseName || 'বাড়ি অনির্ধারিত'}
                               </span>
-                              <span className="text-[10px] bg-slate-200 text-slate-800 px-1.5 py-0.5 rounded font-medium">
+                              <span className="text-[10px] bg-slate-200 text-[#1A2420] px-1.5 py-0.5 rounded font-medium">
                                 {tx.category || 'সাধারণ রশিদ কালেকশন'}
                               </span>
                               {tx.donationType === 'item' && (
@@ -488,7 +488,7 @@ export default function DuplicateAuditModal({
                               )}
                             </div>
 
-                            <div className="flex items-center gap-3 text-[11px] text-slate-500 flex-wrap">
+                            <div className="flex items-center gap-3 text-[11px] text-[#646873] flex-wrap">
                               <span>তারিখ: {toBanglaDate(tx.date)}</span>
                               {tx.recordedBy && <span>সংগ্রহকারী: {tx.recordedBy}</span>}
                               {tx.receiptNo && <span>রশিদ নং: {tx.receiptNo}</span>}
@@ -519,11 +519,11 @@ export default function DuplicateAuditModal({
         </div>
 
         {/* Modal Footer */}
-        <div className="p-4 bg-slate-50 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
-          <div className="flex items-center gap-2 text-slate-600">
-            <ShieldCheck className="h-4 w-4 text-[#0f766e]" />
+        <div className="p-4 bg-[#F6F4EF] border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
+          <div className="flex items-center gap-2 text-[#4A524D]">
+            <ShieldCheck className="h-4 w-4 text-[#243B6B]" />
             <span>
-              মোট শনাক্তকৃত: <strong className="text-slate-900">{toBanglaNum(exactGroups.length)} টি হুবহু গ্রুপ</strong> (মোট {toBanglaNum(crossHouseDifferentAmtGroups.length)} টি নাম ম্যাচ)
+              মোট শনাক্তকৃত: <strong className="text-[#17223B]">{toBanglaNum(exactGroups.length)} টি হুবহু গ্রুপ</strong> (মোট {toBanglaNum(crossHouseDifferentAmtGroups.length)} টি নাম ম্যাচ)
             </span>
           </div>
 

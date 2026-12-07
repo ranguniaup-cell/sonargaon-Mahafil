@@ -192,23 +192,23 @@ export default function ReportPdfExportModal({
 
   return (
     <div id="report-pdf-download-modal" className="fixed inset-0 z-50 overflow-y-auto flex items-center justify-center p-2 sm:p-4 bg-black/75 backdrop-blur-md animate-fade-in">
-      <div className="relative bg-[#f8fafc] border-2 border-[#0f766e] rounded-3xl max-w-3xl w-full p-4 sm:p-6 shadow-2xl animate-scale-in max-h-[92vh] overflow-y-auto">
+      <div className="relative bg-[#F6F4EF] border-2 border-[#243B6B] rounded-3xl max-w-3xl w-full p-4 sm:p-6 shadow-2xl animate-scale-in max-h-[92vh] overflow-y-auto">
         {/* Header */}
-        <div className="flex justify-between items-center pb-4 border-b border-[#cbd5e1]">
+        <div className="flex justify-between items-center pb-4 border-b border-[#CFC9BC]">
           <div className="flex items-center space-x-3">
-            <div className="p-2.5 bg-[#0f766e] text-[#f59e0b] rounded-2xl shadow-sm">
+            <div className="p-2.5 bg-[#243B6B] text-[#E2C27D] rounded-2xl shadow-sm">
               <Download className="h-6 w-6" />
             </div>
             <div>
               <div className="flex items-center space-x-2">
-                <h3 className="font-extrabold text-[#064e3b] text-lg sm:text-xl">
+                <h3 className="font-extrabold text-[#17223B] text-lg sm:text-xl">
                   রিপোর্ট পিডিএফ (PDF) ডাউনলোড কেন্দ্র
                 </h3>
-                <span className="bg-[#d97706]/10 text-[#d97706] border border-[#d97706]/30 text-[10px] font-bold px-2 py-0.5 rounded-full">
+                <span className="bg-[#A97D32]/10 text-[#825D1D] border border-[#A97D32]/30 text-[10px] font-bold px-2 py-0.5 rounded-full">
                   HD প্রিন্ট কোয়ালিটি
                 </span>
               </div>
-              <p className="text-xs text-[#3c3c3c]/70 font-light mt-0.5">
+              <p className="text-xs text-[#2F343D]/70 font-light mt-0.5">
                 যেকোনো ধরনের প্রাতিষ্ঠানিক হিসাব বিবরণী ও অডিট শিট সরাসরি পিডিএফ আকারে ডাউনলোড করুন
               </p>
             </div>
@@ -216,7 +216,7 @@ export default function ReportPdfExportModal({
           <button
             id="close-pdf-modal-btn"
             onClick={onClose}
-            className="p-2 rounded-full bg-[#f1f5f9] hover:bg-[#e2e8f0] text-gray-500 hover:text-gray-800 transition cursor-pointer"
+            className="p-2 rounded-full bg-[#EDE9E0] hover:bg-[#E4DFD4] text-gray-500 hover:text-gray-800 transition cursor-pointer"
           >
             <X className="h-5 w-5" />
           </button>
@@ -224,15 +224,15 @@ export default function ReportPdfExportModal({
 
         {/* Success message banner */}
         {exportSuccessMsg && (
-          <div className="mt-4 p-3 bg-emerald-50 border border-emerald-300 rounded-2xl flex items-center space-x-2 text-emerald-800 text-xs font-bold animate-fade-in">
-            <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0" />
+          <div className="mt-4 p-3 bg-[#EDF1F8] border border-[#AEBED9] rounded-2xl flex items-center space-x-2 text-[#17223B] text-xs font-bold animate-fade-in">
+            <CheckCircle2 className="h-5 w-5 text-[#243B6B] shrink-0" />
             <span>{exportSuccessMsg}</span>
           </div>
         )}
 
         {/* Step 1: Select Report Type */}
         <div className="mt-5 space-y-4">
-          <label className="block text-xs font-black text-[#064e3b] uppercase tracking-wider">
+          <label className="block text-xs font-black text-[#17223B] uppercase tracking-wider">
             ১. কোন ধরনের রিপোর্ট ডাউনলোড করতে চান নির্বাচন করুন:
           </label>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -241,24 +241,24 @@ export default function ReportPdfExportModal({
               onClick={() => setSelectedReportType('statement')}
               className={`p-4 rounded-2xl border-2 cursor-pointer transition duration-200 relative ${
                 selectedReportType === 'statement'
-                  ? 'border-[#0f766e] bg-[#0f766e]/10 shadow-sm'
-                  : 'border-[#e2e8f0] bg-white hover:border-[#cbd5e1]'
+                  ? 'border-[#243B6B] bg-[#243B6B]/10 shadow-sm'
+                  : 'border-[#E4DFD4] bg-white hover:border-[#CFC9BC]'
               }`}
             >
               <div className="flex items-start space-x-3">
-                <div className={`p-2 rounded-xl ${selectedReportType === 'statement' ? 'bg-[#0f766e] text-white' : 'bg-slate-100 text-[#0f766e]'}`}>
+                <div className={`p-2 rounded-xl ${selectedReportType === 'statement' ? 'bg-[#243B6B] text-white' : 'bg-[#EDE9E0] text-[#243B6B]'}`}>
                   <BookOpen className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-extrabold text-[#064e3b]">বার্ষিক আয়-ব্যয় বিবরণী (লেজার শিট)</h4>
+                  <h4 className="text-sm font-extrabold text-[#17223B]">বার্ষিক আয়-ব্যয় বিবরণী (লেজার শিট)</h4>
                   <p className="text-[11px] text-gray-500 font-light mt-1 leading-snug">
                     ৬-কলামের অফিসিয়াল খতিয়ান শিট (আমানত, আয়, ব্যয়, নিট মুনাফা ও ক্যাশিয়ার/সম্পাদক স্বাক্ষরসহ)।
                   </p>
                 </div>
               </div>
               {selectedReportType === 'statement' && (
-                <div className="absolute top-3 right-3 text-[#0f766e]">
-                  <CheckCircle2 className="h-4 w-4 fill-[#0f766e] text-white" />
+                <div className="absolute top-3 right-3 text-[#243B6B]">
+                  <CheckCircle2 className="h-4 w-4 fill-[#243B6B] text-white" />
                 </div>
               )}
             </div>
@@ -268,24 +268,24 @@ export default function ReportPdfExportModal({
               onClick={() => setSelectedReportType('monthly')}
               className={`p-4 rounded-2xl border-2 cursor-pointer transition duration-200 relative ${
                 selectedReportType === 'monthly'
-                  ? 'border-[#0f766e] bg-[#0f766e]/10 shadow-sm'
-                  : 'border-[#e2e8f0] bg-white hover:border-[#cbd5e1]'
+                  ? 'border-[#243B6B] bg-[#243B6B]/10 shadow-sm'
+                  : 'border-[#E4DFD4] bg-white hover:border-[#CFC9BC]'
               }`}
             >
               <div className="flex items-start space-x-3">
-                <div className={`p-2 rounded-xl ${selectedReportType === 'monthly' ? 'bg-[#0f766e] text-white' : 'bg-slate-100 text-[#0f766e]'}`}>
+                <div className={`p-2 rounded-xl ${selectedReportType === 'monthly' ? 'bg-[#243B6B] text-white' : 'bg-[#EDE9E0] text-[#243B6B]'}`}>
                   <FileText className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-extrabold text-[#064e3b]">মাসিক অডিট ও হিসাব বিবরণী</h4>
+                  <h4 className="text-sm font-extrabold text-[#17223B]">মাসিক অডিট ও হিসাব বিবরণী</h4>
                   <p className="text-[11px] text-gray-500 font-light mt-1 leading-snug">
                     নির্দিষ্ট মাসের আয়-ব্যয়ের পুঙ্খানুপুঙ্খ বিবরণী, খাতভিত্তিক সামারি ও নিট উদ্বৃত্তের A4 শিট।
                   </p>
                 </div>
               </div>
               {selectedReportType === 'monthly' && (
-                <div className="absolute top-3 right-3 text-[#0f766e]">
-                  <CheckCircle2 className="h-4 w-4 fill-[#0f766e] text-white" />
+                <div className="absolute top-3 right-3 text-[#243B6B]">
+                  <CheckCircle2 className="h-4 w-4 fill-[#243B6B] text-white" />
                 </div>
               )}
             </div>
@@ -295,24 +295,24 @@ export default function ReportPdfExportModal({
               onClick={() => setSelectedReportType('annual')}
               className={`p-4 rounded-2xl border-2 cursor-pointer transition duration-200 relative ${
                 selectedReportType === 'annual'
-                  ? 'border-[#0f766e] bg-[#0f766e]/10 shadow-sm'
-                  : 'border-[#e2e8f0] bg-white hover:border-[#cbd5e1]'
+                  ? 'border-[#243B6B] bg-[#243B6B]/10 shadow-sm'
+                  : 'border-[#E4DFD4] bg-white hover:border-[#CFC9BC]'
               }`}
             >
               <div className="flex items-start space-x-3">
-                <div className={`p-2 rounded-xl ${selectedReportType === 'annual' ? 'bg-[#0f766e] text-white' : 'bg-slate-100 text-[#0f766e]'}`}>
+                <div className={`p-2 rounded-xl ${selectedReportType === 'annual' ? 'bg-[#243B6B] text-white' : 'bg-[#EDE9E0] text-[#243B6B]'}`}>
                   <BarChart3 className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-extrabold text-[#064e3b]">সার্বিক পরিসংখ্যান ও চার্ট রিপোর্ট</h4>
+                  <h4 className="text-sm font-extrabold text-[#17223B]">সার্বিক পরিসংখ্যান ও চার্ট রিপোর্ট</h4>
                   <p className="text-[11px] text-gray-500 font-light mt-1 leading-snug">
                     বিগত বছরগুলোর মোট বাজেট, তাবাররুক ও ডেকোরেশন ব্যয় এবং প্রবাসীদের আর্থিক অবদান সংক্ষেপ।
                   </p>
                 </div>
               </div>
               {selectedReportType === 'annual' && (
-                <div className="absolute top-3 right-3 text-[#0f766e]">
-                  <CheckCircle2 className="h-4 w-4 fill-[#0f766e] text-white" />
+                <div className="absolute top-3 right-3 text-[#243B6B]">
+                  <CheckCircle2 className="h-4 w-4 fill-[#243B6B] text-white" />
                 </div>
               )}
             </div>
@@ -322,24 +322,24 @@ export default function ReportPdfExportModal({
               onClick={() => setSelectedReportType('transactions')}
               className={`p-4 rounded-2xl border-2 cursor-pointer transition duration-200 relative ${
                 selectedReportType === 'transactions'
-                  ? 'border-[#0f766e] bg-[#0f766e]/10 shadow-sm'
-                  : 'border-[#e2e8f0] bg-white hover:border-[#cbd5e1]'
+                  ? 'border-[#243B6B] bg-[#243B6B]/10 shadow-sm'
+                  : 'border-[#E4DFD4] bg-white hover:border-[#CFC9BC]'
               }`}
             >
               <div className="flex items-start space-x-3">
-                <div className={`p-2 rounded-xl ${selectedReportType === 'transactions' ? 'bg-[#0f766e] text-white' : 'bg-slate-100 text-[#0f766e]'}`}>
+                <div className={`p-2 rounded-xl ${selectedReportType === 'transactions' ? 'bg-[#243B6B] text-white' : 'bg-[#EDE9E0] text-[#243B6B]'}`}>
                   <FileSpreadsheet className="h-5 w-5" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-extrabold text-[#064e3b]">পূর্ণাঙ্গ লেনদেন তালিকা ও রসিদ রিপোর্ট</h4>
+                  <h4 className="text-sm font-extrabold text-[#17223B]">পূর্ণাঙ্গ লেনদেন তালিকা ও রসিদ রিপোর্ট</h4>
                   <p className="text-[11px] text-gray-500 font-light mt-1 leading-snug">
                     সকল আয় ও ব্যয় এন্ট্রির ক্রমিক তালিকা, রসিদ নম্বর ও অর্থ এন্ট্রি প্রদানকারীর নামসহ প্রতিবেদন।
                   </p>
                 </div>
               </div>
               {selectedReportType === 'transactions' && (
-                <div className="absolute top-3 right-3 text-[#0f766e]">
-                  <CheckCircle2 className="h-4 w-4 fill-[#0f766e] text-white" />
+                <div className="absolute top-3 right-3 text-[#243B6B]">
+                  <CheckCircle2 className="h-4 w-4 fill-[#243B6B] text-white" />
                 </div>
               )}
             </div>
@@ -349,18 +349,18 @@ export default function ReportPdfExportModal({
               onClick={() => setSelectedReportType('day-note')}
               className={`p-4 rounded-2xl border-2 cursor-pointer transition duration-200 relative sm:col-span-2 ${
                 selectedReportType === 'day-note'
-                  ? 'border-[#064e3b] bg-emerald-50/80 shadow-sm'
-                  : 'border-[#e2e8f0] bg-white hover:border-[#cbd5e1]'
+                  ? 'border-[#17223B] bg-[#EDF1F8]/80 shadow-sm'
+                  : 'border-[#E4DFD4] bg-white hover:border-[#CFC9BC]'
               }`}
             >
               <div className="flex items-start space-x-3">
-                <div className={`p-2 rounded-xl ${selectedReportType === 'day-note' ? 'bg-[#064e3b] text-amber-300' : 'bg-slate-100 text-[#064e3b]'}`}>
+                <div className={`p-2 rounded-xl ${selectedReportType === 'day-note' ? 'bg-[#17223B] text-[#E2C27D]' : 'bg-[#EDE9E0] text-[#17223B]'}`}>
                   <Coins className="h-5 w-5" />
                 </div>
                 <div>
                   <div className="flex items-center space-x-2">
-                    <h4 className="text-sm font-extrabold text-[#064e3b]">চাঁদা কালেকশন ডে নোট (ডিনোমিনেশন রিপোর্ট)</h4>
-                    <span className="text-[10px] bg-amber-100 text-amber-900 border border-amber-300 font-bold px-2 py-0.5 rounded-full">
+                    <h4 className="text-sm font-extrabold text-[#17223B]">চাঁদা কালেকশন ডে নোট (ডিনোমিনেশন রিপোর্ট)</h4>
+                    <span className="text-[10px] bg-amber-100 text-[#593C08] border border-[#D8BE84] font-bold px-2 py-0.5 rounded-full">
                       ২০২৬ বিশেষ
                     </span>
                   </div>
@@ -370,8 +370,8 @@ export default function ReportPdfExportModal({
                 </div>
               </div>
               {selectedReportType === 'day-note' && (
-                <div className="absolute top-3 right-3 text-[#064e3b]">
-                  <CheckCircle2 className="h-4 w-4 fill-[#064e3b] text-white" />
+                <div className="absolute top-3 right-3 text-[#17223B]">
+                  <CheckCircle2 className="h-4 w-4 fill-[#17223B] text-white" />
                 </div>
               )}
             </div>
@@ -379,10 +379,10 @@ export default function ReportPdfExportModal({
         </div>
 
         {/* Step 2: Select Period (Year or Month) */}
-        <div className="mt-6 bg-[#f1f5f9] p-4 rounded-2xl border border-[#cbd5e1]">
+        <div className="mt-6 bg-[#EDE9E0] p-4 rounded-2xl border border-[#CFC9BC]">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
-              <span className="block text-xs font-black text-[#064e3b] uppercase tracking-wider">
+              <span className="block text-xs font-black text-[#17223B] uppercase tracking-wider">
                 ২. হিসাব কাল / সময়সীমা নির্বাচন করুন:
               </span>
               <span className="text-[11px] text-gray-500">
@@ -396,7 +396,7 @@ export default function ReportPdfExportModal({
                   id="pdf-modal-month-select"
                   value={selectedMonth}
                   onChange={(e) => setSelectedMonth(e.target.value)}
-                  className="w-full bg-white border border-[#cbd5e1] rounded-xl px-3 py-2 text-xs font-bold text-[#064e3b] focus:ring-2 focus:ring-[#0f766e] focus:outline-none cursor-pointer"
+                  className="w-full bg-white border border-[#CFC9BC] rounded-xl px-3 py-2 text-xs font-bold text-[#17223B] focus:ring-2 focus:ring-[#243B6B] focus:outline-none cursor-pointer"
                 >
                   {availableMonths.map((ym) => (
                     <option key={ym} value={ym}>
@@ -411,7 +411,7 @@ export default function ReportPdfExportModal({
                   id="pdf-modal-year-select"
                   value={selectedYear}
                   onChange={(e) => setSelectedYear(e.target.value)}
-                  className="w-full bg-white border border-[#cbd5e1] rounded-xl px-3 py-2 text-xs font-bold text-[#064e3b] focus:ring-2 focus:ring-[#0f766e] focus:outline-none cursor-pointer"
+                  className="w-full bg-white border border-[#CFC9BC] rounded-xl px-3 py-2 text-xs font-bold text-[#17223B] focus:ring-2 focus:ring-[#243B6B] focus:outline-none cursor-pointer"
                 >
                   <option value="all">সকল হিসাব কাল (সমগ্র হিসাব)</option>
                   {availableYears.map((yr) => (
@@ -425,26 +425,26 @@ export default function ReportPdfExportModal({
           </div>
 
           {/* Quick Summary of Selected Period */}
-          <div className="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-[#cbd5e1]/80 text-center">
-            <div className="bg-white p-2 rounded-xl border border-[#cbd5e1]">
+          <div className="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-[#CFC9BC]/80 text-center">
+            <div className="bg-white p-2 rounded-xl border border-[#CFC9BC]">
               <span className="text-[10px] text-gray-500 block">মোট আয়</span>
-              <span className="text-xs sm:text-sm font-black text-[#064e3b]">৳ {toBanglaNum(totalIncome.toLocaleString('bn-BD'))}</span>
+              <span className="text-xs sm:text-sm font-black text-[#17223B]">৳ {toBanglaNum(totalIncome.toLocaleString('bn-BD'))}</span>
             </div>
-            <div className="bg-white p-2 rounded-xl border border-[#cbd5e1]">
+            <div className="bg-white p-2 rounded-xl border border-[#CFC9BC]">
               <span className="text-[10px] text-gray-500 block">মোট ব্যয়</span>
               <span className="text-xs sm:text-sm font-black text-red-700">৳ {toBanglaNum(totalExpense.toLocaleString('bn-BD'))}</span>
             </div>
-            <div className="bg-white p-2 rounded-xl border border-[#cbd5e1]">
+            <div className="bg-white p-2 rounded-xl border border-[#CFC9BC]">
               <span className="text-[10px] text-gray-500 block">নীট স্থিতি/উদ্বৃত্ত</span>
-              <span className="text-xs sm:text-sm font-black text-[#0f766e]">৳ {toBanglaNum(netSurplus.toLocaleString('bn-BD'))}</span>
+              <span className="text-xs sm:text-sm font-black text-[#243B6B]">৳ {toBanglaNum(netSurplus.toLocaleString('bn-BD'))}</span>
             </div>
           </div>
         </div>
 
         {/* Step 3: Action Buttons */}
-        <div className="mt-6 flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-[#cbd5e1]">
+        <div className="mt-6 flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-[#CFC9BC]">
           <div className="flex items-center space-x-2 text-xs text-gray-500">
-            <Sparkles className="h-4 w-4 text-[#d97706]" />
+            <Sparkles className="h-4 w-4 text-[#825D1D]" />
             <span>A4 প্রিন্ট উপযোগী কাস্টমাইজড লেআউট তৈরি হবে</span>
           </div>
 
@@ -452,7 +452,7 @@ export default function ReportPdfExportModal({
             <button
               id="pdf-modal-cancel-btn"
               onClick={onClose}
-              className="flex-1 sm:flex-initial px-4 py-2.5 bg-white border border-[#cbd5e1] text-gray-700 hover:bg-slate-50 rounded-xl text-xs font-bold transition cursor-pointer"
+              className="flex-1 sm:flex-initial px-4 py-2.5 bg-white border border-[#CFC9BC] text-gray-700 hover:bg-[#F6F4EF] rounded-xl text-xs font-bold transition cursor-pointer"
             >
               বাতিল
             </button>
@@ -461,7 +461,7 @@ export default function ReportPdfExportModal({
               id="pdf-modal-download-btn"
               onClick={handleDownloadPDF}
               disabled={isExporting}
-              className="flex-1 sm:flex-initial px-6 py-2.5 bg-[#d97706] hover:bg-[#b45309] disabled:bg-gray-300 text-white rounded-xl text-xs font-extrabold shadow-md hover:shadow-lg transition-all flex items-center justify-center space-x-2 cursor-pointer"
+              className="flex-1 sm:flex-initial px-6 py-2.5 bg-[#A97D32] hover:bg-[#825D1D] disabled:bg-gray-300 text-white rounded-xl text-xs font-extrabold shadow-md hover:shadow-lg transition-all flex items-center justify-center space-x-2 cursor-pointer"
             >
               {isExporting ? (
                 <>
@@ -485,22 +485,22 @@ export default function ReportPdfExportModal({
           </div>
 
           <div id="modal-hidden-custom-summary" className="p-8 bg-white text-black font-sans w-[800px]">
-            <div className="pb-4 border-b-2 border-emerald-800">
+            <div className="pb-4 border-b-2 border-[#243B6B]">
               <div className="flex items-center justify-center space-x-3 pb-2">
                 <img
                   src={logo}
                   onError={handleLogoError}
                   alt="Logo"
-                  className="h-14 w-14 object-contain rounded-full shadow-sm bg-white border border-emerald-100 p-0.5"
+                  className="h-14 w-14 object-contain rounded-full shadow-sm bg-white border border-[#DCE4F2] p-0.5"
                   referrerPolicy="no-referrer"
                 />
                 <div className="text-left">
-                  <h2 className="text-xl font-bold text-emerald-900 leading-tight">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</h2>
+                  <h2 className="text-xl font-bold text-[#10192B] leading-tight">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</h2>
                   <p className="text-xs text-gray-600">সোনারগাঁও, ধামাইর হাট, রাঙ্গুনিয়া, চট্টগ্রাম।</p>
                 </div>
               </div>
               <div className="text-center mt-1">
-                <h3 className="text-sm font-bold text-emerald-800">
+                <h3 className="text-sm font-bold text-[#17223B]">
                   {selectedReportType === 'annual' ? 'সার্বিক বার্ষিক আর্থিক পরিসংখ্যান ও বাজেট প্রতিবেদন' : 'লেনদেন বিবরণী রিপোর্ট'}
                 </h3>
                 <p className="text-xs text-gray-500">
@@ -509,10 +509,10 @@ export default function ReportPdfExportModal({
               </div>
             </div>
 
-            <div className="grid grid-cols-3 gap-4 my-6 p-4 bg-emerald-50/50 rounded-xl border border-emerald-200 text-center">
+            <div className="grid grid-cols-3 gap-4 my-6 p-4 bg-[#EDF1F8]/50 rounded-xl border border-[#C9D4E8] text-center">
               <div>
                 <span className="text-xs text-gray-600 block">সর্বমোট আদায়কৃত আয়</span>
-                <span className="text-base font-bold text-emerald-900">৳ {toBanglaNum(totalIncome.toLocaleString('bn-BD'))}</span>
+                <span className="text-base font-bold text-[#10192B]">৳ {toBanglaNum(totalIncome.toLocaleString('bn-BD'))}</span>
               </div>
               <div>
                 <span className="text-xs text-gray-600 block">সর্বমোট ব্যয়</span>
@@ -520,13 +520,13 @@ export default function ReportPdfExportModal({
               </div>
               <div>
                 <span className="text-xs text-gray-600 block">নীট উদ্বৃত্ত/স্থিতি</span>
-                <span className="text-base font-bold text-emerald-800">৳ {toBanglaNum(netSurplus.toLocaleString('bn-BD'))}</span>
+                <span className="text-base font-bold text-[#17223B]">৳ {toBanglaNum(netSurplus.toLocaleString('bn-BD'))}</span>
               </div>
             </div>
 
             <table className="w-full text-xs border-collapse border border-gray-400 mt-4">
               <thead>
-                <tr className="bg-emerald-800 text-white">
+                <tr className="bg-[#1E2F54] text-white">
                   <th className="border border-gray-400 p-1.5 text-center">ক্রমিক</th>
                   <th className="border border-gray-400 p-1.5 text-center">তারিখ</th>
                   <th className="border border-gray-400 p-1.5 text-left">বিবরণ / খাত</th>

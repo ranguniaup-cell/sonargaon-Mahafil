@@ -792,15 +792,15 @@ export default function App() {
 
   if (isLoading) {
     return (
-      <div className="bg-[#f8fafc] min-h-screen flex flex-col items-center justify-center p-4">
+      <div className="bg-[#F6F4EF] min-h-screen flex flex-col items-center justify-center p-4">
         <div className="text-center space-y-4">
           <div className="relative w-16 h-16 mx-auto">
-            <div className="absolute inset-0 rounded-full border-4 border-[#e2e8f0]"></div>
-            <div className="absolute inset-0 rounded-full border-4 border-t-[#0f766e] animate-spin"></div>
+            <div className="absolute inset-0 rounded-full border-4 border-[#E4DFD4]"></div>
+            <div className="absolute inset-0 rounded-full border-4 border-t-[#243B6B] animate-spin"></div>
           </div>
           <div className="space-y-1.5">
-            <h3 className="text-[#064e3b] font-bold text-base sm:text-lg">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</h3>
-            <p className="text-xs text-[#0f766e] font-semibold animate-pulse">ডাটাবেজ হতে লাইভ তথ্য লোড হচ্ছে, অনুগ্রহ করে অপেক্ষা করুন...</p>
+            <h3 className="text-[#17223B] font-bold text-base sm:text-lg">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</h3>
+            <p className="text-xs text-[#243B6B] font-semibold">ডাটাবেজ হতে লাইভ তথ্য লোড হচ্ছে, অনুগ্রহ করে অপেক্ষা করুন...</p>
           </div>
         </div>
       </div>
@@ -808,10 +808,10 @@ export default function App() {
   }
 
   return (
-    <div className="bg-[#f8fafc] text-[#3c3c3c] min-h-screen flex flex-col selection:bg-[#d97706] selection:text-white font-sans relative overflow-x-hidden w-full max-w-full">
-      {/* Background Ambience / Subtle Golden Ray glow */}
-      <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-[#d97706]/5 rounded-full blur-3xl pointer-events-none"></div>
-      <div className="absolute bottom-10 right-1/4 w-[600px] h-[600px] bg-[#0f766e]/5 rounded-full blur-3xl pointer-events-none"></div>
+    <div className="bg-[#F6F4EF] text-[#2F343D] min-h-screen flex flex-col selection:bg-[#A97D32] selection:text-white font-sans relative overflow-x-hidden w-full max-w-full">
+      {/* Subtle Soothing Architectural Wash */}
+      <div className="absolute top-0 left-1/4 w-[520px] h-[520px] bg-[#A97D32]/[0.03] rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute bottom-10 right-1/4 w-[600px] h-[600px] bg-[#243B6B]/[0.03] rounded-full blur-3xl pointer-events-none"></div>
 
       {/* Header section */}
       <Header

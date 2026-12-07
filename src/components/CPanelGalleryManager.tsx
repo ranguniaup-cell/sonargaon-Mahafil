@@ -221,8 +221,8 @@ export default function CPanelGalleryManager({
     <div className="space-y-8">
       {/* Top Banner Alert / Success */}
       {successMsg && (
-        <div className="bg-emerald-50 border border-emerald-300 text-emerald-800 p-4 rounded-xl flex items-center gap-3 shadow-sm animate-fade-in">
-          <CheckCircle className="h-5 w-5 text-emerald-600 flex-shrink-0" />
+        <div className="bg-[#EDF1F8] border border-[#AEBED9] text-[#17223B] p-4 rounded-xl flex items-center gap-3 shadow-sm animate-fade-in">
+          <CheckCircle className="h-5 w-5 text-[#243B6B] flex-shrink-0" />
           <span className="text-sm font-bold">{successMsg}</span>
         </div>
       )}
@@ -236,10 +236,10 @@ export default function CPanelGalleryManager({
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* LEFT COLUMN: Upload / Add Form (lg:col-span-5) */}
-        <div className="lg:col-span-5 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm space-y-6 sticky top-6">
-          <div className="border-b border-[#e2e8f0] pb-3">
-            <h4 className="text-base font-bold text-[#064e3b] flex items-center gap-2">
-              <Upload className="h-5 w-5 text-[#d97706]" />
+        <div className="lg:col-span-5 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm space-y-6 sticky top-6">
+          <div className="border-b border-[#E4DFD4] pb-3">
+            <h4 className="text-base font-bold text-[#17223B] flex items-center gap-2">
+              <Upload className="h-5 w-5 text-[#825D1D]" />
               <span>গ্যালারীতে নতুন ছবি আপলোড করুন</span>
             </h4>
             <p className="text-xs text-[#64748b] mt-1 font-light">
@@ -248,17 +248,17 @@ export default function CPanelGalleryManager({
           </div>
 
           {/* Upload Method Selector */}
-          <div className="grid grid-cols-2 gap-2 bg-[#f1f5f9] p-1.5 rounded-xl border border-[#cbd5e1]/60">
+          <div className="grid grid-cols-2 gap-2 bg-[#EDE9E0] p-1.5 rounded-xl border border-[#CFC9BC]/60">
             <button
               type="button"
               onClick={() => setUploadMethod('file')}
               className={`py-2 px-3 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 cursor-pointer ${
                 uploadMethod === 'file'
-                  ? 'bg-white text-[#064e3b] shadow-sm border border-[#cbd5e1]'
-                  : 'text-[#64748b] hover:text-[#064e3b]'
+                  ? 'bg-white text-[#17223B] shadow-sm border border-[#CFC9BC]'
+                  : 'text-[#64748b] hover:text-[#17223B]'
               }`}
             >
-              <ImageIcon className="h-4 w-4 text-[#d97706]" />
+              <ImageIcon className="h-4 w-4 text-[#825D1D]" />
               <span>ফাইল আপলোড</span>
             </button>
             <button
@@ -266,11 +266,11 @@ export default function CPanelGalleryManager({
               onClick={() => setUploadMethod('url')}
               className={`py-2 px-3 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 cursor-pointer ${
                 uploadMethod === 'url'
-                  ? 'bg-white text-[#064e3b] shadow-sm border border-[#cbd5e1]'
-                  : 'text-[#64748b] hover:text-[#064e3b]'
+                  ? 'bg-white text-[#17223B] shadow-sm border border-[#CFC9BC]'
+                  : 'text-[#64748b] hover:text-[#17223B]'
               }`}
             >
-              <LinkIcon className="h-4 w-4 text-[#0f766e]" />
+              <LinkIcon className="h-4 w-4 text-[#243B6B]" />
               <span>অনলাইন লিঙ্ক (URL)</span>
             </button>
           </div>
@@ -279,20 +279,20 @@ export default function CPanelGalleryManager({
             {/* File Upload Zone */}
             {uploadMethod === 'file' ? (
               <div>
-                <label className="block text-[11px] font-bold text-[#0f766e] uppercase mb-1.5">
+                <label className="block text-[11px] font-bold text-[#243B6B] uppercase mb-1.5">
                   ছবি নির্বাচন করুন (File / Camera) *
                 </label>
                 
                 <div
                   onDragOver={(e) => e.preventDefault()}
                   onDrop={handleDrop}
-                  className={`border-2 border-dashed rounded-2xl p-4 text-center transition flex flex-col items-center justify-center relative bg-[#f8fafc] hover:bg-[#f1f5f9] ${
-                    filePreview ? 'border-[#0f766e]' : 'border-[#cbd5e1]'
+                  className={`border-2 border-dashed rounded-2xl p-4 text-center transition flex flex-col items-center justify-center relative bg-[#F6F4EF] hover:bg-[#EDE9E0] ${
+                    filePreview ? 'border-[#243B6B]' : 'border-[#CFC9BC]'
                   }`}
                 >
                   {filePreview ? (
                     <div className="space-y-3 w-full">
-                      <div className="relative h-44 w-full rounded-xl overflow-hidden bg-black/40 border border-[#cbd5e1]">
+                      <div className="relative h-44 w-full rounded-xl overflow-hidden bg-black/40 border border-[#CFC9BC]">
                         <img
                           src={filePreview}
                           alt="Preview"
@@ -307,21 +307,21 @@ export default function CPanelGalleryManager({
                           <X className="h-4 w-4" />
                         </button>
                       </div>
-                      <p className="text-[11px] text-[#0f766e] font-semibold flex items-center justify-center gap-1">
+                      <p className="text-[11px] text-[#243B6B] font-semibold flex items-center justify-center gap-1">
                         <CheckCircle className="h-3.5 w-3.5" />
                         <span>ছবি সফলভাবে লোড হয়েছে</span>
                       </p>
                     </div>
                   ) : (
                     <label className="cursor-pointer flex flex-col items-center py-6 w-full">
-                      <div className="h-12 w-12 rounded-full bg-[#0f766e]/10 flex items-center justify-center text-[#0f766e] mb-2">
+                      <div className="h-12 w-12 rounded-full bg-[#243B6B]/10 flex items-center justify-center text-[#243B6B] mb-2">
                         {isCompressing ? (
-                          <div className="h-6 w-6 border-2 border-[#0f766e] border-t-transparent rounded-full animate-spin"></div>
+                          <div className="h-6 w-6 border-2 border-[#243B6B] border-t-transparent rounded-full animate-spin"></div>
                         ) : (
-                          <Upload className="h-6 w-6 text-[#d97706]" />
+                          <Upload className="h-6 w-6 text-[#825D1D]" />
                         )}
                       </div>
-                      <span className="font-bold text-[#064e3b] text-xs">
+                      <span className="font-bold text-[#17223B] text-xs">
                         {isCompressing ? 'ছবি অপ্টিমাইজ হচ্ছে...' : 'ছবি সিলেক্ট করতে ক্লিক করুন'}
                       </span>
                       <span className="text-[10px] text-[#64748b] mt-0.5">
@@ -339,7 +339,7 @@ export default function CPanelGalleryManager({
               </div>
             ) : (
               <div>
-                <label className="block text-[11px] font-bold text-[#0f766e] uppercase mb-1">
+                <label className="block text-[11px] font-bold text-[#243B6B] uppercase mb-1">
                   ছবির ডিরেক্ট ওয়েব লিঙ্ক (URL) *
                 </label>
                 <input
@@ -347,10 +347,10 @@ export default function CPanelGalleryManager({
                   placeholder="https://images.unsplash.com/... অথবা গুগল ড্রাইভ লিঙ্ক"
                   value={imageUrl}
                   onChange={(e) => setImageUrl(e.target.value)}
-                  className="w-full p-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-xs focus:outline-none focus:border-[#0f766e]"
+                  className="w-full p-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-xs focus:outline-none focus:border-[#243B6B]"
                 />
                 {imageUrl && (
-                  <div className="mt-2 h-32 w-full rounded-xl overflow-hidden bg-slate-900 border border-[#cbd5e1]">
+                  <div className="mt-2 h-32 w-full rounded-xl overflow-hidden bg-slate-900 border border-[#CFC9BC]">
                     <img
                       src={imageUrl}
                       alt="URL Preview"
@@ -364,7 +364,7 @@ export default function CPanelGalleryManager({
 
             {/* Photo Title */}
             <div>
-              <label className="block text-[11px] font-bold text-[#0f766e] uppercase mb-1">
+              <label className="block text-[11px] font-bold text-[#243B6B] uppercase mb-1">
                 ছবির ক্যাপশন / শিরোনাম *
               </label>
               <input
@@ -373,19 +373,19 @@ export default function CPanelGalleryManager({
                 placeholder="যেমন: বর্ণাঢ্য জশনে জুলুসের অগ্রযাত্রা"
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
-                className="w-full p-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-xs font-bold text-[#064e3b] focus:outline-none focus:border-[#0f766e]"
+                className="w-full p-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-xs font-bold text-[#17223B] focus:outline-none focus:border-[#243B6B]"
               />
             </div>
 
             {/* Category selection */}
             <div>
-              <label className="block text-[11px] font-bold text-[#0f766e] uppercase mb-1">
+              <label className="block text-[11px] font-bold text-[#243B6B] uppercase mb-1">
                 ক্যাটাগরি / বিভাগ
               </label>
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="w-full p-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-xs font-medium text-[#064e3b] focus:outline-none focus:border-[#0f766e]"
+                className="w-full p-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-xs font-medium text-[#17223B] focus:outline-none focus:border-[#243B6B]"
               >
                 {PRESET_CATEGORIES.map((cat) => (
                   <option key={cat} value={cat}>
@@ -401,7 +401,7 @@ export default function CPanelGalleryManager({
                   placeholder="ক্যাটাগরির নাম লিখুন"
                   value={customCategory}
                   onChange={(e) => setCustomCategory(e.target.value)}
-                  className="mt-2 w-full p-2 bg-white border border-[#cbd5e1] rounded-lg text-xs"
+                  className="mt-2 w-full p-2 bg-white border border-[#CFC9BC] rounded-lg text-xs"
                 />
               )}
             </div>
@@ -409,7 +409,7 @@ export default function CPanelGalleryManager({
             {/* Date & Serial */}
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className="block text-[11px] font-bold text-[#0f766e] uppercase mb-1">
+                <label className="block text-[11px] font-bold text-[#243B6B] uppercase mb-1">
                   তারিখ / উপলক্ষ
                 </label>
                 <input
@@ -417,18 +417,18 @@ export default function CPanelGalleryManager({
                   placeholder="যেমন: ১২ই রবিউল আউয়াল"
                   value={date}
                   onChange={(e) => setDate(e.target.value)}
-                  className="w-full p-2 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-xs"
+                  className="w-full p-2 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-xs"
                 />
               </div>
               <div>
-                <label className="block text-[11px] font-bold text-[#0f766e] uppercase mb-1">
+                <label className="block text-[11px] font-bold text-[#243B6B] uppercase mb-1">
                   ক্রম নম্বর (Serial No)
                 </label>
                 <input
                   type="number"
                   value={serialNo}
                   onChange={(e) => setSerialNo(parseInt(e.target.value, 10) || 1)}
-                  className="w-full p-2 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-xs font-mono font-bold"
+                  className="w-full p-2 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-xs font-mono font-bold"
                 />
               </div>
             </div>
@@ -437,7 +437,7 @@ export default function CPanelGalleryManager({
             <button
               type="submit"
               disabled={isCompressing}
-              className="w-full py-3 bg-[#d97706] hover:bg-[#b45309] text-white font-black rounded-xl text-xs shadow-md transition-all hover:scale-[1.02] active:scale-98 cursor-pointer flex items-center justify-center gap-2"
+              className="w-full py-3 bg-[#A97D32] hover:bg-[#825D1D] text-white font-black rounded-xl text-xs shadow-md transition-all hover:scale-[1.02] active:scale-98 cursor-pointer flex items-center justify-center gap-2"
             >
               <Plus className="h-4 w-4" />
               <span>গ্যালারীতে যুক্ত করুন</span>
@@ -446,13 +446,13 @@ export default function CPanelGalleryManager({
         </div>
 
         {/* RIGHT COLUMN: Gallery Management & List (lg:col-span-7) */}
-        <div className="lg:col-span-7 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-[#e2e8f0] pb-4">
+        <div className="lg:col-span-7 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-[#E4DFD4] pb-4">
             <div>
-              <h4 className="text-base font-bold text-[#064e3b] flex items-center gap-2">
-                <ImageIcon className="h-5 w-5 text-[#0f766e]" />
+              <h4 className="text-base font-bold text-[#17223B] flex items-center gap-2">
+                <ImageIcon className="h-5 w-5 text-[#243B6B]" />
                 <span>বর্তমান ফটো গ্যালারী তালিকা</span>
-                <span className="bg-[#0f766e]/10 text-[#0f766e] text-xs font-extrabold px-2.5 py-0.5 rounded-full border border-[#0f766e]/20">
+                <span className="bg-[#243B6B]/10 text-[#243B6B] text-xs font-extrabold px-2.5 py-0.5 rounded-full border border-[#243B6B]/20">
                   {toBanglaNum(photos.length)}টি
                 </span>
               </h4>
@@ -471,14 +471,14 @@ export default function CPanelGalleryManager({
                 placeholder="ছবির নাম দিয়ে খুঁজুন..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-9 pr-3 py-2 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-xs text-[#3c3c3c] focus:outline-none focus:border-[#0f766e]"
+                className="w-full pl-9 pr-3 py-2 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-xs text-[#2F343D] focus:outline-none focus:border-[#243B6B]"
               />
             </div>
             <div className="sm:w-48">
               <select
                 value={filterCategory}
                 onChange={(e) => setFilterCategory(e.target.value)}
-                className="w-full py-2 px-3 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-xs font-medium text-[#064e3b] focus:outline-none"
+                className="w-full py-2 px-3 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-xs font-medium text-[#17223B] focus:outline-none"
               >
                 <option value="all">সকল ক্যাটাগরি</option>
                 {PRESET_CATEGORIES.map((cat) => (
@@ -492,7 +492,7 @@ export default function CPanelGalleryManager({
 
           {/* Photos List */}
           {filteredList.length === 0 ? (
-            <div className="py-14 text-center border-2 border-dashed border-[#e2e8f0] rounded-2xl space-y-2">
+            <div className="py-14 text-center border-2 border-dashed border-[#E4DFD4] rounded-2xl space-y-2">
               <ImageIcon className="h-10 w-10 text-gray-300 mx-auto" />
               <p className="text-xs text-gray-500 font-medium">কোনো ছবি পাওয়া যায়নি।</p>
             </div>
@@ -501,12 +501,12 @@ export default function CPanelGalleryManager({
               {filteredList.map((photo, index) => (
                 <div
                   key={photo.id}
-                  className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 p-3.5 bg-[#f8fafc] hover:bg-[#f1f5f9] border border-[#e2e8f0] hover:border-[#d97706]/60 rounded-xl transition duration-200 group"
+                  className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 p-3.5 bg-[#F6F4EF] hover:bg-[#EDE9E0] border border-[#E4DFD4] hover:border-[#A97D32]/60 rounded-xl transition duration-200 group"
                 >
                   {/* Left: Thumbnail & Info */}
                   <div className="flex items-center gap-3 flex-1 min-w-0">
                     <div 
-                      className="relative h-16 w-20 flex-shrink-0 rounded-lg overflow-hidden bg-slate-800 border border-[#cbd5e1] cursor-pointer"
+                      className="relative h-16 w-20 flex-shrink-0 rounded-lg overflow-hidden bg-slate-800 border border-[#CFC9BC] cursor-pointer"
                       onClick={() => setPreviewModalPhoto(photo)}
                       title="বড় আকারে দেখুন"
                     >
@@ -523,11 +523,11 @@ export default function CPanelGalleryManager({
 
                     <div className="min-w-0 space-y-1">
                       <div className="flex items-center gap-2">
-                        <span className="h-5 w-5 rounded-full bg-[#064e3b] text-white text-[10px] font-bold flex items-center justify-center font-mono">
+                        <span className="h-5 w-5 rounded-full bg-[#17223B] text-white text-[10px] font-bold flex items-center justify-center font-mono">
                           {toBanglaNum(photo.serialNo ?? (index + 1))}
                         </span>
                         {photo.category && (
-                          <span className="bg-[#d97706]/10 text-[#d97706] text-[10px] font-extrabold px-2 py-0.5 rounded border border-[#d97706]/20">
+                          <span className="bg-[#A97D32]/10 text-[#825D1D] text-[10px] font-extrabold px-2 py-0.5 rounded border border-[#A97D32]/20">
                             {photo.category}
                           </span>
                         )}
@@ -537,7 +537,7 @@ export default function CPanelGalleryManager({
                           </span>
                         )}
                       </div>
-                      <h5 className="font-bold text-xs text-[#064e3b] truncate" title={photo.title}>
+                      <h5 className="font-bold text-xs text-[#17223B] truncate" title={photo.title}>
                         {photo.title}
                       </h5>
                     </div>
@@ -550,7 +550,7 @@ export default function CPanelGalleryManager({
                       type="button"
                       disabled={index === 0}
                       onClick={() => handleMove(index, 'up')}
-                      className="p-1.5 bg-white hover:bg-[#e2e8f0] disabled:opacity-30 disabled:hover:bg-white text-gray-700 border border-[#cbd5e1] rounded-lg transition cursor-pointer"
+                      className="p-1.5 bg-white hover:bg-[#E4DFD4] disabled:opacity-30 disabled:hover:bg-white text-gray-700 border border-[#CFC9BC] rounded-lg transition cursor-pointer"
                       title="উপরে নিন"
                     >
                       <ArrowUp className="h-3.5 w-3.5" />
@@ -559,7 +559,7 @@ export default function CPanelGalleryManager({
                       type="button"
                       disabled={index === photos.length - 1}
                       onClick={() => handleMove(index, 'down')}
-                      className="p-1.5 bg-white hover:bg-[#e2e8f0] disabled:opacity-30 disabled:hover:bg-white text-gray-700 border border-[#cbd5e1] rounded-lg transition cursor-pointer"
+                      className="p-1.5 bg-white hover:bg-[#E4DFD4] disabled:opacity-30 disabled:hover:bg-white text-gray-700 border border-[#CFC9BC] rounded-lg transition cursor-pointer"
                       title="নিচে নিন"
                     >
                       <ArrowDown className="h-3.5 w-3.5" />
@@ -599,10 +599,10 @@ export default function CPanelGalleryManager({
       {/* EDIT PHOTO MODAL */}
       {editingPhoto && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4 border border-[#cbd5e1] animate-scale-up">
-            <div className="flex items-center justify-between border-b border-[#e2e8f0] pb-3">
-              <h4 className="font-bold text-[#064e3b] text-base flex items-center gap-2">
-                <Pencil className="h-4 w-4 text-[#d97706]" />
+          <div className="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4 border border-[#CFC9BC] animate-scale-up">
+            <div className="flex items-center justify-between border-b border-[#E4DFD4] pb-3">
+              <h4 className="font-bold text-[#17223B] text-base flex items-center gap-2">
+                <Pencil className="h-4 w-4 text-[#825D1D]" />
                 <span>ছবির তথ্য সম্পাদনা</span>
               </h4>
               <button
@@ -614,7 +614,7 @@ export default function CPanelGalleryManager({
             </div>
 
             <form onSubmit={handleSaveEdit} className="space-y-3 text-xs">
-              <div className="h-36 w-full rounded-xl overflow-hidden bg-slate-900 border border-[#cbd5e1] mb-2">
+              <div className="h-36 w-full rounded-xl overflow-hidden bg-slate-900 border border-[#CFC9BC] mb-2">
                 <img
                   src={editingPhoto.url}
                   alt={editingPhoto.title}
@@ -623,22 +623,22 @@ export default function CPanelGalleryManager({
               </div>
 
               <div>
-                <label className="block font-bold text-[#0f766e] mb-1">ছবির ক্যাপশন / শিরোনাম *</label>
+                <label className="block font-bold text-[#243B6B] mb-1">ছবির ক্যাপশন / শিরোনাম *</label>
                 <input
                   type="text"
                   required
                   value={editingPhoto.title}
                   onChange={(e) => setEditingPhoto({ ...editingPhoto, title: e.target.value })}
-                  className="w-full p-2.5 border border-[#cbd5e1] rounded-lg font-bold text-[#064e3b]"
+                  className="w-full p-2.5 border border-[#CFC9BC] rounded-lg font-bold text-[#17223B]"
                 />
               </div>
 
               <div>
-                <label className="block font-bold text-[#0f766e] mb-1">ক্যাটাগরি</label>
+                <label className="block font-bold text-[#243B6B] mb-1">ক্যাটাগরি</label>
                 <select
                   value={editingPhoto.category || 'জশনে জুলুস'}
                   onChange={(e) => setEditingPhoto({ ...editingPhoto, category: e.target.value })}
-                  className="w-full p-2.5 border border-[#cbd5e1] rounded-lg"
+                  className="w-full p-2.5 border border-[#CFC9BC] rounded-lg"
                 >
                   {PRESET_CATEGORIES.map((c) => (
                     <option key={c} value={c}>
@@ -650,26 +650,26 @@ export default function CPanelGalleryManager({
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="block font-bold text-[#0f766e] mb-1">তারিখ / উপলক্ষ</label>
+                  <label className="block font-bold text-[#243B6B] mb-1">তারিখ / উপলক্ষ</label>
                   <input
                     type="text"
                     value={editingPhoto.date || ''}
                     onChange={(e) => setEditingPhoto({ ...editingPhoto, date: e.target.value })}
-                    className="w-full p-2 border border-[#cbd5e1] rounded-lg"
+                    className="w-full p-2 border border-[#CFC9BC] rounded-lg"
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-[#0f766e] mb-1">ক্রম নম্বর</label>
+                  <label className="block font-bold text-[#243B6B] mb-1">ক্রম নম্বর</label>
                   <input
                     type="number"
                     value={editingPhoto.serialNo || 1}
                     onChange={(e) => setEditingPhoto({ ...editingPhoto, serialNo: parseInt(e.target.value, 10) || 1 })}
-                    className="w-full p-2 border border-[#cbd5e1] rounded-lg font-mono"
+                    className="w-full p-2 border border-[#CFC9BC] rounded-lg font-mono"
                   />
                 </div>
               </div>
 
-              <div className="flex justify-end gap-2 pt-3 border-t border-[#e2e8f0]">
+              <div className="flex justify-end gap-2 pt-3 border-t border-[#E4DFD4]">
                 <button
                   type="button"
                   onClick={() => setEditingPhoto(null)}
@@ -679,7 +679,7 @@ export default function CPanelGalleryManager({
                 </button>
                 <button
                   type="submit"
-                  className="px-4 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-lg cursor-pointer flex items-center gap-1.5"
+                  className="px-4 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-lg cursor-pointer flex items-center gap-1.5"
                 >
                   <CheckCircle className="h-4 w-4" />
                   <span>সংরক্ষণ করুন</span>
@@ -714,10 +714,10 @@ export default function CPanelGalleryManager({
               </button>
             </div>
             <div className="p-4 space-y-1">
-              <span className="bg-[#d97706] text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full">
+              <span className="bg-[#A97D32] text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full">
                 {previewModalPhoto.category}
               </span>
-              <h4 className="font-bold text-[#064e3b] text-base">{previewModalPhoto.title}</h4>
+              <h4 className="font-bold text-[#17223B] text-base">{previewModalPhoto.title}</h4>
               {previewModalPhoto.date && <p className="text-xs text-gray-500">{previewModalPhoto.date}</p>}
             </div>
           </div>

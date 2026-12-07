@@ -300,7 +300,7 @@ export default function HouseDonationsSection({
         scale: 2.5,
         useCORS: true,
         allowTaint: true,
-        backgroundColor: '#f8fafc',
+        backgroundColor: '#F6F4EF',
         logging: false,
         scrollX: 0,
         scrollY: 0,
@@ -327,7 +327,7 @@ export default function HouseDonationsSection({
             clonedWrapper.style.height = 'auto';
             clonedWrapper.style.padding = '12px';
             clonedWrapper.style.boxSizing = 'border-box';
-            clonedWrapper.style.backgroundColor = '#f8fafc';
+            clonedWrapper.style.backgroundColor = '#F6F4EF';
           }
 
           if (clonedReceiptArea) {
@@ -336,7 +336,7 @@ export default function HouseDonationsSection({
             clonedReceiptArea.style.maxHeight = 'none';
             clonedReceiptArea.style.padding = '25px';
             clonedReceiptArea.style.boxSizing = 'border-box';
-            clonedReceiptArea.style.backgroundColor = '#f8fafc';
+            clonedReceiptArea.style.backgroundColor = '#F6F4EF';
           }
         }
       });
@@ -395,7 +395,7 @@ export default function HouseDonationsSection({
         scale: 2.5,
         useCORS: true,
         allowTaint: true,
-        backgroundColor: '#f8fafc',
+        backgroundColor: '#F6F4EF',
         logging: false,
       });
 
@@ -1163,27 +1163,27 @@ export default function HouseDonationsSection({
   };
 
   return (
-    <div id="house-donations-section" className="space-y-10 pb-16 animate-fade-in text-[#3c3c3c]">
+    <div id="house-donations-section" className="space-y-10 pb-16 animate-fade-in text-[#2F343D]">
       
       {/* Title */}
       <div className="text-center max-w-3xl mx-auto space-y-2">
-        <span className="text-xs sm:text-sm font-semibold tracking-wider text-[#0f766e] uppercase bg-[#0f766e]/10 px-3 py-1 rounded-full border border-[#cbd5e1]">
+        <span className="text-xs sm:text-sm font-semibold tracking-wider text-[#243B6B] uppercase bg-[#243B6B]/10 px-3 py-1 rounded-full border border-[#CFC9BC]">
           বাড়ি ভিত্তিক চাঁদা ব্যবস্থাপনা
         </span>
-        <h2 className="text-3xl font-extrabold text-[#064e3b] tracking-tight">
+        <h2 className="text-3xl font-extrabold text-[#17223B] tracking-tight">
           বাড়ি ভিত্তিক চাঁদা ও আদায় খাতা
         </h2>
-        <div className="h-0.5 w-24 bg-gradient-to-r from-transparent via-[#d97706] to-transparent mx-auto mt-3"></div>
-        <p className="text-[#3c3c3c]/80 text-xs sm:text-sm leading-relaxed font-light pt-2">
+        <div className="h-0.5 w-24 bg-gradient-to-r from-transparent via-[#A97D32] to-transparent mx-auto mt-3"></div>
+        <p className="text-[#2F343D]/80 text-xs sm:text-sm leading-relaxed font-light pt-2">
           সোনারগাঁও এলাকার বাড়ি ভিত্তিক চাঁদাদাতাদের নাম ও চাঁদা আদায়ের হিসাব এখানে এন্ট্রি করা হয়। প্রতিটি এন্ট্রি সরাসরি মূল আর্থিক তহবিলে (আয় বিবরণীতে) অটো যুক্ত হয়ে যায়।
         </p>
       </div>
 
       {/* Year Filter & Action Header */}
-      <div className="flex flex-col sm:flex-row justify-between items-center bg-[#f1f5f9]/60 border border-[#cbd5e1] rounded-2xl p-4 sm:px-6 gap-4">
+      <div className="flex flex-col sm:flex-row justify-between items-center bg-[#EDE9E0]/60 border border-[#CFC9BC] rounded-2xl p-4 sm:px-6 gap-4">
         <div className="flex items-center space-x-2">
-          <Calendar className="h-5 w-5 text-[#0f766e]" />
-          <span className="text-sm font-semibold text-[#064e3b]">হিসাবের বছর নির্বাচন করুন:</span>
+          <Calendar className="h-5 w-5 text-[#243B6B]" />
+          <span className="text-sm font-semibold text-[#17223B]">হিসাবের বছর নির্বাচন করুন:</span>
         </div>
         
         <div className="flex space-x-2 w-full sm:w-auto">
@@ -1196,8 +1196,8 @@ export default function HouseDonationsSection({
               }}
               className={`flex-1 sm:flex-initial px-5 py-2 text-xs sm:text-sm font-black rounded-xl transition duration-200 cursor-pointer ${
                 selectedYear === year
-                  ? 'bg-[#0f766e] text-white shadow-md'
-                  : 'bg-white hover:bg-[#e2e8f0] text-[#064e3b] border border-[#cbd5e1]'
+                  ? 'bg-[#243B6B] text-white shadow-md'
+                  : 'bg-white hover:bg-[#E4DFD4] text-[#17223B] border border-[#CFC9BC]'
               }`}
             >
               {toBanglaNum(year)} সাল
@@ -1210,62 +1210,62 @@ export default function HouseDonationsSection({
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         
         {/* Total Collected */}
-        <div className="bg-white border-2 border-[#d97706]/30 rounded-2xl p-5 shadow-sm flex items-center justify-between group">
+        <div className="bg-white border-2 border-[#A97D32]/30 rounded-2xl p-5 shadow-sm flex items-center justify-between group">
           <div className="space-y-1">
-            <span className="text-[#0f766e] text-xs font-bold tracking-wide block">বাড়ি ভিত্তিক মোট আদায় ({toBanglaNum(selectedYear)})</span>
-            <div className="text-2xl font-black text-[#064e3b] flex items-center">
-              <span className="text-[#d97706] mr-1">৳</span>
+            <span className="text-[#243B6B] text-xs font-bold tracking-wide block">বাড়ি ভিত্তিক মোট আদায় ({toBanglaNum(selectedYear)})</span>
+            <div className="text-2xl font-black text-[#17223B] flex items-center">
+              <span className="text-[#825D1D] mr-1">৳</span>
               <span>{toBanglaNum(totalCollected.toLocaleString('bn-BD'))}</span>
             </div>
             <p className="text-[10px] text-gray-400">সরাসরি আয়ে অটো যুক্ত হয়েছে</p>
           </div>
-          <div className="h-10 w-10 bg-[#f8fafc] border border-[#e2e8f0] rounded-xl flex items-center justify-center text-[#0f766e] group-hover:scale-110 transition duration-200">
+          <div className="h-10 w-10 bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl flex items-center justify-center text-[#243B6B] group-hover:scale-110 transition duration-200">
             <Coins className="h-5 w-5" />
           </div>
         </div>
 
         {/* Unique Participating Houses */}
-        <div className="bg-white border-2 border-[#d97706]/30 rounded-2xl p-5 shadow-sm flex items-center justify-between group">
+        <div className="bg-white border-2 border-[#A97D32]/30 rounded-2xl p-5 shadow-sm flex items-center justify-between group">
           <div className="space-y-1">
-            <span className="text-[#0f766e] text-xs font-bold tracking-wide block">সংগ্রহকারী বাড়ি সংখ্যা</span>
-            <div className="text-2xl font-black text-[#064e3b]">
+            <span className="text-[#243B6B] text-xs font-bold tracking-wide block">সংগ্রহকারী বাড়ি সংখ্যা</span>
+            <div className="text-2xl font-black text-[#17223B]">
               <span>{toBanglaNum(uniqueHousesWithDonations)}</span>
               <span className="text-sm font-light text-gray-500 ml-1">টি বাড়ি</span>
             </div>
             <p className="text-[10px] text-gray-400">এলাকার মোট সক্রিয় বাড়ি</p>
           </div>
-          <div className="h-10 w-10 bg-[#f8fafc] border border-[#e2e8f0] rounded-xl flex items-center justify-center text-[#0f766e] group-hover:scale-110 transition duration-200">
+          <div className="h-10 w-10 bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl flex items-center justify-center text-[#243B6B] group-hover:scale-110 transition duration-200">
             <Building2 className="h-5 w-5" />
           </div>
         </div>
 
         {/* Total Families Contributing */}
-        <div className="bg-white border-2 border-[#d97706]/30 rounded-2xl p-5 shadow-sm flex items-center justify-between group">
+        <div className="bg-white border-2 border-[#A97D32]/30 rounded-2xl p-5 shadow-sm flex items-center justify-between group">
           <div className="space-y-1">
-            <span className="text-[#0f766e] text-xs font-bold tracking-wide block">মোট দাতা পরিবার</span>
-            <div className="text-2xl font-black text-[#064e3b]">
+            <span className="text-[#243B6B] text-xs font-bold tracking-wide block">মোট দাতা পরিবার</span>
+            <div className="text-2xl font-black text-[#17223B]">
               <span>{toBanglaNum(totalDonors)}</span>
               <span className="text-sm font-light text-gray-500 ml-1">জন</span>
             </div>
             <p className="text-[10px] text-gray-400">মোট রসিদ ও চাঁদা প্রদানকারী</p>
           </div>
-          <div className="h-10 w-10 bg-[#f8fafc] border border-[#e2e8f0] rounded-xl flex items-center justify-center text-[#0f766e] group-hover:scale-110 transition duration-200">
+          <div className="h-10 w-10 bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl flex items-center justify-center text-[#243B6B] group-hover:scale-110 transition duration-200">
             <Users className="h-5 w-5" />
           </div>
         </div>
 
         {/* Highest Contributing House */}
-        <div className="bg-white border-2 border-[#d97706]/30 rounded-2xl p-5 shadow-sm flex items-center justify-between group">
+        <div className="bg-white border-2 border-[#A97D32]/30 rounded-2xl p-5 shadow-sm flex items-center justify-between group">
           <div className="space-y-1">
-            <span className="text-[#0f766e] text-xs font-bold tracking-wide block">সর্বোচ্চ চাঁদা দেওয়া বাড়ি</span>
-            <div className="text-lg font-black text-emerald-800 truncate max-w-[150px]">
+            <span className="text-[#243B6B] text-xs font-bold tracking-wide block">সর্বোচ্চ চাঁদা দেওয়া বাড়ি</span>
+            <div className="text-lg font-black text-[#17223B] truncate max-w-[150px]">
               {highestDonatingHouse.name}
             </div>
-            <div className="text-xs font-bold text-[#064e3b]">
+            <div className="text-xs font-bold text-[#17223B]">
               ৳ {toBanglaNum(highestDonatingHouse.amount.toLocaleString('bn-BD'))}
             </div>
           </div>
-          <div className="h-10 w-10 bg-emerald-50 border border-emerald-100 rounded-xl flex items-center justify-center text-emerald-600 group-hover:scale-110 transition duration-200">
+          <div className="h-10 w-10 bg-[#EDF1F8] border border-[#DCE4F2] rounded-xl flex items-center justify-center text-[#243B6B] group-hover:scale-110 transition duration-200">
             <ArrowUpRight className="h-5 w-5" />
           </div>
         </div>
@@ -1276,18 +1276,18 @@ export default function HouseDonationsSection({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         
         {/* Left Column: Form to add new donor (Admin Protected) */}
-        <div className="lg:col-span-4 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm space-y-6">
+        <div className="lg:col-span-4 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm space-y-6">
           {!isAdminLoggedIn ? (
             <div className="space-y-4 py-3 text-center">
-              <div className="mx-auto w-14 h-14 bg-emerald-50 border border-emerald-200 rounded-2xl flex items-center justify-center text-[#0f766e]">
-                <Lock className="h-7 w-7 text-[#0f766e]" />
+              <div className="mx-auto w-14 h-14 bg-[#EDF1F8] border border-[#C9D4E8] rounded-2xl flex items-center justify-center text-[#243B6B]">
+                <Lock className="h-7 w-7 text-[#243B6B]" />
               </div>
               <div className="space-y-1">
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 bg-amber-50 text-amber-800 border border-amber-200 rounded-full text-[11px] font-bold">
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 bg-[#FAF6EC] text-[#704D0D] border border-[#E6D5B0] rounded-full text-[11px] font-bold">
                   <ShieldCheck className="h-3 w-3 text-amber-600" />
                   <span>অ্যাডমিন দ্বারা সুরক্ষিত</span>
                 </span>
-                <h3 className="text-[#064e3b] text-base font-black">
+                <h3 className="text-[#17223B] text-base font-black">
                   চাঁদা এন্ট্রি ও পোস্টিং সুরক্ষিত
                 </h3>
                 <p className="text-xs text-gray-500 leading-relaxed">
@@ -1297,8 +1297,8 @@ export default function HouseDonationsSection({
 
               <form onSubmit={handleAdminAuthSubmit} className="space-y-3 pt-2 text-left">
                 <div>
-                  <label className="block text-xs font-bold text-[#064e3b] mb-1 flex items-center gap-1">
-                    <KeyRound className="h-3.5 w-3.5 text-[#0f766e]" />
+                  <label className="block text-xs font-bold text-[#17223B] mb-1 flex items-center gap-1">
+                    <KeyRound className="h-3.5 w-3.5 text-[#243B6B]" />
                     <span>অ্যাডমিন পাসওয়ার্ড দিন:</span>
                   </label>
                   <input
@@ -1309,7 +1309,7 @@ export default function HouseDonationsSection({
                       if (adminAuthError) setAdminAuthError('');
                     }}
                     placeholder="পাসওয়ার্ড লিখুন"
-                    className="w-full px-3.5 py-2.5 bg-[#f8fafc] border border-[#cbd5e1] focus:bg-white focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/20 rounded-xl text-xs sm:text-sm font-mono outline-hidden"
+                    className="w-full px-3.5 py-2.5 bg-[#F6F4EF] border border-[#CFC9BC] focus:bg-white focus:border-[#243B6B] focus:ring-2 focus:ring-[#243B6B]/20 rounded-xl text-xs sm:text-sm font-mono outline-hidden"
                   />
                 </div>
 
@@ -1322,9 +1322,9 @@ export default function HouseDonationsSection({
 
                 <button
                   type="submit"
-                  className="w-full py-2.5 bg-[#0f766e] hover:bg-[#064e3b] text-white rounded-xl text-xs sm:text-sm font-bold shadow-md hover:shadow-lg transition cursor-pointer flex items-center justify-center gap-1.5"
+                  className="w-full py-2.5 bg-[#243B6B] hover:bg-[#17223B] text-white rounded-xl text-xs sm:text-sm font-bold shadow-md hover:shadow-lg transition cursor-pointer flex items-center justify-center gap-1.5"
                 >
-                  <KeyRound className="h-4 w-4 text-amber-300" />
+                  <KeyRound className="h-4 w-4 text-[#E2C27D]" />
                   <span>লগইন করে পোস্টিং করুন</span>
                 </button>
               </form>
@@ -1332,8 +1332,8 @@ export default function HouseDonationsSection({
           ) : (
             <>
               <div>
-                <h3 className="text-[#064e3b] text-lg font-black flex items-center space-x-2">
-                  <Plus className="h-5 w-5 text-[#0f766e]" />
+                <h3 className="text-[#17223B] text-lg font-black flex items-center space-x-2">
+                  <Plus className="h-5 w-5 text-[#243B6B]" />
                   <span>নতুন চাঁদা যুক্ত করুন</span>
                 </h3>
                 <p className="text-xs text-gray-500 mt-1">খতিয়ান অনুযায়ী দাতার চাঁদা এন্ট্রি করুন।</p>
@@ -1343,7 +1343,7 @@ export default function HouseDonationsSection({
             
             {/* House Selector */}
             <div className="space-y-1.5">
-              <label className="text-xs sm:text-sm font-black text-[#064e3b] flex justify-between">
+              <label className="text-xs sm:text-sm font-black text-[#17223B] flex justify-between">
                 <span>১. বাড়ির নাম নির্বাচন করুন *</span>
                 <button
                   type="button"
@@ -1351,7 +1351,7 @@ export default function HouseDonationsSection({
                     setShowNewHouseInput(!showNewHouseInput);
                     setNewHouseName('');
                   }}
-                  className="text-xs text-[#0f766e] hover:underline font-bold"
+                  className="text-xs text-[#243B6B] hover:underline font-bold"
                 >
                   {showNewHouseInput ? 'তালিকা থেকে বাছুন' : '+ নতুন বাড়ি যোগ করুন'}
                 </button>
@@ -1365,7 +1365,7 @@ export default function HouseDonationsSection({
                     value={newHouseName}
                     onChange={(e) => setNewHouseName(e.target.value)}
                     placeholder="উদা: মিয়াজী বাড়ী, সওদাগর বাড়ী"
-                    className="w-full px-3.5 py-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0f766e]"
+                    className="w-full px-3.5 py-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#243B6B]"
                   />
                   <span className="text-[10px] text-gray-400 mt-1 block">নতুন এই বাড়িটি পরবর্তীতে তালিকায় সংরক্ষিত হয়ে যাবে।</span>
                 </div>
@@ -1376,7 +1376,7 @@ export default function HouseDonationsSection({
                     setSelectedHouse(e.target.value);
                   }}
                   required
-                  className="w-full px-3.5 py-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0f766e]"
+                  className="w-full px-3.5 py-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#243B6B]"
                 >
                   <option value="">-- বাড়ি সিলেক্ট করুন --</option>
                   {dynamicHouses.map((house) => (
@@ -1390,18 +1390,18 @@ export default function HouseDonationsSection({
 
             {/* Donor Name */}
             <div className="space-y-1.5">
-              <label className="text-xs sm:text-sm font-black text-[#064e3b]">
+              <label className="text-xs sm:text-sm font-black text-[#17223B]">
                 ২. চাঁদা দাতার নাম *
               </label>
               <div className="relative">
-                <User className="absolute left-3 top-3 h-4 w-4 text-[#d97706]" />
+                <User className="absolute left-3 top-3 h-4 w-4 text-[#825D1D]" />
                 <input
                   type="text"
                   required
                   value={donorName}
                   onChange={(e) => setDonorName(e.target.value)}
                   placeholder="উদা: আলহাজ্ব আবুল কালাম"
-                  className="w-full pl-9 pr-3.5 py-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0f766e]"
+                  className="w-full pl-9 pr-3.5 py-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#243B6B]"
                 />
               </div>
             </div>
@@ -1409,7 +1409,7 @@ export default function HouseDonationsSection({
             {/* Donation Type & Amount / Item Input */}
             <div className="space-y-2">
               <div className="flex justify-between items-center">
-                <label className="text-xs sm:text-sm font-black text-[#064e3b]">
+                <label className="text-xs sm:text-sm font-black text-[#17223B]">
                   ৩. চাঁদার ধরণ ও পরিমাণ / পণ্য *
                 </label>
                 <div className="flex rounded-lg bg-gray-100 p-0.5 border border-gray-200 text-[11px] font-bold">
@@ -1421,7 +1421,7 @@ export default function HouseDonationsSection({
                     }}
                     className={`px-2.5 py-1 rounded-md transition cursor-pointer flex items-center space-x-1 ${
                       donationType === 'cash'
-                        ? 'bg-[#0f766e] text-white shadow-xs'
+                        ? 'bg-[#243B6B] text-white shadow-xs'
                         : 'text-gray-600 hover:text-gray-900'
                     }`}
                   >
@@ -1436,7 +1436,7 @@ export default function HouseDonationsSection({
                     }}
                     className={`px-2.5 py-1 rounded-md transition cursor-pointer flex items-center space-x-1 ${
                       donationType === 'item'
-                        ? 'bg-[#d97706] text-white shadow-xs'
+                        ? 'bg-[#A97D32] text-white shadow-xs'
                         : 'text-gray-600 hover:text-gray-900'
                     }`}
                   >
@@ -1449,7 +1449,7 @@ export default function HouseDonationsSection({
               {donationType === 'cash' ? (
                 <div className="space-y-1 animate-fade-in">
                   <div className="relative">
-                    <span className="absolute left-3 top-2.5 text-[#d97706] font-bold text-sm">৳</span>
+                    <span className="absolute left-3 top-2.5 text-[#825D1D] font-bold text-sm">৳</span>
                     <input
                       type="text"
                       inputMode="numeric"
@@ -1457,7 +1457,7 @@ export default function HouseDonationsSection({
                       value={amount}
                       onChange={(e) => setAmount(cleanNumericInput(e.target.value))}
                       placeholder="টাকার পরিমাণ লিখুন (উদা: ১০০০, ৫০০০)"
-                      className="w-full pl-7 pr-3.5 py-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-sm font-bold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#0f766e]"
+                      className="w-full pl-7 pr-3.5 py-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-sm font-bold text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#243B6B]"
                     />
                   </div>
                   <span className="text-[10px] text-gray-500 block">টাকা প্রদানকারী দাতার নগদ টাকার অংক লিখুন।</span>
@@ -1465,14 +1465,14 @@ export default function HouseDonationsSection({
               ) : (
                 <div className="space-y-2 animate-fade-in">
                   <div className="relative">
-                    <Package className="absolute left-3 top-3 h-4 w-4 text-[#d97706]" />
+                    <Package className="absolute left-3 top-3 h-4 w-4 text-[#825D1D]" />
                     <input
                       type="text"
                       required={donationType === 'item'}
                       value={itemName}
                       onChange={(e) => setItemName(e.target.value)}
                       placeholder="পণ্যের নাম ও বিবরণ লিখুন (উদা: ১ বস্তা চাল, ৫ কেজি তেল, ১টি ছাগল, ১ মণ চিনি)"
-                      className="w-full pl-9 pr-3.5 py-2.5 bg-amber-50/50 border border-amber-300 rounded-xl text-sm font-black text-[#064e3b] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#d97706]"
+                      className="w-full pl-9 pr-3.5 py-2.5 bg-[#FAF6EC]/50 border border-[#D8BE84] rounded-xl text-sm font-black text-[#17223B] placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#A97D32]"
                     />
                   </div>
                   <div className="flex items-center space-x-2">
@@ -1485,11 +1485,11 @@ export default function HouseDonationsSection({
                         value={amount}
                         onChange={(e) => setAmount(cleanNumericInput(e.target.value))}
                         placeholder="মূল্য না থাকলে খালি রাখুন (৳ ০)"
-                        className="w-full pl-6 pr-2.5 py-1.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                        className="w-full pl-6 pr-2.5 py-1.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                       />
                     </div>
                   </div>
-                  <div className="p-2 bg-amber-50 border border-amber-200/80 rounded-lg text-[10px] text-amber-900 flex items-start space-x-1.5 font-medium">
+                  <div className="p-2 bg-[#FAF6EC] border border-[#E6D5B0]/80 rounded-lg text-[10px] text-[#593C08] flex items-start space-x-1.5 font-medium">
                     <AlertCircle className="h-3.5 w-3.5 text-amber-600 mt-0.5 shrink-0" />
                     <span>টাকা না দিয়ে চাল, তেল, চিনি, গরু বা অন্য সামগ্রী দান করলে এখানে পণ্যের নাম লিখুন।</span>
                   </div>
@@ -1499,7 +1499,7 @@ export default function HouseDonationsSection({
 
             {/* Receipt No */}
             <div className="space-y-1.5">
-              <label className="text-xs sm:text-sm font-bold text-[#064e3b]">
+              <label className="text-xs sm:text-sm font-bold text-[#17223B]">
                 ৪. রশিদ নং (যদি থাকে)
               </label>
               <input
@@ -1507,13 +1507,13 @@ export default function HouseDonationsSection({
                 value={receiptNo}
                 onChange={(e) => setReceiptNo(toEnglishDigits(e.target.value))}
                 placeholder="উদা: ৪৫২, রসিদ-১৩"
-                className="w-full px-3.5 py-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0f766e]"
+                className="w-full px-3.5 py-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#243B6B]"
               />
             </div>
 
             {/* Entry Date */}
             <div className="space-y-1.5">
-              <label className="text-xs sm:text-sm font-bold text-[#064e3b]">
+              <label className="text-xs sm:text-sm font-bold text-[#17223B]">
                 ৫. চাঁদা আদায়ের তারিখ
               </label>
               <input
@@ -1521,13 +1521,13 @@ export default function HouseDonationsSection({
                 required
                 value={date}
                 onChange={(e) => setDate(e.target.value)}
-                className="w-full px-3.5 py-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0f766e]"
+                className="w-full px-3.5 py-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#243B6B]"
               />
             </div>
 
             {/* Recorded By */}
             <div className="space-y-1.5">
-              <label className="text-xs sm:text-sm font-bold text-[#064e3b]">
+              <label className="text-xs sm:text-sm font-bold text-[#17223B]">
                 ৬. এন্ট্রি কারীর নাম
               </label>
               <input
@@ -1536,14 +1536,14 @@ export default function HouseDonationsSection({
                 value={recordedBy}
                 onChange={(e) => setRecordedBy(e.target.value)}
                 placeholder="এন্ট্রি কারীর নাম"
-                className="w-full px-3.5 py-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#0f766e]"
+                className="w-full px-3.5 py-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#243B6B]"
               />
             </div>
 
             {/* Feedback messages */}
             {successMsg && (
-              <div className="p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl text-xs flex items-start space-x-2 animate-fade-in">
-                <Check className="h-4 w-4 text-emerald-600 mt-0.5 shrink-0" />
+              <div className="p-3 bg-[#EDF1F8] border border-[#C9D4E8] text-[#17223B] rounded-xl text-xs flex items-start space-x-2 animate-fade-in">
+                <Check className="h-4 w-4 text-[#243B6B] mt-0.5 shrink-0" />
                 <span>{successMsg}</span>
               </div>
             )}
@@ -1557,7 +1557,7 @@ export default function HouseDonationsSection({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full py-3 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-xl shadow-md hover:shadow-lg transition duration-200 text-xs sm:text-sm flex items-center justify-center space-x-2 cursor-pointer disabled:opacity-50"
+              className="w-full py-3 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-xl shadow-md hover:shadow-lg transition duration-200 text-xs sm:text-sm flex items-center justify-center space-x-2 cursor-pointer disabled:opacity-50"
             >
               {isSubmitting ? (
                 <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
@@ -1575,20 +1575,20 @@ export default function HouseDonationsSection({
         <div className="lg:col-span-8 grid grid-cols-1 md:grid-cols-12 gap-6">
           
           {/* Houses list column */}
-          <div className="md:col-span-5 bg-white border border-[#cbd5e1] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4 max-h-[660px] overflow-y-auto">
-            <div className="space-y-2 pb-2 border-b border-[#e2e8f0]">
+          <div className="md:col-span-5 bg-white border border-[#CFC9BC] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4 max-h-[660px] overflow-y-auto">
+            <div className="space-y-2 pb-2 border-b border-[#E4DFD4]">
               <div className="flex justify-between items-center">
-                <h4 className="text-sm font-black text-[#064e3b] flex items-center space-x-1.5">
-                  <Building2 className="h-4 w-4 text-[#0f766e]" />
+                <h4 className="text-sm font-black text-[#17223B] flex items-center space-x-1.5">
+                  <Building2 className="h-4 w-4 text-[#243B6B]" />
                   <span>বাড়ি সমূহের তালিকা ({toBanglaNum(selectedYear)})</span>
                 </h4>
                 <button
                   type="button"
                   onClick={() => setShowReorderModal(true)}
-                  className="px-2.5 py-1 bg-[#0f766e]/10 hover:bg-[#0f766e]/20 text-[#064e3b] border border-[#0f766e]/20 rounded-lg text-[11px] font-black flex items-center space-x-1 transition cursor-pointer shadow-2xs"
+                  className="px-2.5 py-1 bg-[#243B6B]/10 hover:bg-[#243B6B]/20 text-[#17223B] border border-[#243B6B]/20 rounded-lg text-[11px] font-black flex items-center space-x-1 transition cursor-pointer shadow-2xs"
                   title="প্রিন্টের সুবিধার্থে বাড়ির ক্রম উপরে-নিচে সাজান"
                 >
-                  <ListOrdered className="h-3.5 w-3.5 text-[#0f766e]" />
+                  <ListOrdered className="h-3.5 w-3.5 text-[#243B6B]" />
                   <span>ক্রম সাজান</span>
                 </button>
               </div>
@@ -1602,7 +1602,7 @@ export default function HouseDonationsSection({
                     onClick={() => setHouseSortMode('custom')}
                     className={`px-2 py-0.5 rounded transition cursor-pointer flex items-center space-x-1 ${
                       houseSortMode === 'custom'
-                        ? 'bg-[#0f766e] text-white shadow-2xs'
+                        ? 'bg-[#243B6B] text-white shadow-2xs'
                         : 'text-gray-600 hover:text-gray-900'
                     }`}
                     title="প্রিন্ট করার ধারাবাহিক কাস্টম ক্রম"
@@ -1615,7 +1615,7 @@ export default function HouseDonationsSection({
                     onClick={() => setHouseSortMode('amount')}
                     className={`px-2 py-0.5 rounded transition cursor-pointer flex items-center space-x-1 ${
                       houseSortMode === 'amount'
-                        ? 'bg-[#0f766e] text-white shadow-2xs'
+                        ? 'bg-[#243B6B] text-white shadow-2xs'
                         : 'text-gray-600 hover:text-gray-900'
                     }`}
                     title="সর্বোচ্চ চাঁদা আদায় অনুসারে"
@@ -1628,8 +1628,8 @@ export default function HouseDonationsSection({
             </div>
 
             {/* Quick Add House Form */}
-            <div className="p-3 bg-[#f8fafc] border border-[#e2e8f0] rounded-xl space-y-2">
-              <span className="text-[10px] font-black text-[#0f766e] block">নতুন বাড়ি যুক্ত করুন:</span>
+            <div className="p-3 bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl space-y-2">
+              <span className="text-[10px] font-black text-[#243B6B] block">নতুন বাড়ি যুক্ত করুন:</span>
               <div className="flex space-x-1">
                 <input
                   type="text"
@@ -1642,12 +1642,12 @@ export default function HouseDonationsSection({
                       handleDirectAddHouse();
                     }
                   }}
-                  className="flex-grow px-2.5 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#0f766e] text-gray-800 placeholder-gray-400"
+                  className="flex-grow px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#243B6B] text-gray-800 placeholder-gray-400"
                 />
                 <button
                   type="button"
                   onClick={handleDirectAddHouse}
-                  className="px-2.5 py-1.5 bg-[#0f766e] hover:bg-[#0d9488] text-white rounded-lg text-xs font-bold cursor-pointer flex items-center space-x-1 shrink-0 transition"
+                  className="px-2.5 py-1.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white rounded-lg text-xs font-bold cursor-pointer flex items-center space-x-1 shrink-0 transition"
                   title="নতুন বাড়ি যুক্ত করুন"
                 >
                   <Plus className="h-3.5 w-3.5" />
@@ -1674,8 +1674,8 @@ export default function HouseDonationsSection({
                     }}
                     className={`w-full p-2.5 sm:p-3 rounded-xl border text-left transition duration-200 flex flex-col space-y-1.5 cursor-pointer group relative ${
                       isSelected
-                        ? 'bg-[#0f766e] text-white border-[#0f766e] shadow-md scale-[1.01]'
-                        : 'bg-[#f8fafc]/70 hover:bg-[#f1f5f9] border-[#e2e8f0] text-[#3c3c3c]'
+                        ? 'bg-[#243B6B] text-white border-[#243B6B] shadow-md scale-[1.01]'
+                        : 'bg-[#F6F4EF]/70 hover:bg-[#EDE9E0] border-[#E4DFD4] text-[#2F343D]'
                     }`}
                   >
                     <div className="flex justify-between items-center w-full gap-1.5">
@@ -1685,7 +1685,7 @@ export default function HouseDonationsSection({
                             type="text"
                             value={renameValue}
                             onChange={(e) => setRenameValue(e.target.value)}
-                            className="flex-grow px-2 py-1 text-xs bg-white text-gray-800 border border-[#d97706] rounded focus:outline-none focus:ring-1 focus:ring-[#0f766e] font-semibold"
+                            className="flex-grow px-2 py-1 text-xs bg-white text-gray-800 border border-[#A97D32] rounded focus:outline-none focus:ring-1 focus:ring-[#243B6B] font-semibold"
                             autoFocus
                             onKeyDown={(e) => {
                               if (e.key === 'Enter') {
@@ -1698,7 +1698,7 @@ export default function HouseDonationsSection({
                           <button
                             type="button"
                             onClick={() => handleSaveRenameHouse(stat.name)}
-                            className="p-1 text-emerald-600 hover:text-emerald-800 hover:bg-emerald-50 rounded cursor-pointer shrink-0"
+                            className="p-1 text-[#243B6B] hover:text-[#17223B] hover:bg-[#EDF1F8] rounded cursor-pointer shrink-0"
                             title="সংরক্ষণ"
                           >
                             <Check className="h-3.5 w-3.5" />
@@ -1719,7 +1719,7 @@ export default function HouseDonationsSection({
                             className={`px-1.5 py-0.5 rounded text-[10px] font-black shrink-0 ${
                               isSelected
                                 ? 'bg-white/20 text-white'
-                                : 'bg-emerald-100/70 text-[#064e3b]'
+                                : 'bg-[#E6ECF6]/70 text-[#17223B]'
                             }`}
                             title={`প্রিন্ট ক্রমিক নং: ${toBanglaNum(idx + 1)}`}
                           >
@@ -1735,7 +1735,7 @@ export default function HouseDonationsSection({
                             className={`p-1 rounded-md opacity-0 group-hover:opacity-100 transition-all duration-150 cursor-pointer shrink-0 ${
                               isSelected
                                 ? 'text-white/70 hover:text-white hover:bg-white/10 opacity-70'
-                                : 'text-gray-400 hover:text-[#0f766e] hover:bg-emerald-50/50'
+                                : 'text-gray-400 hover:text-[#243B6B] hover:bg-[#EDF1F8]/50'
                             }`}
                             title="নাম পরিবর্তন করুন"
                           >
@@ -1771,7 +1771,7 @@ export default function HouseDonationsSection({
                                   ? 'opacity-20 cursor-not-allowed'
                                   : isSelected
                                     ? 'hover:bg-white/20 text-white'
-                                    : 'hover:bg-emerald-100 text-gray-700 hover:text-[#0f766e]'
+                                    : 'hover:bg-[#E6ECF6] text-gray-700 hover:text-[#243B6B]'
                               }`}
                               title="এই বাড়িটি ১ ধাপ উপরে তুলুন (প্রিন্ট ক্রম)"
                             >
@@ -1786,7 +1786,7 @@ export default function HouseDonationsSection({
                                   ? 'opacity-20 cursor-not-allowed'
                                   : isSelected
                                     ? 'hover:bg-white/20 text-white'
-                                    : 'hover:bg-emerald-100 text-gray-700 hover:text-[#0f766e]'
+                                    : 'hover:bg-[#E6ECF6] text-gray-700 hover:text-[#243B6B]'
                               }`}
                               title="এই বাড়িটি ১ ধাপ নিচে নামান (প্রিন্ট ক্রম)"
                             >
@@ -1794,7 +1794,7 @@ export default function HouseDonationsSection({
                             </button>
                           </div>
 
-                          <span className={`text-xs font-black shrink-0 ${isSelected ? 'text-[#f1f5f9]' : 'text-[#0f766e]'}`}>
+                          <span className={`text-xs font-black shrink-0 ${isSelected ? 'text-[#EDE9E0]' : 'text-[#243B6B]'}`}>
                             ৳ {toBanglaNum(stat.total.toLocaleString('bn-BD'))}
                           </span>
                         </div>
@@ -1821,16 +1821,16 @@ export default function HouseDonationsSection({
           </div>
 
           {/* Selected house details column */}
-          <div className="md:col-span-7 bg-white border border-[#cbd5e1] rounded-2xl p-4 sm:p-5 shadow-sm space-y-5 flex flex-col h-full min-h-[500px]">
+          <div className="md:col-span-7 bg-white border border-[#CFC9BC] rounded-2xl p-4 sm:p-5 shadow-sm space-y-5 flex flex-col h-full min-h-[500px]">
             
             {/* Header with selected house title and count */}
-            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center pb-3 border-b border-[#e2e8f0] gap-3">
+            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center pb-3 border-b border-[#E4DFD4] gap-3">
               <div>
-                <h4 className="text-base font-black text-[#064e3b] flex items-center space-x-1.5">
-                  <ClipboardList className="h-5 w-5 text-[#d97706]" />
+                <h4 className="text-base font-black text-[#17223B] flex items-center space-x-1.5">
+                  <ClipboardList className="h-5 w-5 text-[#825D1D]" />
                   <span>{selectedHouse ? `${selectedHouse} এর চাঁদা খাতা` : 'চাঁদা খাতা'}</span>
                 </h4>
-                <p className="text-[11px] text-[#0f766e] font-semibold">
+                <p className="text-[11px] text-[#243B6B] font-semibold">
                   মোট সংগৃহীত চাঁদা: ৳ {toBanglaNum((selectedHouseDonors.reduce((sum, t) => sum + t.amount, 0)).toLocaleString('bn-BD'))}
                 </p>
               </div>
@@ -1839,10 +1839,10 @@ export default function HouseDonationsSection({
                 {selectedHouse && (
                   <button
                     onClick={() => setShowCollectionSheetModal(true)}
-                    className="flex items-center space-x-1 px-2.5 py-1.5 bg-[#0f766e]/10 hover:bg-[#0f766e]/20 text-[#064e3b] rounded-lg text-xs font-bold transition duration-150 border border-[#0f766e]/20 cursor-pointer"
+                    className="flex items-center space-x-1 px-2.5 py-1.5 bg-[#243B6B]/10 hover:bg-[#243B6B]/20 text-[#17223B] rounded-lg text-xs font-bold transition duration-150 border border-[#243B6B]/20 cursor-pointer"
                     title="কালেকশন শিট / রসিদ বই প্রিন্ট করুন"
                   >
-                    <Printer className="h-3.5 w-3.5 text-[#0f766e]" />
+                    <Printer className="h-3.5 w-3.5 text-[#243B6B]" />
                     <span>কালেকশন শিট</span>
                   </button>
                 )}
@@ -1854,10 +1854,10 @@ export default function HouseDonationsSection({
                       setDonorReorderTargetHouse(selectedHouse);
                       setShowDonorReorderModal(true);
                     }}
-                    className="flex items-center space-x-1 px-2.5 py-1.5 bg-amber-50 hover:bg-amber-100 text-amber-900 rounded-lg text-xs font-bold transition duration-150 border border-amber-300 cursor-pointer shadow-2xs"
+                    className="flex items-center space-x-1 px-2.5 py-1.5 bg-[#FAF6EC] hover:bg-amber-100 text-[#593C08] rounded-lg text-xs font-bold transition duration-150 border border-[#D8BE84] cursor-pointer shadow-2xs"
                     title="প্রিন্টের আগে বা খাতায় চাঁদা দাতার নামের ক্রম উপরে-নিচে মুভ করুন"
                   >
-                    <ArrowUpDown className="h-3.5 w-3.5 text-amber-700" />
+                    <ArrowUpDown className="h-3.5 w-3.5 text-[#825D1D]" />
                     <span>দাতার ক্রম সাজান</span>
                   </button>
                 )}
@@ -1870,7 +1870,7 @@ export default function HouseDonationsSection({
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="দাতা বা রসিদ নং খুজুন..."
-                    className="w-full pl-8 pr-3 py-1.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                    className="w-full pl-8 pr-3 py-1.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                   />
                 </div>
               </div>
@@ -1884,7 +1884,7 @@ export default function HouseDonationsSection({
                 return (
                   <div 
                     key={donor.id}
-                    className="p-3 bg-[#f8fafc] border border-[#e2e8f0] rounded-xl hover:shadow-sm transition duration-150 flex flex-col sm:flex-row justify-between items-start sm:items-center relative group gap-3"
+                    className="p-3 bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl hover:shadow-sm transition duration-150 flex flex-col sm:flex-row justify-between items-start sm:items-center relative group gap-3"
                   >
                     {isEditingDonor ? (
                       <form 
@@ -1892,11 +1892,11 @@ export default function HouseDonationsSection({
                           e.preventDefault();
                           handleSaveEditDonor(donor);
                         }}
-                        className="w-full space-y-3 bg-white p-3 rounded-xl border border-[#0f766e]/30 shadow-xs"
+                        className="w-full space-y-3 bg-white p-3 rounded-xl border border-[#243B6B]/30 shadow-xs"
                       >
                         {/* Donation Type Switcher in Edit */}
                         <div className="flex items-center justify-between pb-2 border-b border-gray-100">
-                          <span className="text-[11px] font-black text-[#064e3b]">চাঁদার ধরণ:</span>
+                          <span className="text-[11px] font-black text-[#17223B]">চাঁদার ধরণ:</span>
                           <div className="flex rounded-lg bg-gray-100 p-0.5 border border-gray-200 text-[10px] font-bold">
                             <button
                               type="button"
@@ -1906,7 +1906,7 @@ export default function HouseDonationsSection({
                               }}
                               className={`px-2 py-0.5 rounded transition cursor-pointer flex items-center space-x-1 ${
                                 editDonationType === 'cash'
-                                  ? 'bg-[#0f766e] text-white'
+                                  ? 'bg-[#243B6B] text-white'
                                   : 'text-gray-600 hover:text-gray-900'
                               }`}
                             >
@@ -1918,7 +1918,7 @@ export default function HouseDonationsSection({
                               onClick={() => setEditDonationType('item')}
                               className={`px-2 py-0.5 rounded transition cursor-pointer flex items-center space-x-1 ${
                                 editDonationType === 'item'
-                                  ? 'bg-[#d97706] text-white'
+                                  ? 'bg-[#A97D32] text-white'
                                   : 'text-gray-600 hover:text-gray-900'
                               }`}
                             >
@@ -1929,10 +1929,10 @@ export default function HouseDonationsSection({
                         </div>
 
                         {/* House Selection / Reassignment in Edit Form */}
-                        <div className="bg-emerald-50/70 p-2.5 rounded-xl border border-emerald-200">
+                        <div className="bg-[#EDF1F8]/70 p-2.5 rounded-xl border border-[#C9D4E8]">
                           <div className="flex items-center justify-between mb-1.5">
-                            <label className="text-[11px] font-black text-[#064e3b] flex items-center space-x-1.5">
-                              <Building2 className="h-3.5 w-3.5 text-[#0f766e]" />
+                            <label className="text-[11px] font-black text-[#17223B] flex items-center space-x-1.5">
+                              <Building2 className="h-3.5 w-3.5 text-[#243B6B]" />
                               <span>চাঁদাদাতার বাড়ি (পরিবর্তন/স্থানান্তর):</span>
                             </label>
                             <button
@@ -1943,7 +1943,7 @@ export default function HouseDonationsSection({
                                   setCustomEditHouseName('');
                                 }
                               }}
-                              className="text-[10px] font-extrabold text-[#0f766e] hover:text-[#0d9488] hover:underline cursor-pointer flex items-center space-x-1"
+                              className="text-[10px] font-extrabold text-[#243B6B] hover:text-[#1A2D54] hover:underline cursor-pointer flex items-center space-x-1"
                             >
                               <span>{isCustomEditHouse ? 'তালিকা থেকে বাছাই করুন' : '+ নতুন বাড়ির নাম লিখুন'}</span>
                             </button>
@@ -1953,7 +1953,7 @@ export default function HouseDonationsSection({
                             <select
                               value={editDonorHouseName}
                               onChange={(e) => setEditDonorHouseName(e.target.value)}
-                              className="w-full px-3 py-1.5 bg-white border border-[#cbd5e1] focus:border-[#0f766e] rounded-lg text-xs font-bold text-[#064e3b] focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                              className="w-full px-3 py-1.5 bg-white border border-[#CFC9BC] focus:border-[#243B6B] rounded-lg text-xs font-bold text-[#17223B] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                             >
                               {dynamicHouses.map((h, i) => (
                                 <option key={h} value={h}>
@@ -1967,13 +1967,13 @@ export default function HouseDonationsSection({
                               value={customEditHouseName}
                               onChange={(e) => setCustomEditHouseName(e.target.value)}
                               placeholder="নতুন বাড়ির নাম লিখুন..."
-                              className="w-full px-3 py-1.5 bg-white border-2 border-emerald-400 rounded-lg text-xs font-bold text-[#064e3b] focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                              className="w-full px-3 py-1.5 bg-white border-2 border-[#7E9CD0] rounded-lg text-xs font-bold text-[#17223B] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                               required
                             />
                           )}
 
                           {((!isCustomEditHouse && editDonorHouseName && editDonorHouseName !== donor.houseName) || (isCustomEditHouse && customEditHouseName.trim())) && (
-                            <div className="mt-1.5 px-2 py-1 bg-amber-50 border border-amber-200 rounded-md text-[10px] text-amber-800 font-bold flex items-center space-x-1">
+                            <div className="mt-1.5 px-2 py-1 bg-[#FAF6EC] border border-[#E6D5B0] rounded-md text-[10px] text-[#704D0D] font-bold flex items-center space-x-1">
                               <span>⚠️ তথ্য সংরক্ষণ করলে এই চাঁদাদাতা <strong>"{isCustomEditHouse ? customEditHouseName : editDonorHouseName}"</strong>-তে স্থানান্তরিত হবেন।</span>
                             </div>
                           )}
@@ -1981,37 +1981,37 @@ export default function HouseDonationsSection({
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                           <div>
-                            <label className="block text-[10px] font-black text-[#0f766e] mb-1">চাঁদাদাতার নাম:</label>
+                            <label className="block text-[10px] font-black text-[#243B6B] mb-1">চাঁদাদাতার নাম:</label>
                             <input
                               type="text"
                               value={editDonorName}
                               onChange={(e) => setEditDonorName(e.target.value)}
-                              className="w-full px-3 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#0f766e] text-gray-800"
+                              className="w-full px-3 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#243B6B] text-gray-800"
                               required
                             />
                           </div>
 
                           {editDonationType === 'cash' ? (
                             <div>
-                              <label className="block text-[10px] font-black text-[#0f766e] mb-1">টাকার পরিমাণ (৳):</label>
+                              <label className="block text-[10px] font-black text-[#243B6B] mb-1">টাকার পরিমাণ (৳):</label>
                               <input
                                 type="text"
                                 inputMode="numeric"
                                 value={editDonorAmount}
                                 onChange={(e) => setEditDonorAmount(cleanNumericInput(e.target.value))}
-                                className="w-full px-3 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs font-black focus:outline-none focus:ring-1 focus:ring-[#0f766e] text-gray-800"
+                                className="w-full px-3 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-black focus:outline-none focus:ring-1 focus:ring-[#243B6B] text-gray-800"
                                 required
                               />
                             </div>
                           ) : (
                             <div>
-                              <label className="block text-[10px] font-black text-[#d97706] mb-1">দানকৃত পণ্যের নাম ও বিবরণ:</label>
+                              <label className="block text-[10px] font-black text-[#825D1D] mb-1">দানকৃত পণ্যের নাম ও বিবরণ:</label>
                               <input
                                 type="text"
                                 value={editDonorItemName}
                                 onChange={(e) => setEditDonorItemName(e.target.value)}
                                 placeholder="উদা: ১ বস্তা চাল, ৫ কেজি তেল"
-                                className="w-full px-3 py-1.5 bg-amber-50/50 border border-amber-300 rounded-lg text-xs font-black focus:outline-none focus:ring-1 focus:ring-[#d97706] text-[#064e3b]"
+                                className="w-full px-3 py-1.5 bg-[#FAF6EC]/50 border border-[#D8BE84] rounded-lg text-xs font-black focus:outline-none focus:ring-1 focus:ring-[#A97D32] text-[#17223B]"
                                 required
                               />
                             </div>
@@ -2019,35 +2019,35 @@ export default function HouseDonationsSection({
 
                           {editDonationType === 'item' && (
                             <div>
-                              <label className="block text-[10px] font-black text-[#0f766e] mb-1">আনুমানিক মূল্য (ঐচ্ছিক ৳):</label>
+                              <label className="block text-[10px] font-black text-[#243B6B] mb-1">আনুমানিক মূল্য (ঐচ্ছিক ৳):</label>
                               <input
                                 type="text"
                                 inputMode="numeric"
                                 value={editDonorAmount}
                                 onChange={(e) => setEditDonorAmount(cleanNumericInput(e.target.value))}
                                 placeholder="ঐচ্ছিক মূল্য"
-                                className="w-full px-3 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs font-bold focus:outline-none focus:ring-1 focus:ring-[#0f766e] text-gray-800"
+                                className="w-full px-3 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-bold focus:outline-none focus:ring-1 focus:ring-[#243B6B] text-gray-800"
                               />
                             </div>
                           )}
 
                           <div>
-                            <label className="block text-[10px] font-black text-[#0f766e] mb-1">রসিদ নম্বর:</label>
+                            <label className="block text-[10px] font-black text-[#243B6B] mb-1">রসিদ নম্বর:</label>
                             <input
                               type="text"
                               value={editDonorReceipt}
                               onChange={(e) => setEditDonorReceipt(toEnglishDigits(e.target.value))}
-                              className="w-full px-3 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#0f766e] text-gray-800"
+                              className="w-full px-3 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#243B6B] text-gray-800"
                             />
                           </div>
 
                           <div>
-                            <label className="block text-[10px] font-black text-[#0f766e] mb-1">তারিখ:</label>
+                            <label className="block text-[10px] font-black text-[#243B6B] mb-1">তারিখ:</label>
                             <input
                               type="date"
                               value={editDonorDate}
                               onChange={(e) => setEditDonorDate(e.target.value)}
-                              className="w-full px-3 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#0f766e] text-gray-800"
+                              className="w-full px-3 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#243B6B] text-gray-800"
                               required
                             />
                           </div>
@@ -2063,7 +2063,7 @@ export default function HouseDonationsSection({
                           </button>
                           <button
                             type="submit"
-                            className="px-4 py-1.5 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-lg text-xs cursor-pointer flex items-center space-x-1"
+                            className="px-4 py-1.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-lg text-xs cursor-pointer flex items-center space-x-1"
                           >
                             <Save className="h-3.5 w-3.5" />
                             <span>সংরক্ষণ করুন</span>
@@ -2074,21 +2074,21 @@ export default function HouseDonationsSection({
                       <>
                         <div className="space-y-1 flex-grow">
                           <div className="flex items-center flex-wrap gap-1.5">
-                            <span className="font-black text-xs sm:text-sm text-[#064e3b]">{donor.donorName}</span>
+                            <span className="font-black text-xs sm:text-sm text-[#17223B]">{donor.donorName}</span>
                             {donor.houseName && (
-                              <span className="text-[9px] px-1.5 py-0.5 bg-emerald-50 text-[#0f766e] rounded font-bold border border-emerald-200 flex items-center space-x-0.5">
-                                <Building2 className="h-2.5 w-2.5 text-[#0f766e]" />
+                              <span className="text-[9px] px-1.5 py-0.5 bg-[#EDF1F8] text-[#243B6B] rounded font-bold border border-[#C9D4E8] flex items-center space-x-0.5">
+                                <Building2 className="h-2.5 w-2.5 text-[#243B6B]" />
                                 <span>{donor.houseName}</span>
                               </span>
                             )}
                             {donor.receiptNo && (
-                              <span className="text-[9px] px-1.5 py-0.5 bg-[#d97706]/10 text-[#967d4b] rounded font-semibold border border-[#d97706]/20">
+                              <span className="text-[9px] px-1.5 py-0.5 bg-[#A97D32]/10 text-[#825D1D] rounded font-semibold border border-[#A97D32]/20">
                                 রসিদ নং: {toBanglaNum(donor.receiptNo)}
                               </span>
                             )}
                             {(donor.donationType === 'item' || donor.itemName) && (
-                              <span className="inline-flex items-center space-x-1 text-[10px] px-2 py-0.5 bg-amber-100 text-amber-900 rounded-full font-extrabold border border-amber-300 shadow-2xs">
-                                <Package className="h-3 w-3 text-amber-700" />
+                              <span className="inline-flex items-center space-x-1 text-[10px] px-2 py-0.5 bg-amber-100 text-[#593C08] rounded-full font-extrabold border border-[#D8BE84] shadow-2xs">
+                                <Package className="h-3 w-3 text-[#825D1D]" />
                                 <span>পণ্য দান: {donor.itemName}</span>
                               </span>
                             )}
@@ -2105,7 +2105,7 @@ export default function HouseDonationsSection({
                         <div className="flex items-center space-x-1.5 sm:space-x-2 shrink-0 self-end sm:self-center">
                           {donor.donationType === 'item' || donor.itemName ? (
                             <div className="text-right mr-1">
-                              <span className="inline-block text-xs sm:text-sm font-black text-amber-900 bg-amber-50 px-2 py-0.5 rounded-lg border border-amber-200">
+                              <span className="inline-block text-xs sm:text-sm font-black text-[#593C08] bg-[#FAF6EC] px-2 py-0.5 rounded-lg border border-[#E6D5B0]">
                                 📦 {donor.itemName}
                               </span>
                               {donor.amount > 0 && (
@@ -2115,7 +2115,7 @@ export default function HouseDonationsSection({
                               )}
                             </div>
                           ) : (
-                            <span className="text-xs sm:text-sm font-black text-[#0f766e] mr-1">
+                            <span className="text-xs sm:text-sm font-black text-[#243B6B] mr-1">
                               ৳ {toBanglaNum(donor.amount.toLocaleString('bn-BD'))}
                             </span>
                           )}
@@ -2126,7 +2126,7 @@ export default function HouseDonationsSection({
                               type="button"
                               onClick={() => handleMoveDonor(donor.id, 'up')}
                               disabled={idx === 0}
-                              className="p-1 hover:bg-white text-gray-600 hover:text-[#0f766e] rounded disabled:opacity-20 disabled:cursor-not-allowed transition cursor-pointer"
+                              className="p-1 hover:bg-white text-gray-600 hover:text-[#243B6B] rounded disabled:opacity-20 disabled:cursor-not-allowed transition cursor-pointer"
                               title="১ ধাপ উপরে তুলুন"
                             >
                               <ChevronUp className="h-3.5 w-3.5" />
@@ -2135,7 +2135,7 @@ export default function HouseDonationsSection({
                               type="button"
                               onClick={() => handleMoveDonor(donor.id, 'down')}
                               disabled={idx === selectedHouseDonors.length - 1}
-                              className="p-1 hover:bg-white text-gray-600 hover:text-[#0f766e] rounded disabled:opacity-20 disabled:cursor-not-allowed transition cursor-pointer"
+                              className="p-1 hover:bg-white text-gray-600 hover:text-[#243B6B] rounded disabled:opacity-20 disabled:cursor-not-allowed transition cursor-pointer"
                               title="১ ধাপ নিচে নামান"
                             >
                               <ChevronDown className="h-3.5 w-3.5" />
@@ -2145,10 +2145,10 @@ export default function HouseDonationsSection({
                           {/* Quick House Transfer (বাড়ি বদল) button */}
                           <button
                             onClick={() => handleOpenQuickTransfer(donor)}
-                            className="px-2 py-1 bg-amber-50 hover:bg-amber-100 text-[#064e3b] border border-amber-300 rounded-lg text-xs font-bold transition duration-150 cursor-pointer flex items-center space-x-1 shrink-0 shadow-2xs group/transfer"
+                            className="px-2 py-1 bg-[#FAF6EC] hover:bg-amber-100 text-[#17223B] border border-[#D8BE84] rounded-lg text-xs font-bold transition duration-150 cursor-pointer flex items-center space-x-1 shrink-0 shadow-2xs group/transfer"
                             title="চাঁদাদাতার বাড়ি পরিবর্তন বা অন্য বাড়িতে স্থানান্তর করুন"
                           >
-                            <ArrowRightLeft className="h-3.5 w-3.5 text-[#0f766e] group-hover/transfer:rotate-180 transition duration-300" />
+                            <ArrowRightLeft className="h-3.5 w-3.5 text-[#243B6B] group-hover/transfer:rotate-180 transition duration-300" />
                             <span className="font-black text-[11px] hidden sm:inline">বাড়ি বদল</span>
                           </button>
 
@@ -2159,19 +2159,19 @@ export default function HouseDonationsSection({
                               setShowReceiptModal(true);
                               setTriggerAutoReceiptDownload(true);
                             }}
-                            className="p-1.5 hover:bg-[#d97706]/10 text-gray-400 hover:text-[#064e3b] rounded-lg transition duration-150 cursor-pointer shrink-0"
+                            className="p-1.5 hover:bg-[#A97D32]/10 text-gray-400 hover:text-[#17223B] rounded-lg transition duration-150 cursor-pointer shrink-0"
                             title="চাঁদা আদায়ের রশিদ ডাউনলোড করুন"
                           >
-                            <Printer className="h-4 w-4 text-[#0f766e]" />
+                            <Printer className="h-4 w-4 text-[#243B6B]" />
                           </button>
                           
                           {/* Edit button */}
                           <button
                             onClick={() => handleStartEditDonor(donor)}
-                            className="p-1.5 hover:bg-emerald-50 hover:text-emerald-700 text-gray-400 rounded-lg transition duration-150 cursor-pointer shrink-0"
+                            className="p-1.5 hover:bg-[#EDF1F8] hover:text-[#243B6B] text-gray-400 rounded-lg transition duration-150 cursor-pointer shrink-0"
                             title="এডিট করুন"
                           >
-                            <Edit className="h-4 w-4 text-emerald-600" />
+                            <Edit className="h-4 w-4 text-[#243B6B]" />
                           </button>
                           
                           {/* Delete button */}
@@ -2211,8 +2211,8 @@ export default function HouseDonationsSection({
 
             {/* Hint message for non-logged-in users */}
             {!isAdminLoggedIn && (
-              <div className="p-3 bg-[#f8fafc] border border-dashed border-[#cbd5e1] rounded-xl text-[10px] sm:text-xs text-[#064e3b] flex items-center space-x-1.5">
-                <AlertCircle className="h-4 w-4 text-[#d97706] shrink-0" />
+              <div className="p-3 bg-[#F6F4EF] border border-dashed border-[#CFC9BC] rounded-xl text-[10px] sm:text-xs text-[#17223B] flex items-center space-x-1.5">
+                <AlertCircle className="h-4 w-4 text-[#825D1D] shrink-0" />
                 <span>যেকোনো চাঁদা এন্ট্রি সংশোধন বা ডিলিট করার জন্য সি-প্যানেলে এডমিন পাসওয়ার্ড দিয়ে লগইন করুন।</span>
               </div>
             )}
@@ -2226,15 +2226,15 @@ export default function HouseDonationsSection({
       {/* ================= COLLECTION SHEET PRINT MODAL ================= */}
       {showCollectionSheetModal && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs overflow-y-auto print:p-0 print:bg-white print:absolute print:inset-0">
-          <div className="bg-white rounded-2xl shadow-2xl max-w-4xl w-full p-5 sm:p-6 space-y-5 relative border border-[#cbd5e1] print:border-none print:shadow-none print:p-0">
+          <div className="bg-white rounded-2xl shadow-2xl max-w-4xl w-full p-5 sm:p-6 space-y-5 relative border border-[#CFC9BC] print:border-none print:shadow-none print:p-0">
             {/* Modal Header */}
             <div className="flex justify-between items-center border-b border-gray-100 pb-3 print:hidden">
               <div className="flex items-center space-x-2.5">
-                <div className="p-2 bg-[#0f766e]/10 text-[#0f766e] rounded-xl">
+                <div className="p-2 bg-[#243B6B]/10 text-[#243B6B] rounded-xl">
                   <Printer className="h-5 w-5" />
                 </div>
                 <div>
-                  <h3 className="text-base font-black text-[#064e3b]">
+                  <h3 className="text-base font-black text-[#17223B]">
                     বাড়ি ভিত্তিক চাঁদা কালেকশন শিট (অফিসিয়াল A4 ফরম্যাট)
                   </h3>
                   <p className="text-[11px] text-gray-500 font-medium">প্রিন্ট ও এ৪ পিডিএফ ডাউনলোডের জন্য প্রস্তুত</p>
@@ -2249,12 +2249,12 @@ export default function HouseDonationsSection({
             </div>
 
             {/* Modal Sub-Controls (House Selection, Navigation & Mode Switch) */}
-            <div className="space-y-2.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl p-3 print:hidden">
+            <div className="space-y-2.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl p-3 print:hidden">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 {/* House Selector with Serial & Navigation */}
                 <div className="flex items-center flex-wrap gap-2">
-                  <span className="text-xs font-black text-[#064e3b] flex items-center space-x-1">
-                    <Building2 className="h-3.5 w-3.5 text-[#0f766e]" />
+                  <span className="text-xs font-black text-[#17223B] flex items-center space-x-1">
+                    <Building2 className="h-3.5 w-3.5 text-[#243B6B]" />
                     <span>বর্তমান বাড়ি:</span>
                   </span>
                   
@@ -2278,7 +2278,7 @@ export default function HouseDonationsSection({
                     <select
                       value={selectedHouse}
                       onChange={(e) => setSelectedHouse(e.target.value)}
-                      className="text-xs font-black border border-[#0f766e] rounded-lg px-2.5 py-1.5 bg-white text-[#064e3b] focus:outline-none focus:ring-1 focus:ring-[#0f766e] shadow-2xs"
+                      className="text-xs font-black border border-[#243B6B] rounded-lg px-2.5 py-1.5 bg-white text-[#17223B] focus:outline-none focus:ring-1 focus:ring-[#243B6B] shadow-2xs"
                     >
                       {dynamicHouses.map((h, i) => (
                         <option key={h} value={h}>
@@ -2312,7 +2312,7 @@ export default function HouseDonationsSection({
                   <button
                     type="button"
                     onClick={() => setShowReorderModal(true)}
-                    className="px-2 py-1 bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 rounded-md text-[10px] font-extrabold flex items-center space-x-1 transition cursor-pointer"
+                    className="px-2 py-1 bg-[#FAF6EC] hover:bg-amber-100 text-[#593C08] border border-[#D8BE84] rounded-md text-[10px] font-extrabold flex items-center space-x-1 transition cursor-pointer"
                     title="প্রিন্টের সুবিধার জন্য বাড়ির ক্রম সাজান"
                   >
                     <ListOrdered className="h-3 w-3" />
@@ -2336,14 +2336,14 @@ export default function HouseDonationsSection({
 
                 {/* Print Format Selector */}
                 <div className="flex items-center space-x-2">
-                  <span className="text-xs font-bold text-[#064e3b]">প্রিন্ট ফরম্যাট:</span>
+                  <span className="text-xs font-bold text-[#17223B]">প্রিন্ট ফরম্যাট:</span>
                   <div className="inline-flex rounded-lg border border-gray-300 p-0.5 bg-white shadow-xs">
                     <button
                       type="button"
                       onClick={() => setCollectionSheetLayout('single')}
                       className={`px-3 py-1 text-xs font-bold rounded-md transition cursor-pointer ${
                         collectionSheetLayout === 'single'
-                          ? 'bg-[#0f766e] text-white shadow-xs'
+                          ? 'bg-[#243B6B] text-white shadow-xs'
                           : 'text-gray-600 hover:text-black hover:bg-gray-50'
                       }`}
                     >
@@ -2364,7 +2364,7 @@ export default function HouseDonationsSection({
                       }}
                       className={`px-3 py-1 text-xs font-bold rounded-md transition cursor-pointer ${
                         collectionSheetLayout === 'dual'
-                          ? 'bg-[#0f766e] text-white shadow-xs'
+                          ? 'bg-[#243B6B] text-white shadow-xs'
                           : 'text-gray-600 hover:text-black hover:bg-gray-50'
                       }`}
                     >
@@ -2381,7 +2381,7 @@ export default function HouseDonationsSection({
                     <select
                       value={secondHouseForDual}
                       onChange={(e) => setSecondHouseForDual(e.target.value)}
-                      className="text-xs font-bold border border-gray-300 rounded-lg px-2.5 py-1 bg-white text-black focus:outline-none focus:border-[#0f766e]"
+                      className="text-xs font-bold border border-gray-300 rounded-lg px-2.5 py-1 bg-white text-black focus:outline-none focus:border-[#243B6B]"
                     >
                       {dynamicHouses
                         .filter((h) => h !== selectedHouse)
@@ -2401,7 +2401,7 @@ export default function HouseDonationsSection({
                         setSecondHouseForDual(dynamicHouses[curIdx + 1]);
                       }
                     }}
-                    className="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-[#064e3b] border border-emerald-300 rounded-md text-[10px] font-bold transition cursor-pointer"
+                    className="px-2 py-1 bg-[#EDF1F8] hover:bg-[#E6ECF6] text-[#17223B] border border-[#AEBED9] rounded-md text-[10px] font-bold transition cursor-pointer"
                   >
                     👉 পরবর্তী বাড়ি স্বয়ংক্রিয়ভাবে জোড়া লাগান
                   </button>
@@ -2410,7 +2410,7 @@ export default function HouseDonationsSection({
             </div>
 
             {/* Scrollable Container with Page Shadow */}
-            <div className="bg-[#f1f5f9] p-3 sm:p-6 rounded-xl max-h-[68vh] overflow-y-auto flex justify-center print:bg-white print:p-0 print:overflow-visible print:max-h-none shadow-inner">
+            <div className="bg-[#EDE9E0] p-3 sm:p-6 rounded-xl max-h-[68vh] overflow-y-auto flex justify-center print:bg-white print:p-0 print:overflow-visible print:max-h-none shadow-inner">
               {/* Clean, Simple, Ink-Friendly Official A4 Print Area */}
               <div 
                 id="print-area" 
@@ -3040,8 +3040,8 @@ export default function HouseDonationsSection({
 
             {/* Helper Hint & Modal Actions */}
             <div className="space-y-3 print:hidden">
-              <div className="p-3 bg-amber-50/70 border border-amber-200/80 rounded-xl text-xs text-amber-950 flex items-start space-x-2">
-                <AlertCircle className="h-4 w-4 text-[#d97706] mt-0.5 shrink-0" />
+              <div className="p-3 bg-[#FAF6EC]/70 border border-[#E6D5B0]/80 rounded-xl text-xs text-amber-950 flex items-start space-x-2">
+                <AlertCircle className="h-4 w-4 text-[#825D1D] mt-0.5 shrink-0" />
                 <p className="leading-relaxed">
                   নিচের <strong>"PDF ডাউনলোড করুন"</strong> বাটনে ক্লিক করলে সম্পূর্ণ A4 সাইজের দৃষ্টিনন্দন অফিসিয়াল কালেকশন শিটটি সরাসরি ডাউনলোড হবে। প্রয়োজনে <strong>"প্রিন্ট করুন"</strong> বাটনে চাপ দিয়ে সরাসরি প্রিন্ট করতে পারেন।
                 </p>
@@ -3050,14 +3050,14 @@ export default function HouseDonationsSection({
               <div className="flex flex-wrap justify-end gap-2.5 border-t border-gray-100 pt-3">
                 <button
                   onClick={() => setShowCollectionSheetModal(false)}
-                  className="px-4 py-2 border border-[#cbd5e1] hover:bg-gray-50 text-gray-700 font-semibold rounded-xl text-xs cursor-pointer transition"
+                  className="px-4 py-2 border border-[#CFC9BC] hover:bg-gray-50 text-gray-700 font-semibold rounded-xl text-xs cursor-pointer transition"
                 >
                   বন্ধ করুন
                 </button>
                 <button
                   onClick={handleDownloadPDF}
                   disabled={isDownloadingPdf}
-                  className="px-5 py-2.5 bg-[#d97706] hover:bg-[#b45309] text-white font-black rounded-xl text-xs shadow-md hover:shadow-lg transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
+                  className="px-5 py-2.5 bg-[#A97D32] hover:bg-[#825D1D] text-white font-black rounded-xl text-xs shadow-md hover:shadow-lg transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
                   title="PDF ডাউনলোড করুন"
                 >
                   {isDownloadingPdf ? (
@@ -3074,7 +3074,7 @@ export default function HouseDonationsSection({
                 </button>
                 <button
                   onClick={() => window.print()}
-                  className="px-5 py-2.5 bg-[#064e3b] hover:bg-[#043327] text-white font-black rounded-xl text-xs shadow-md hover:shadow-lg transition flex items-center space-x-1.5 cursor-pointer"
+                  className="px-5 py-2.5 bg-[#17223B] hover:bg-[#10192B] text-white font-black rounded-xl text-xs shadow-md hover:shadow-lg transition flex items-center space-x-1.5 cursor-pointer"
                 >
                   <Printer className="h-4 w-4" />
                   <span>প্রিন্ট করুন</span>
@@ -3089,43 +3089,43 @@ export default function HouseDonationsSection({
       {showReceiptModal && selectedDonorForReceipt && (
         triggerAutoReceiptDownload ? (
           <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fade-in">
-            <div className="bg-white rounded-2xl p-8 space-y-4 max-w-sm w-full text-center shadow-2xl border border-[#cbd5e1] flex flex-col items-center">
+            <div className="bg-white rounded-2xl p-8 space-y-4 max-w-sm w-full text-center shadow-2xl border border-[#CFC9BC] flex flex-col items-center">
               <div className="relative flex items-center justify-center w-16 h-16">
-                <span className="absolute animate-ping inline-flex h-full w-full rounded-full bg-[#0f766e]/20 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-12 w-12 bg-[#0f766e]/10 items-center justify-center">
-                  <Printer className="h-6 w-6 text-[#0f766e] animate-bounce" />
+                <span className="absolute animate-ping inline-flex h-full w-full rounded-full bg-[#243B6B]/20 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-12 w-12 bg-[#243B6B]/10 items-center justify-center">
+                  <Printer className="h-6 w-6 text-[#243B6B] animate-bounce" />
                 </span>
               </div>
               <div className="space-y-1.5">
-                <h4 className="font-black text-[#064e3b] text-base">রশিদ ডাউনলোড হচ্ছে</h4>
+                <h4 className="font-black text-[#17223B] text-base">রশিদ ডাউনলোড হচ্ছে</h4>
                 <p className="text-xs text-gray-500 font-bold leading-relaxed">অনুগ্রহ করে কিছুক্ষণ অপেক্ষা করুন, পিডিএফ ফাইলটি প্রস্তুত হচ্ছে...</p>
               </div>
 
               {/* Invisible/off-screen rendering area for html2canvas to capture */}
               <div className="absolute left-[-9999px] top-[-9999px]">
-                <div id="receipt-print-wrapper" className="bg-[#f8fafc] p-3 w-[550px] overflow-hidden">
-                  <div id="receipt-print-area" className="p-4 bg-[#f8fafc] border-4 border-double border-[#d97706] rounded-2xl space-y-5 text-[#1a1a1a] relative shadow-inner overflow-hidden">
+                <div id="receipt-print-wrapper" className="bg-[#F6F4EF] p-3 w-[550px] overflow-hidden">
+                  <div id="receipt-print-area" className="p-4 bg-[#F6F4EF] border-4 border-double border-[#A97D32] rounded-2xl space-y-5 text-[#1a1a1a] relative shadow-inner overflow-hidden">
                     {/* Logo Watermark */}
                     <div className="absolute inset-0 opacity-[0.06] pointer-events-none flex items-center justify-center scale-110">
                       <img src={logo} onError={handleLogoError} alt="Watermark" className="w-56 h-56 object-contain rounded-full" referrerPolicy="no-referrer" />
                     </div>
 
                     {/* Receipt Header */}
-                    <div className="text-center space-y-1 pb-3 border-b-2 border-dashed border-[#d97706]/50 relative">
+                    <div className="text-center space-y-1 pb-3 border-b-2 border-dashed border-[#A97D32]/50 relative">
                       {/* Small top-left logo */}
                       <div className="absolute left-1 top-1/2 -translate-y-1/2 flex items-center justify-center">
                         <img 
                           src={logo} 
                           onError={handleLogoError}
                           alt="Logo" 
-                          className="w-10 h-10 object-contain rounded-full border border-[#d97706]/20 p-0.5 bg-white shadow-sm" 
+                          className="w-10 h-10 object-contain rounded-full border border-[#A97D32]/20 p-0.5 bg-white shadow-sm" 
                           referrerPolicy="no-referrer" 
                         />
                       </div>
-                      <div className="text-[10px] font-bold text-[#0f766e] uppercase">বিসমিল্লাহির রাহমানির রাহিম</div>
-                      <h2 className="text-lg font-black text-[#064e3b] pl-10">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</h2>
-                      <p className="text-xs text-[#0f766e] font-bold pl-10">সোনারগাঁও(তুপ্পারপাড়), রাঙ্গুনিয়া, চট্টগ্রাম।</p>
-                      <div className="inline-flex items-center justify-center text-center px-4 py-1.5 bg-[#d97706]/15 text-[#064e3b] text-xs font-black rounded border border-[#d97706]/40 mt-1 leading-none min-h-[28px] ml-10">
+                      <div className="text-[10px] font-bold text-[#243B6B] uppercase">বিসমিল্লাহির রাহমানির রাহিম</div>
+                      <h2 className="text-lg font-black text-[#17223B] pl-10">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</h2>
+                      <p className="text-xs text-[#243B6B] font-bold pl-10">সোনারগাঁও(তুপ্পারপাড়), রাঙ্গুনিয়া, চট্টগ্রাম।</p>
+                      <div className="inline-flex items-center justify-center text-center px-4 py-1.5 bg-[#A97D32]/15 text-[#17223B] text-xs font-black rounded border border-[#A97D32]/40 mt-1 leading-none min-h-[28px] ml-10">
                         চাঁদা আদায়ের রশিদ
                       </div>
                     </div>
@@ -3133,7 +3133,7 @@ export default function HouseDonationsSection({
                     {/* Receipt Body */}
                     <div className="space-y-4 text-xs">
                       {/* Sl No & Date */}
-                      <div className="flex justify-between items-center font-bold text-[#064e3b]">
+                      <div className="flex justify-between items-center font-bold text-[#17223B]">
                         <div className="flex items-center space-x-1.5">
                           <span>রসিদ নম্বর:</span>
                           <span className="inline-flex items-center justify-center text-xs font-black text-red-700 bg-red-50 border border-red-200 px-2.5 py-1 rounded leading-none min-h-[26px]">
@@ -3147,30 +3147,30 @@ export default function HouseDonationsSection({
                       </div>
 
                       {/* Main Text Block with dashed underlines */}
-                      <div className="space-y-4 pt-2 text-[#064e3b] font-semibold leading-relaxed">
+                      <div className="space-y-4 pt-2 text-[#17223B] font-semibold leading-relaxed">
                         <div className="flex items-baseline">
-                          <span className="w-28 shrink-0 text-[#0f766e] font-bold">বাড়ির নাম:</span>
-                          <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#064e3b]">{selectedDonorForReceipt.houseName}</span>
+                          <span className="w-28 shrink-0 text-[#243B6B] font-bold">বাড়ির নাম:</span>
+                          <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#17223B]">{selectedDonorForReceipt.houseName}</span>
                         </div>
 
                         <div className="flex items-baseline">
-                          <span className="w-28 shrink-0 text-[#0f766e] font-bold">চাঁদাদাতার নাম:</span>
-                          <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-sm text-emerald-800">{selectedDonorForReceipt.donorName}</span>
+                          <span className="w-28 shrink-0 text-[#243B6B] font-bold">চাঁদাদাতার নাম:</span>
+                          <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-sm text-[#17223B]">{selectedDonorForReceipt.donorName}</span>
                         </div>
 
                         {selectedDonorForReceipt.donationType === 'item' || selectedDonorForReceipt.itemName ? (
                           <>
                             <div className="flex items-baseline">
-                              <span className="w-28 shrink-0 text-[#d97706] font-bold">দানকৃত পণ্য / সামগ্রী:</span>
-                              <span className="flex-grow border-b border-dashed border-amber-500 font-black pl-2 pb-1 text-sm text-[#064e3b]">
+                              <span className="w-28 shrink-0 text-[#825D1D] font-bold">দানকৃত পণ্য / সামগ্রী:</span>
+                              <span className="flex-grow border-b border-dashed border-amber-500 font-black pl-2 pb-1 text-sm text-[#17223B]">
                                 📦 {selectedDonorForReceipt.itemName}
                                 {selectedDonorForReceipt.amount > 0 ? ` (আনুমানিক মূল্য: ৳ ${toBanglaNum(selectedDonorForReceipt.amount.toLocaleString('bn-BD'))}/-)` : ''}
                               </span>
                             </div>
 
                             <div className="flex items-baseline">
-                              <span className="w-28 shrink-0 text-[#0f766e] font-bold">দানের বিবরণ:</span>
-                              <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#064e3b] italic">
+                              <span className="w-28 shrink-0 text-[#243B6B] font-bold">দানের বিবরণ:</span>
+                              <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#17223B] italic">
                                 {selectedDonorForReceipt.amount > 0 
                                   ? `পণ্য সামগ্রী অনুদান (মূল্য: ${toBanglaWords(selectedDonorForReceipt.amount)})` 
                                   : 'পণ্য ও খাদ্যসামগ্রী অনুদান'}
@@ -3180,26 +3180,26 @@ export default function HouseDonationsSection({
                         ) : (
                           <>
                             <div className="flex items-baseline">
-                              <span className="w-28 shrink-0 text-[#0f766e] font-bold">টাকার পরিমাণ:</span>
-                              <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-sm text-[#064e3b]">৳ {toBanglaNum(selectedDonorForReceipt.amount.toLocaleString('bn-BD'))} /-</span>
+                              <span className="w-28 shrink-0 text-[#243B6B] font-bold">টাকার পরিমাণ:</span>
+                              <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-sm text-[#17223B]">৳ {toBanglaNum(selectedDonorForReceipt.amount.toLocaleString('bn-BD'))} /-</span>
                             </div>
 
                             <div className="flex items-baseline">
-                              <span className="w-28 shrink-0 text-[#0f766e] font-bold">কথায়:</span>
-                              <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#064e3b] italic">{toBanglaWords(selectedDonorForReceipt.amount)}</span>
+                              <span className="w-28 shrink-0 text-[#243B6B] font-bold">কথায়:</span>
+                              <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#17223B] italic">{toBanglaWords(selectedDonorForReceipt.amount)}</span>
                             </div>
                           </>
                         )}
                       </div>
 
                       {/* Blessing message */}
-                      <div className="p-2.5 bg-[#0f766e]/5 border border-[#0f766e]/10 rounded-xl text-center text-[10px] sm:text-xs text-[#064e3b] font-bold leading-normal italic mt-4">
+                      <div className="p-2.5 bg-[#243B6B]/5 border border-[#243B6B]/10 rounded-xl text-center text-[10px] sm:text-xs text-[#17223B] font-bold leading-normal italic mt-4">
                         "সোনারগাঁও এলাকায় পবিত্র জশনে জুলুস ও আজিমুশশান ঈদে মিলাদুন্নবী (দঃ) মাহফিল সুন্দর ও সফলভাবে উদযাপনে আপনার বাড়ি ভিত্তিক আন্তরিক আর্থিক সহযোগিতার জন্য আমরা কৃতজ্ঞ। আল্লাহ্ পাক আপনার ও আপনার পরিবারের এই মহৎ অবদান এবং দান কবুল করুন। আমিন।"
                       </div>
                     </div>
 
                     {/* Receipt Footer Signatures */}
-                    <div className="pt-10 grid grid-cols-3 gap-3 text-center text-[10px] font-bold text-[#064e3b]">
+                    <div className="pt-10 grid grid-cols-3 gap-3 text-center text-[10px] font-bold text-[#17223B]">
                       <div>
                         <div className="h-6 flex items-end justify-center text-gray-400 font-normal italic mb-1 text-[9px]">
                           {selectedDonorForReceipt.recordedBy || 'অনলাইন এন্ট্রি'}
@@ -3222,11 +3222,11 @@ export default function HouseDonationsSection({
           </div>
         ) : (
           <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 overflow-y-auto print:p-0 print:bg-white print:absolute print:inset-0 animate-fade-in">
-            <div className="bg-white rounded-2xl shadow-xl max-w-xl w-full p-6 space-y-6 relative border border-[#cbd5e1] print:border-none print:shadow-none print:p-0">
+            <div className="bg-white rounded-2xl shadow-xl max-w-xl w-full p-6 space-y-6 relative border border-[#CFC9BC] print:border-none print:shadow-none print:p-0">
               {/* Modal Header */}
               <div className="flex justify-between items-center border-b border-gray-100 pb-3 print:hidden">
-                <h3 className="text-sm font-black text-[#064e3b] flex items-center space-x-2">
-                  <Printer className="h-4 w-4 text-[#0f766e]" />
+                <h3 className="text-sm font-black text-[#17223B] flex items-center space-x-2">
+                  <Printer className="h-4 w-4 text-[#243B6B]" />
                   <span>চাঁদা আদায়ের রশিদ (মুদ্রণ ও ডাউনলোড)</span>
                 </h3>
                 <button 
@@ -3241,8 +3241,8 @@ export default function HouseDonationsSection({
               </div>
 
               {/* Print Area */}
-              <div id="receipt-print-wrapper" className="bg-[#f8fafc] p-1 overflow-hidden">
-                <div id="receipt-print-area" className="p-4 bg-[#f8fafc] border-4 border-double border-[#d97706] rounded-2xl space-y-5 text-[#1a1a1a] relative shadow-inner overflow-hidden">
+              <div id="receipt-print-wrapper" className="bg-[#F6F4EF] p-1 overflow-hidden">
+                <div id="receipt-print-area" className="p-4 bg-[#F6F4EF] border-4 border-double border-[#A97D32] rounded-2xl space-y-5 text-[#1a1a1a] relative shadow-inner overflow-hidden">
                   
                   {/* Logo Watermark */}
                   <div className="absolute inset-0 opacity-[0.06] pointer-events-none flex items-center justify-center scale-110">
@@ -3250,11 +3250,11 @@ export default function HouseDonationsSection({
                   </div>
 
                   {/* Receipt Header */}
-                  <div className="text-center space-y-1 pb-3 border-b-2 border-dashed border-[#d97706]/50">
-                    <div className="text-[10px] font-bold text-[#0f766e] uppercase">বিসমিল্লাহির রাহমানির রাহিম</div>
-                    <h2 className="text-lg font-black text-[#064e3b]">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</h2>
-                    <p className="text-xs text-[#0f766e] font-bold">সোনারগাঁও(তুপ্পারপাড়), রাঙ্গুনিয়া, চট্টগ্রাম।</p>
-                    <div className="inline-flex items-center justify-center text-center px-4 py-1.5 bg-[#d97706]/15 text-[#064e3b] text-xs font-black rounded border border-[#d97706]/40 mt-1 leading-none min-h-[28px]">
+                  <div className="text-center space-y-1 pb-3 border-b-2 border-dashed border-[#A97D32]/50">
+                    <div className="text-[10px] font-bold text-[#243B6B] uppercase">বিসমিল্লাহির রাহমানির রাহিম</div>
+                    <h2 className="text-lg font-black text-[#17223B]">পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</h2>
+                    <p className="text-xs text-[#243B6B] font-bold">সোনারগাঁও(তুপ্পারপাড়), রাঙ্গুনিয়া, চট্টগ্রাম।</p>
+                    <div className="inline-flex items-center justify-center text-center px-4 py-1.5 bg-[#A97D32]/15 text-[#17223B] text-xs font-black rounded border border-[#A97D32]/40 mt-1 leading-none min-h-[28px]">
                       চাঁদা আদায়ের রশিদ
                     </div>
                   </div>
@@ -3263,7 +3263,7 @@ export default function HouseDonationsSection({
                   <div className="space-y-4 text-xs">
                     
                     {/* Sl No & Date */}
-                    <div className="flex justify-between items-center font-bold text-[#064e3b]">
+                    <div className="flex justify-between items-center font-bold text-[#17223B]">
                       <div className="flex items-center space-x-1.5">
                         <span>রসিদ নম্বর:</span>
                         <span className="inline-flex items-center justify-center text-xs font-black text-red-700 bg-red-50 border border-red-200 px-2.5 py-1 rounded leading-none min-h-[26px]">
@@ -3277,30 +3277,30 @@ export default function HouseDonationsSection({
                     </div>
 
                     {/* Main Text Block with dashed underlines */}
-                    <div className="space-y-4 pt-2 text-[#064e3b] font-semibold leading-relaxed">
+                    <div className="space-y-4 pt-2 text-[#17223B] font-semibold leading-relaxed">
                       <div className="flex items-baseline">
-                        <span className="w-28 shrink-0 text-[#0f766e] font-bold">বাড়ির নাম:</span>
-                        <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#064e3b]">{selectedDonorForReceipt.houseName}</span>
+                        <span className="w-28 shrink-0 text-[#243B6B] font-bold">বাড়ির নাম:</span>
+                        <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#17223B]">{selectedDonorForReceipt.houseName}</span>
                       </div>
 
                       <div className="flex items-baseline">
-                        <span className="w-28 shrink-0 text-[#0f766e] font-bold">চাঁদাদাতার নাম:</span>
-                        <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-sm text-emerald-800">{selectedDonorForReceipt.donorName}</span>
+                        <span className="w-28 shrink-0 text-[#243B6B] font-bold">চাঁদাদাতার নাম:</span>
+                        <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-sm text-[#17223B]">{selectedDonorForReceipt.donorName}</span>
                       </div>
 
                       {selectedDonorForReceipt.donationType === 'item' || selectedDonorForReceipt.itemName ? (
                         <>
                           <div className="flex items-baseline">
-                            <span className="w-28 shrink-0 text-[#d97706] font-bold">দানকৃত পণ্য / সামগ্রী:</span>
-                            <span className="flex-grow border-b border-dashed border-amber-500 font-black pl-2 pb-1 text-sm text-[#064e3b]">
+                            <span className="w-28 shrink-0 text-[#825D1D] font-bold">দানকৃত পণ্য / সামগ্রী:</span>
+                            <span className="flex-grow border-b border-dashed border-amber-500 font-black pl-2 pb-1 text-sm text-[#17223B]">
                               📦 {selectedDonorForReceipt.itemName}
                               {selectedDonorForReceipt.amount > 0 ? ` (আনুমানিক মূল্য: ৳ ${toBanglaNum(selectedDonorForReceipt.amount.toLocaleString('bn-BD'))}/-)` : ''}
                             </span>
                           </div>
 
                           <div className="flex items-baseline">
-                            <span className="w-28 shrink-0 text-[#0f766e] font-bold">দানের বিবরণ:</span>
-                            <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#064e3b] italic">
+                            <span className="w-28 shrink-0 text-[#243B6B] font-bold">দানের বিবরণ:</span>
+                            <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#17223B] italic">
                               {selectedDonorForReceipt.amount > 0 
                                 ? `পণ্য সামগ্রী অনুদান (মূল্য: ${toBanglaWords(selectedDonorForReceipt.amount)})` 
                                 : 'পণ্য ও খাদ্যসামগ্রী অনুদান'}
@@ -3310,26 +3310,26 @@ export default function HouseDonationsSection({
                       ) : (
                         <>
                           <div className="flex items-baseline">
-                            <span className="w-28 shrink-0 text-[#0f766e] font-bold">টাকার পরিমাণ:</span>
-                            <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-sm text-[#064e3b]">৳ {toBanglaNum(selectedDonorForReceipt.amount.toLocaleString('bn-BD'))} /-</span>
+                            <span className="w-28 shrink-0 text-[#243B6B] font-bold">টাকার পরিমাণ:</span>
+                            <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-sm text-[#17223B]">৳ {toBanglaNum(selectedDonorForReceipt.amount.toLocaleString('bn-BD'))} /-</span>
                           </div>
 
                           <div className="flex items-baseline">
-                            <span className="w-28 shrink-0 text-[#0f766e] font-bold">কথায়:</span>
-                            <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#064e3b] italic">{toBanglaWords(selectedDonorForReceipt.amount)}</span>
+                            <span className="w-28 shrink-0 text-[#243B6B] font-bold">কথায়:</span>
+                            <span className="flex-grow border-b border-dashed border-gray-400 font-black pl-2 pb-1 text-[#17223B] italic">{toBanglaWords(selectedDonorForReceipt.amount)}</span>
                           </div>
                         </>
                       )}
                     </div>
 
                     {/* Blessing message */}
-                    <div className="p-2.5 bg-[#0f766e]/5 border border-[#0f766e]/10 rounded-xl text-center text-[10px] sm:text-xs text-[#064e3b] font-bold leading-normal italic mt-4">
+                    <div className="p-2.5 bg-[#243B6B]/5 border border-[#243B6B]/10 rounded-xl text-center text-[10px] sm:text-xs text-[#17223B] font-bold leading-normal italic mt-4">
                       "সোনারগাঁও এলাকায় পবিত্র জশনে জুলুস ও আজিমুশশান ঈদে মিলাদুন্নবী (দঃ) মাহফিল সুন্দর ও সফলভাবে উদযাপনে আপনার বাড়ি ভিত্তিক আন্তরিক আর্থিক সহযোগিতার জন্য আমরা কৃতজ্ঞ। আল্লাহ্ পাক আপনার ও আপনার পরিবারের এই মহৎ অবদান এবং দান কবুল করুন। আমিন।"
                     </div>
                   </div>
 
                   {/* Receipt Footer Signatures */}
-                  <div className="pt-10 grid grid-cols-3 gap-3 text-center text-[10px] font-bold text-[#064e3b]">
+                  <div className="pt-10 grid grid-cols-3 gap-3 text-center text-[10px] font-bold text-[#17223B]">
                     <div>
                       <div className="h-6 flex items-end justify-center text-gray-400 font-normal italic mb-1 text-[9px]">
                         {selectedDonorForReceipt.recordedBy || 'অনলাইন এন্ট্রি'}
@@ -3355,14 +3355,14 @@ export default function HouseDonationsSection({
                     setShowReceiptModal(false);
                     setSelectedDonorForReceipt(null);
                   }}
-                  className="px-4 py-2 border border-[#cbd5e1] hover:bg-gray-50 text-gray-700 font-semibold rounded-xl text-xs cursor-pointer"
+                  className="px-4 py-2 border border-[#CFC9BC] hover:bg-gray-50 text-gray-700 font-semibold rounded-xl text-xs cursor-pointer"
                 >
                   বন্ধ করুন
                 </button>
                 <button
                   onClick={handleDownloadReceiptPDF}
                   disabled={isDownloadingReceiptPdf}
-                  className="px-4 py-2 bg-[#d97706] hover:bg-[#a38c5d] text-white font-bold rounded-xl text-xs shadow-md hover:shadow-lg transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
+                  className="px-4 py-2 bg-[#A97D32] hover:bg-[#8F6824] text-white font-bold rounded-xl text-xs shadow-md hover:shadow-lg transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
                   title="PDF ডাউনলোড করুন"
                 >
                   {isDownloadingReceiptPdf ? (
@@ -3397,7 +3397,7 @@ export default function HouseDonationsSection({
                 </button>
                 <button
                   onClick={() => window.print()}
-                  className="px-5 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-xl text-xs shadow-md hover:shadow-lg transition flex items-center space-x-1.5 cursor-pointer"
+                  className="px-5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-xl text-xs shadow-md hover:shadow-lg transition flex items-center space-x-1.5 cursor-pointer"
                 >
                   <Printer className="h-4 w-4" />
                   <span>রশিদ প্রিন্ট করুন</span>
@@ -3411,15 +3411,15 @@ export default function HouseDonationsSection({
       {/* ================= HOUSE REORDER & MOVE MANAGER MODAL ================= */}
       {showReorderModal && (
         <div className="fixed inset-0 z-[110] flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs overflow-y-auto">
-          <div className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full p-5 sm:p-6 space-y-4 relative border border-[#cbd5e1]">
+          <div className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full p-5 sm:p-6 space-y-4 relative border border-[#CFC9BC]">
             {/* Header */}
             <div className="flex justify-between items-start border-b border-gray-100 pb-3">
               <div className="flex items-center space-x-2.5">
-                <div className="p-2.5 bg-[#0f766e]/10 text-[#0f766e] rounded-xl">
+                <div className="p-2.5 bg-[#243B6B]/10 text-[#243B6B] rounded-xl">
                   <ListOrdered className="h-6 w-6" />
                 </div>
                 <div>
-                  <h3 className="text-base font-black text-[#064e3b]">
+                  <h3 className="text-base font-black text-[#17223B]">
                     বাড়ির ক্রম সাজান ও মুভ ম্যানেজার
                   </h3>
                   <p className="text-[11px] text-gray-500 font-medium">
@@ -3436,7 +3436,7 @@ export default function HouseDonationsSection({
             </div>
 
             {/* Instruction Banner */}
-            <div className="p-3 bg-[#f0fdf4] border border-[#bbf7d0] rounded-xl text-xs text-[#166534] flex items-center justify-between">
+            <div className="p-3 bg-[#EDF1F8] border border-[#C9D4E8] rounded-xl text-xs text-[#1C3461] flex items-center justify-between">
               <div className="flex items-center space-x-2">
                 <span className="font-bold">💡 টিপস:</span>
                 <span>তীর চিহ্নে (⬆/⬇) ক্লিক করে যেকোনো বাড়ির অবস্থান পরিবর্তন করুন। পরিবর্তন সাথে সাথে সংরক্ষিত হয়।</span>
@@ -3453,10 +3453,10 @@ export default function HouseDonationsSection({
                 return (
                   <div
                     key={house}
-                    className="flex items-center justify-between p-2.5 bg-gray-50/70 hover:bg-emerald-50/40 rounded-xl border border-gray-200/80 transition"
+                    className="flex items-center justify-between p-2.5 bg-gray-50/70 hover:bg-[#EDF1F8]/40 rounded-xl border border-gray-200/80 transition"
                   >
                     <div className="flex items-center space-x-3 min-w-0">
-                      <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#0f766e] text-white text-xs font-black shrink-0 shadow-2xs">
+                      <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#243B6B] text-white text-xs font-black shrink-0 shadow-2xs">
                         {toBanglaNum(index + 1)}
                       </span>
                       <div className="min-w-0">
@@ -3478,7 +3478,7 @@ export default function HouseDonationsSection({
                         type="button"
                         disabled={isFirst}
                         onClick={(e) => handleMoveHouseToExtreme(house, 'top', e)}
-                        className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                        className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                         title="একদম শীর্ষে নিয়ে যান"
                       >
                         <ArrowUp className="h-3 w-3" />
@@ -3490,7 +3490,7 @@ export default function HouseDonationsSection({
                         type="button"
                         disabled={isFirst}
                         onClick={(e) => handleMoveHouse(house, 'up', e)}
-                        className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                        className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                         title="১ ধাপ উপরে তুলুন"
                       >
                         <ChevronUp className="h-4 w-4" />
@@ -3501,7 +3501,7 @@ export default function HouseDonationsSection({
                         type="button"
                         disabled={isLast}
                         onClick={(e) => handleMoveHouse(house, 'down', e)}
-                        className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                        className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                         title="১ ধাপ নিচে নামান"
                       >
                         <ChevronDown className="h-4 w-4" />
@@ -3512,7 +3512,7 @@ export default function HouseDonationsSection({
                         type="button"
                         disabled={isLast}
                         onClick={(e) => handleMoveHouseToExtreme(house, 'bottom', e)}
-                        className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                        className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                         title="একদম নিচে নিয়ে যান"
                       >
                         <ArrowDown className="h-3 w-3" />
@@ -3538,7 +3538,7 @@ export default function HouseDonationsSection({
               <button
                 type="button"
                 onClick={() => setShowReorderModal(false)}
-                className="px-5 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
+                className="px-5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
               >
                 <Check className="h-4 w-4" />
                 <span>সম্পন্ন / বন্ধ করুন</span>
@@ -3552,20 +3552,20 @@ export default function HouseDonationsSection({
       {showDonorReorderModal && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
           <div
-            className="bg-white w-full max-w-xl rounded-2xl shadow-2xl border border-amber-200 overflow-hidden animate-in fade-in zoom-in-95 duration-200 flex flex-col max-h-[90vh]"
+            className="bg-white w-full max-w-xl rounded-2xl shadow-2xl border border-[#E6D5B0] overflow-hidden animate-in fade-in zoom-in-95 duration-200 flex flex-col max-h-[90vh]"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="bg-gradient-to-r from-[#064e3b] via-[#0f766e] to-[#064e3b] text-white px-5 py-4 flex items-center justify-between shadow-xs">
+            <div className="bg-gradient-to-r from-[#10192B] via-[#18243E] to-[#17223B] text-white px-5 py-4 flex items-center justify-between shadow-xs">
               <div className="flex items-center space-x-2.5">
                 <div className="p-2 bg-white/15 backdrop-blur-xs rounded-xl border border-white/20">
-                  <ArrowUpDown className="h-5 w-5 text-amber-300" />
+                  <ArrowUpDown className="h-5 w-5 text-[#E2C27D]" />
                 </div>
                 <div>
                   <h3 className="text-base font-black leading-tight">
                     চাঁদাদাতার ক্রম পরিবর্তন (উপরে / নিচে মুভ)
                   </h3>
-                  <p className="text-[11px] text-emerald-100 font-light mt-0.5">
+                  <p className="text-[11px] text-[#E6ECF6] font-light mt-0.5">
                     প্রিন্ট ও কালেকশন শিটের আগে দাতার নামের ক্রম সাজান
                   </p>
                 </div>
@@ -3583,12 +3583,12 @@ export default function HouseDonationsSection({
             {/* Target House Switcher */}
             <div className="p-3 bg-gray-50 border-b border-gray-200 flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center space-x-2">
-                <Home className="h-4 w-4 text-[#0f766e]" />
+                <Home className="h-4 w-4 text-[#243B6B]" />
                 <span className="text-xs font-bold text-gray-700">বাড়ি নির্বাচন:</span>
                 <select
                   value={donorReorderTargetHouse || selectedHouse}
                   onChange={(e) => setDonorReorderTargetHouse(e.target.value)}
-                  className="bg-white border border-gray-300 rounded-lg px-2.5 py-1 text-xs font-black text-[#064e3b] focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                  className="bg-white border border-gray-300 rounded-lg px-2.5 py-1 text-xs font-black text-[#17223B] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                 >
                   {dynamicHouses.map((h) => (
                     <option key={h} value={h}>
@@ -3608,7 +3608,7 @@ export default function HouseDonationsSection({
             </div>
 
             {/* Instruction Tip */}
-            <div className="px-4 py-2 bg-amber-50/80 border-b border-amber-200 text-xs text-amber-900 flex items-center justify-between">
+            <div className="px-4 py-2 bg-[#FAF6EC]/80 border-b border-[#E6D5B0] text-xs text-[#593C08] flex items-center justify-between">
               <div className="flex items-center space-x-1.5">
                 <span className="font-bold">💡 টিপস:</span>
                 <span>⬆ বা ⬇ বাটনে ক্লিক করে দাতার নাম উপরে বা নিচে নামান। এই ক্রমেই প্রিন্ট হবে।</span>
@@ -3639,10 +3639,10 @@ export default function HouseDonationsSection({
                   return (
                     <div
                       key={donor.id}
-                      className="pt-2 pb-2 first:pt-0 flex items-center justify-between gap-2 hover:bg-emerald-50/30 px-2 rounded-xl transition"
+                      className="pt-2 pb-2 first:pt-0 flex items-center justify-between gap-2 hover:bg-[#EDF1F8]/30 px-2 rounded-xl transition"
                     >
                       <div className="flex items-center space-x-2.5 min-w-0">
-                        <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#0f766e] text-white text-xs font-black shrink-0 shadow-2xs">
+                        <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#243B6B] text-white text-xs font-black shrink-0 shadow-2xs">
                           {toBanglaNum(index + 1)}
                         </span>
                         <div className="min-w-0">
@@ -3651,11 +3651,11 @@ export default function HouseDonationsSection({
                           </span>
                           <div className="flex items-center space-x-2 text-[10px] text-gray-500 font-medium">
                             {donor.donationType === 'item' || donor.itemName ? (
-                              <span className="text-amber-800 font-bold bg-amber-50 px-1 rounded">
+                              <span className="text-[#704D0D] font-bold bg-[#FAF6EC] px-1 rounded">
                                 📦 {donor.itemName}
                               </span>
                             ) : (
-                              <span className="text-[#0f766e] font-black">
+                              <span className="text-[#243B6B] font-black">
                                 ৳ {toBanglaNum(donor.amount.toLocaleString('bn-BD'))}
                               </span>
                             )}
@@ -3673,7 +3673,7 @@ export default function HouseDonationsSection({
                           type="button"
                           disabled={isFirst}
                           onClick={() => handleMoveDonorToExtreme(donor.id, 'top', currentHouse)}
-                          className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                          className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                           title="একদম শীর্ষে নিয়ে যান"
                         >
                           <ArrowUp className="h-3 w-3" />
@@ -3685,7 +3685,7 @@ export default function HouseDonationsSection({
                           type="button"
                           disabled={isFirst}
                           onClick={() => handleMoveDonor(donor.id, 'up', currentHouse)}
-                          className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
+                          className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
                           title="১ ধাপ উপরে তুলুন"
                         >
                           <ChevronUp className="h-4 w-4" />
@@ -3696,7 +3696,7 @@ export default function HouseDonationsSection({
                           type="button"
                           disabled={isLast}
                           onClick={() => handleMoveDonor(donor.id, 'down', currentHouse)}
-                          className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
+                          className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
                           title="১ ধাপ নিচে নামান"
                         >
                           <ChevronDown className="h-4 w-4" />
@@ -3707,7 +3707,7 @@ export default function HouseDonationsSection({
                           type="button"
                           disabled={isLast}
                           onClick={() => handleMoveDonorToExtreme(donor.id, 'bottom', currentHouse)}
-                          className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                          className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                           title="একদম নিচে নিয়ে যান"
                         >
                           <ArrowDown className="h-3 w-3" />
@@ -3734,7 +3734,7 @@ export default function HouseDonationsSection({
               <button
                 type="button"
                 onClick={() => setShowDonorReorderModal(false)}
-                className="px-5 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
+                className="px-5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
               >
                 <Check className="h-4 w-4" />
                 <span>সম্পন্ন / প্রিভিউ দেখুন</span>
@@ -3748,18 +3748,18 @@ export default function HouseDonationsSection({
       {quickTransferDonor && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
           <div 
-            className="bg-white w-full max-w-lg rounded-2xl shadow-2xl border border-emerald-100 overflow-hidden animate-in fade-in zoom-in-95 duration-200"
+            className="bg-white w-full max-w-lg rounded-2xl shadow-2xl border border-[#DCE4F2] overflow-hidden animate-in fade-in zoom-in-95 duration-200"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="bg-gradient-to-r from-[#064e3b] to-[#0f766e] text-white px-5 py-4 flex items-center justify-between shadow-xs">
+            <div className="bg-gradient-to-r from-[#17223B] to-[#243B6B] text-white px-5 py-4 flex items-center justify-between shadow-xs">
               <div className="flex items-center space-x-2.5">
                 <div className="p-2 bg-white/15 backdrop-blur-xs rounded-xl border border-white/20">
-                  <ArrowRightLeft className="h-5 w-5 text-amber-300" />
+                  <ArrowRightLeft className="h-5 w-5 text-[#E2C27D]" />
                 </div>
                 <div>
                   <h3 className="text-base font-black leading-tight">চাঁদাদাতার বাড়ি পরিবর্তন / স্থানান্তর</h3>
-                  <p className="text-[11px] text-emerald-100 font-light mt-0.5">ভুল বাড়ি থেকে সহজে সঠিক বাড়িতে স্থানান্তর করুন</p>
+                  <p className="text-[11px] text-[#E6ECF6] font-light mt-0.5">ভুল বাড়ি থেকে সহজে সঠিক বাড়িতে স্থানান্তর করুন</p>
                 </div>
               </div>
               <button
@@ -3774,27 +3774,27 @@ export default function HouseDonationsSection({
 
             <div className="p-4 sm:p-5 space-y-4 max-h-[82vh] overflow-y-auto">
               {/* Donor Summary Info Card */}
-              <div className="p-3.5 bg-emerald-50/70 border border-emerald-200 rounded-xl space-y-2">
+              <div className="p-3.5 bg-[#EDF1F8]/70 border border-[#C9D4E8] rounded-xl space-y-2">
                 <div className="flex items-center justify-between flex-wrap gap-2">
                   <div>
                     <span className="text-[10px] text-gray-500 font-bold block">চাঁদাদাতার নাম:</span>
-                    <span className="text-sm sm:text-base font-black text-[#064e3b]">{quickTransferDonor.donorName}</span>
+                    <span className="text-sm sm:text-base font-black text-[#17223B]">{quickTransferDonor.donorName}</span>
                   </div>
                   <div className="text-right">
                     <span className="text-[10px] text-gray-500 font-bold block">চাঁদার পরিমাণ:</span>
                     {quickTransferDonor.donationType === 'item' || quickTransferDonor.itemName ? (
-                      <span className="text-xs sm:text-sm font-black text-amber-900 bg-amber-100/80 px-2 py-0.5 rounded-md border border-amber-300">
+                      <span className="text-xs sm:text-sm font-black text-[#593C08] bg-amber-100/80 px-2 py-0.5 rounded-md border border-[#D8BE84]">
                         📦 {quickTransferDonor.itemName} {quickTransferDonor.amount > 0 && `(৳ ${toBanglaNum(quickTransferDonor.amount.toLocaleString('bn-BD'))})`}
                       </span>
                     ) : (
-                      <span className="text-sm sm:text-base font-black text-[#0f766e]">
+                      <span className="text-sm sm:text-base font-black text-[#243B6B]">
                         ৳ {toBanglaNum(quickTransferDonor.amount.toLocaleString('bn-BD'))}
                       </span>
                     )}
                   </div>
                 </div>
 
-                <div className="pt-2 border-t border-emerald-200/60 flex items-center justify-between flex-wrap gap-2 text-xs">
+                <div className="pt-2 border-t border-[#C9D4E8]/60 flex items-center justify-between flex-wrap gap-2 text-xs">
                   <div className="flex items-center space-x-1.5">
                     <span className="text-gray-600 font-bold">বর্তমান বাড়ি:</span>
                     <span className="px-2 py-0.5 bg-red-100/90 text-red-800 font-black rounded-md border border-red-200 flex items-center space-x-1">
@@ -3803,7 +3803,7 @@ export default function HouseDonationsSection({
                     </span>
                   </div>
                   {quickTransferDonor.receiptNo && (
-                    <span className="text-[11px] text-[#064e3b] font-mono bg-white px-2 py-0.5 rounded border border-emerald-200 font-bold">
+                    <span className="text-[11px] text-[#17223B] font-mono bg-white px-2 py-0.5 rounded border border-[#C9D4E8] font-bold">
                       রসিদ নং: {toBanglaNum(quickTransferDonor.receiptNo)}
                     </span>
                   )}
@@ -3812,7 +3812,7 @@ export default function HouseDonationsSection({
 
               {/* Destination Mode Selector */}
               <div>
-                <label className="block text-xs font-black text-[#064e3b] mb-2">
+                <label className="block text-xs font-black text-[#17223B] mb-2">
                   নতুন লক্ষ্য বাড়ি নির্ধারণ করুন:
                 </label>
                 <div className="grid grid-cols-2 gap-2 p-1 bg-gray-100 rounded-xl border border-gray-200 text-xs font-bold">
@@ -3821,7 +3821,7 @@ export default function HouseDonationsSection({
                     onClick={() => setIsCustomTargetHouse(false)}
                     className={`py-2 px-3 rounded-lg transition cursor-pointer flex items-center justify-center space-x-1.5 ${
                       !isCustomTargetHouse
-                        ? 'bg-white text-[#0f766e] shadow-xs font-black'
+                        ? 'bg-white text-[#243B6B] shadow-xs font-black'
                         : 'text-gray-600 hover:text-gray-900'
                     }`}
                   >
@@ -3833,7 +3833,7 @@ export default function HouseDonationsSection({
                     onClick={() => setIsCustomTargetHouse(true)}
                     className={`py-2 px-3 rounded-lg transition cursor-pointer flex items-center justify-center space-x-1.5 ${
                       isCustomTargetHouse
-                        ? 'bg-white text-[#0f766e] shadow-xs font-black'
+                        ? 'bg-white text-[#243B6B] shadow-xs font-black'
                         : 'text-gray-600 hover:text-gray-900'
                     }`}
                   >
@@ -3854,7 +3854,7 @@ export default function HouseDonationsSection({
                     <select
                       value={targetHouseForTransfer}
                       onChange={(e) => setTargetHouseForTransfer(e.target.value)}
-                      className="w-full px-3 py-2 bg-white border-2 border-emerald-300 focus:border-[#0f766e] rounded-xl text-xs font-black text-[#064e3b] focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                      className="w-full px-3 py-2 bg-white border-2 border-[#AEBED9] focus:border-[#243B6B] rounded-xl text-xs font-black text-[#17223B] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                     >
                       {dynamicHouses.map((h, i) => {
                         const isCurrent = h === (quickTransferDonor.houseName || selectedHouse);
@@ -3881,7 +3881,7 @@ export default function HouseDonationsSection({
                         value={houseSearchFilter}
                         onChange={(e) => setHouseSearchFilter(e.target.value)}
                         placeholder="দ্রুত বাড়ি খুঁজুন (নাম লিখুন)..."
-                        className="w-full pl-8 pr-8 py-1.5 bg-gray-50 border border-gray-300 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                        className="w-full pl-8 pr-8 py-1.5 bg-gray-50 border border-gray-300 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                       />
                       {houseSearchFilter && (
                         <button
@@ -3911,8 +3911,8 @@ export default function HouseDonationsSection({
                                 isCurrent
                                   ? 'bg-gray-100 text-gray-400 border-gray-200 cursor-not-allowed opacity-60'
                                   : isSelected
-                                  ? 'bg-[#0f766e] text-white border-[#0f766e] font-black shadow-xs'
-                                  : 'bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#064e3b] border-gray-200'
+                                  ? 'bg-[#243B6B] text-white border-[#243B6B] font-black shadow-xs'
+                                  : 'bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#17223B] border-gray-200'
                               }`}
                             >
                               <span className="truncate pr-1">
@@ -3931,8 +3931,8 @@ export default function HouseDonationsSection({
                 </div>
               ) : (
                 /* Mode 2: Custom New House */
-                <div className="space-y-2 p-3 bg-amber-50/60 rounded-xl border border-amber-200">
-                  <label className="block text-xs font-bold text-amber-900">
+                <div className="space-y-2 p-3 bg-[#FAF6EC]/60 rounded-xl border border-[#E6D5B0]">
+                  <label className="block text-xs font-bold text-[#593C08]">
                     নতুন বাড়ির নাম লিখুন:
                   </label>
                   <input
@@ -3940,7 +3940,7 @@ export default function HouseDonationsSection({
                     value={customTargetHouseName}
                     onChange={(e) => setCustomTargetHouseName(e.target.value)}
                     placeholder="যেমন: হাজী নুরুল হক সওদাগর বাড়ি"
-                    className="w-full px-3 py-2 bg-white border-2 border-amber-400 rounded-xl text-xs font-black text-[#064e3b] focus:outline-none focus:ring-2 focus:ring-[#0f766e]"
+                    className="w-full px-3 py-2 bg-white border-2 border-amber-400 rounded-xl text-xs font-black text-[#17223B] focus:outline-none focus:ring-2 focus:ring-[#243B6B]"
                     autoFocus
                   />
                   <p className="text-[11px] text-gray-600">
@@ -3951,12 +3951,12 @@ export default function HouseDonationsSection({
 
               {/* Navigation Option Checkbox */}
               <div className="pt-2 border-t border-gray-100">
-                <label className="flex items-center space-x-2 text-xs font-bold text-[#064e3b] cursor-pointer select-none">
+                <label className="flex items-center space-x-2 text-xs font-bold text-[#17223B] cursor-pointer select-none">
                   <input
                     type="checkbox"
                     checked={navigateAfterTransfer}
                     onChange={(e) => setNavigateAfterTransfer(e.target.checked)}
-                    className="rounded text-[#0f766e] focus:ring-[#0f766e] h-4 w-4 border-gray-300 cursor-pointer"
+                    className="rounded text-[#243B6B] focus:ring-[#243B6B] h-4 w-4 border-gray-300 cursor-pointer"
                   />
                   <span>স্থানান্তরের পর সরাসরি নতুন বাড়ির তালিকায় যান</span>
                 </label>
@@ -3968,7 +3968,7 @@ export default function HouseDonationsSection({
                 const current = quickTransferDonor.houseName || selectedHouse;
                 if (finalTarget && finalTarget !== current) {
                   return (
-                    <div className="p-2.5 bg-emerald-50 border border-emerald-200 rounded-xl text-xs text-[#064e3b] flex items-center space-x-2">
+                    <div className="p-2.5 bg-[#EDF1F8] border border-[#C9D4E8] rounded-xl text-xs text-[#17223B] flex items-center space-x-2">
                       <span className="text-base">🔄</span>
                       <span>
                         <strong>"{quickTransferDonor.donorName}"</strong>-কে <strong>"{current}"</strong> থেকে <strong>"{finalTarget}"</strong>-তে স্থানান্তর করা হবে।
@@ -3999,7 +3999,7 @@ export default function HouseDonationsSection({
                   (!isCustomTargetHouse && targetHouseForTransfer.trim() === (quickTransferDonor.houseName || selectedHouse))
                 }
                 onClick={handleExecuteQuickTransfer}
-                className="px-5 py-2 bg-[#0f766e] hover:bg-[#0d9488] disabled:opacity-50 disabled:cursor-not-allowed text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
+                className="px-5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] disabled:opacity-50 disabled:cursor-not-allowed text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
               >
                 {isTransferring ? (
                   <>

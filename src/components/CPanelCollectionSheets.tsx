@@ -601,14 +601,14 @@ export default function CPanelCollectionSheets({
   };
 
   return (
-    <div id="cpanel-collection-sheets-module" className="space-y-6 animate-fade-in text-[#3c3c3c]">
+    <div id="cpanel-collection-sheets-module" className="space-y-6 animate-fade-in text-[#2F343D]">
       {/* Header Banner */}
-      <div className="bg-gradient-to-r from-[#064e3b] via-[#0f766e] to-[#042f2e] rounded-2xl p-5 sm:p-6 text-white shadow-md relative overflow-hidden">
-        <div className="absolute right-0 top-0 w-64 h-64 bg-emerald-400/10 rounded-full blur-2xl pointer-events-none"></div>
+      <div className="bg-gradient-to-r from-[#10192B] via-[#18243E] to-[#233457] rounded-2xl p-5 sm:p-6 text-white shadow-md relative overflow-hidden">
+        <div className="absolute right-0 top-0 w-64 h-64 bg-[#3B5E9E]/10 rounded-full blur-2xl pointer-events-none"></div>
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-1.5">
             <div className="flex items-center space-x-2">
-              <span className="p-2 bg-emerald-500/20 border border-emerald-400/30 rounded-xl text-emerald-300">
+              <span className="p-2 bg-[#2E4B85]/20 border border-[#7E9CD0]/30 rounded-xl text-[#B8CBEB]">
                 <Building2 className="h-6 w-6" />
               </span>
               <div>
@@ -618,7 +618,7 @@ export default function CPanelCollectionSheets({
                     অফিসিয়াল কেন্দ্র
                   </span>
                 </h3>
-                <p className="text-xs text-emerald-100/90 font-light">
+                <p className="text-xs text-[#E6ECF6]/90 font-light">
                   সকল ধরনের বাড়ি ভিত্তিক চাঁদা আদায় শিট, চাঁদার রশিদ, A4 সাইজ PDF ও JPG ইমেজ ডাউনলোড করুন।
                 </p>
               </div>
@@ -626,7 +626,7 @@ export default function CPanelCollectionSheets({
           </div>
 
           {/* View Mode Switcher Pills */}
-          <div className="flex items-center gap-1.5 bg-black/30 p-1 rounded-xl border border-emerald-400/30 self-start md:self-auto shrink-0">
+          <div className="flex items-center gap-1.5 bg-black/30 p-1 rounded-xl border border-[#7E9CD0]/30 self-start md:self-auto shrink-0">
             <button
               id="cpanel-mode-sheets-btn"
               type="button"
@@ -662,27 +662,27 @@ export default function CPanelCollectionSheets({
         <div className="space-y-6">
           {/* Feedback Message Alert */}
           {feedbackMsg && (
-            <div className="p-3 bg-emerald-50 border border-emerald-300 text-[#064e3b] rounded-xl text-xs font-bold flex items-center justify-between animate-fade-in shadow-2xs">
+            <div className="p-3 bg-[#EDF1F8] border border-[#AEBED9] text-[#17223B] rounded-xl text-xs font-bold flex items-center justify-between animate-fade-in shadow-2xs">
               <div className="flex items-center space-x-2">
-                <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0" />
+                <CheckCircle2 className="h-4 w-4 text-[#243B6B] shrink-0" />
                 <span>{feedbackMsg}</span>
               </div>
             </div>
           )}
 
           {/* Controls Bar: House Selector, Year, Layout Mode, Actions */}
-          <div className="bg-white border border-[#cbd5e1] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+          <div className="bg-white border border-[#CFC9BC] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-3.5 items-center">
               {/* Primary House Selection with Navigation & Reordering */}
               <div className="md:col-span-5">
                 <div className="flex items-center justify-between mb-1">
-                  <label className="block text-[#0f766e] text-[11px] font-black uppercase tracking-wider">
+                  <label className="block text-[#243B6B] text-[11px] font-black uppercase tracking-wider">
                     মূল বাড়ি নির্বাচন করুন:
                   </label>
                   <button
                     type="button"
                     onClick={() => setShowReorderModal(true)}
-                    className="px-2 py-0.5 bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 rounded text-[10px] font-extrabold flex items-center space-x-1 cursor-pointer transition shadow-2xs"
+                    className="px-2 py-0.5 bg-[#FAF6EC] hover:bg-amber-100 text-[#593C08] border border-[#D8BE84] rounded text-[10px] font-extrabold flex items-center space-x-1 cursor-pointer transition shadow-2xs"
                     title="প্রিন্টের সুবিধার্থে বাড়ির ক্রম সাজান ও মুভ করুন"
                   >
                     <ListOrdered className="h-3 w-3" />
@@ -701,7 +701,7 @@ export default function CPanelCollectionSheets({
                         setSelectedHouse(dynamicHouses[curIdx - 1]);
                       }
                     }}
-                    className="p-2 bg-[#f8fafc] hover:bg-gray-100 border border-[#cbd5e1] rounded-xl text-gray-700 disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                    className="p-2 bg-[#F6F4EF] hover:bg-gray-100 border border-[#CFC9BC] rounded-xl text-gray-700 disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                     title="পূর্ববর্তী বাড়ি"
                   >
                     <ChevronLeft className="h-4 w-4" />
@@ -713,7 +713,7 @@ export default function CPanelCollectionSheets({
                       id="cpanel-house-select-main"
                       value={selectedHouse}
                       onChange={(e) => setSelectedHouse(e.target.value)}
-                      className="w-full px-3 py-2 bg-[#f8fafc] border-2 border-[#cbd5e1] focus:border-[#0f766e] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition shadow-2xs"
+                      className="w-full px-3 py-2 bg-[#F6F4EF] border-2 border-[#CFC9BC] focus:border-[#243B6B] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition shadow-2xs"
                     >
                       {dynamicHouses.map((h, i) => {
                         const count = yearFilteredTransactions.filter(
@@ -738,7 +738,7 @@ export default function CPanelCollectionSheets({
                         setSelectedHouse(dynamicHouses[curIdx + 1]);
                       }
                     }}
-                    className="p-2 bg-[#f8fafc] hover:bg-gray-100 border border-[#cbd5e1] rounded-xl text-gray-700 disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                    className="p-2 bg-[#F6F4EF] hover:bg-gray-100 border border-[#CFC9BC] rounded-xl text-gray-700 disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                     title="পরবর্তী বাড়ি"
                   >
                     <ChevronRight className="h-4 w-4" />
@@ -750,7 +750,7 @@ export default function CPanelCollectionSheets({
                       type="button"
                       disabled={dynamicHouses.indexOf(selectedHouse) <= 0}
                       onClick={() => handleMoveHouse(selectedHouse, 'up')}
-                      className="p-1 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-200 rounded disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                      className="p-1 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-200 rounded disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                       title="এই বাড়িটি ১ ধাপ উপরে তুলুন"
                     >
                       <ChevronUp className="h-3.5 w-3.5" />
@@ -759,7 +759,7 @@ export default function CPanelCollectionSheets({
                       type="button"
                       disabled={dynamicHouses.indexOf(selectedHouse) >= dynamicHouses.length - 1}
                       onClick={() => handleMoveHouse(selectedHouse, 'down')}
-                      className="p-1 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-200 rounded disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                      className="p-1 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-200 rounded disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                       title="এই বাড়িটি ১ ধাপ নিচে নামান"
                     >
                       <ChevronDown className="h-3.5 w-3.5" />
@@ -770,13 +770,13 @@ export default function CPanelCollectionSheets({
 
               {/* Year Selector */}
               <div className="md:col-span-2">
-                <label className="block text-[#0f766e] text-[11px] font-black uppercase tracking-wider mb-1">
+                <label className="block text-[#243B6B] text-[11px] font-black uppercase tracking-wider mb-1">
                   হিসাব বছর:
                 </label>
                 <select
                   value={selectedYear}
                   onChange={(e) => setSelectedYear(e.target.value)}
-                  className="w-full px-3 py-2 bg-[#f8fafc] border-2 border-[#cbd5e1] focus:border-[#0f766e] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition"
+                  className="w-full px-3 py-2 bg-[#F6F4EF] border-2 border-[#CFC9BC] focus:border-[#243B6B] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition"
                 >
                   <option value="2027">২০২৭ খ্রি.</option>
                   <option value="2026">২০২৬ খ্রি.</option>
@@ -788,17 +788,17 @@ export default function CPanelCollectionSheets({
 
               {/* Format Layout Switcher (Single vs Dual) */}
               <div className="md:col-span-2">
-                <label className="block text-[#0f766e] text-[11px] font-black uppercase tracking-wider mb-1">
+                <label className="block text-[#243B6B] text-[11px] font-black uppercase tracking-wider mb-1">
                   শিট লেআউট:
                 </label>
-                <div className="grid grid-cols-2 gap-1 bg-[#f1f5f9] p-1 rounded-xl border border-[#cbd5e1]">
+                <div className="grid grid-cols-2 gap-1 bg-[#EDE9E0] p-1 rounded-xl border border-[#CFC9BC]">
                   <button
                     type="button"
                     onClick={() => setSheetLayout('single')}
                     className={`py-1.5 rounded-lg text-[10px] font-black transition cursor-pointer text-center ${
                       sheetLayout === 'single'
-                        ? 'bg-[#0f766e] text-white shadow-xs'
-                        : 'text-gray-600 hover:text-[#064e3b]'
+                        ? 'bg-[#243B6B] text-white shadow-xs'
+                        : 'text-gray-600 hover:text-[#17223B]'
                     }`}
                   >
                     একক বাড়ি
@@ -808,8 +808,8 @@ export default function CPanelCollectionSheets({
                     onClick={() => setSheetLayout('dual')}
                     className={`py-1.5 rounded-lg text-[10px] font-black transition cursor-pointer text-center ${
                       sheetLayout === 'dual'
-                        ? 'bg-[#0f766e] text-white shadow-xs'
-                        : 'text-gray-600 hover:text-[#064e3b]'
+                        ? 'bg-[#243B6B] text-white shadow-xs'
+                        : 'text-gray-600 hover:text-[#17223B]'
                     }`}
                   >
                     ২টি বাড়ি
@@ -820,13 +820,13 @@ export default function CPanelCollectionSheets({
               {/* Dual House Second Selection if dual mode is on */}
               {sheetLayout === 'dual' && (
                 <div className="md:col-span-3">
-                  <label className="block text-[#0f766e] text-[11px] font-black uppercase tracking-wider mb-1">
+                  <label className="block text-[#243B6B] text-[11px] font-black uppercase tracking-wider mb-1">
                     ২য় বাড়ি নির্বাচন:
                   </label>
                   <select
                     value={secondHouseForDual}
                     onChange={(e) => setSecondHouseForDual(e.target.value)}
-                    className="w-full px-3 py-2 bg-[#f8fafc] border-2 border-[#cbd5e1] focus:border-[#0f766e] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition"
+                    className="w-full px-3 py-2 bg-[#F6F4EF] border-2 border-[#CFC9BC] focus:border-[#243B6B] rounded-xl text-xs font-bold text-gray-800 focus:outline-none transition"
                   >
                     {dynamicHouses
                       .filter((h) => h !== selectedHouse)
@@ -841,14 +841,14 @@ export default function CPanelCollectionSheets({
             </div>
 
             {/* Quick Export & Print Action Buttons Bar */}
-            <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#e2e8f0]">
+            <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#E4DFD4]">
               {/* Summary Stats on Left */}
               <div className="flex items-center gap-3 text-xs font-bold text-gray-700 flex-wrap">
-                <span className="bg-emerald-50 text-[#064e3b] border border-emerald-200 px-2.5 py-1 rounded-lg">
-                  মোট দাতা: <span className="font-black text-[#0f766e]">{toBanglaNum(houseSummaryStats.totalDonors)} জন</span>
+                <span className="bg-[#EDF1F8] text-[#17223B] border border-[#C9D4E8] px-2.5 py-1 rounded-lg">
+                  মোট দাতা: <span className="font-black text-[#243B6B]">{toBanglaNum(houseSummaryStats.totalDonors)} জন</span>
                 </span>
-                <span className="bg-amber-50 text-amber-900 border border-amber-200 px-2.5 py-1 rounded-lg">
-                  নগদ আদায়: <span className="font-black text-amber-700">৳ {toBanglaNum(houseSummaryStats.totalCash.toLocaleString('bn-BD'))}/-</span>
+                <span className="bg-[#FAF6EC] text-[#593C08] border border-[#E6D5B0] px-2.5 py-1 rounded-lg">
+                  নগদ আদায়: <span className="font-black text-[#825D1D]">৳ {toBanglaNum(houseSummaryStats.totalCash.toLocaleString('bn-BD'))}/-</span>
                 </span>
                 {houseSummaryStats.itemDonors > 0 && (
                   <span className="bg-purple-50 text-purple-900 border border-purple-200 px-2.5 py-1 rounded-lg">
@@ -864,7 +864,7 @@ export default function CPanelCollectionSheets({
                   type="button"
                   onClick={handleDownloadSheetPDF}
                   disabled={isExportingPdf}
-                  className="px-4 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white text-xs font-bold rounded-xl shadow-xs transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
+                  className="px-4 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white text-xs font-bold rounded-xl shadow-xs transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
                 >
                   <Download className={`h-4 w-4 ${isExportingPdf ? 'animate-bounce' : ''}`} />
                   <span>{isExportingPdf ? 'PDF তৈরি হচ্ছে...' : 'A4 PDF ডাউনলোড'}</span>
@@ -898,9 +898,9 @@ export default function CPanelCollectionSheets({
                   id="cpanel-print-sheet-direct-btn"
                   type="button"
                   onClick={handleDirectPrint}
-                  className="px-3.5 py-2 bg-white hover:bg-[#f1f5f9] text-gray-800 text-xs font-bold rounded-xl border border-[#cbd5e1] shadow-xs transition flex items-center space-x-1.5 cursor-pointer"
+                  className="px-3.5 py-2 bg-white hover:bg-[#EDE9E0] text-gray-800 text-xs font-bold rounded-xl border border-[#CFC9BC] shadow-xs transition flex items-center space-x-1.5 cursor-pointer"
                 >
-                  <Printer className="h-4 w-4 text-[#0f766e]" />
+                  <Printer className="h-4 w-4 text-[#243B6B]" />
                   <span>সরাসরি প্রিন্ট</span>
                 </button>
               </div>
@@ -908,7 +908,7 @@ export default function CPanelCollectionSheets({
           </div>
 
           {/* Live Document Preview Card */}
-          <div className="bg-[#f1f5f9] p-3 sm:p-6 rounded-2xl border border-[#cbd5e1] shadow-inner flex justify-center overflow-x-auto">
+          <div className="bg-[#EDE9E0] p-3 sm:p-6 rounded-2xl border border-[#CFC9BC] shadow-inner flex justify-center overflow-x-auto">
             {/* Ink-Friendly Clean Official Sheet */}
             <div
               id="admin-cpanel-sheet-print-area"
@@ -1410,7 +1410,7 @@ export default function CPanelCollectionSheets({
       {activeViewMode === 'receipts' && (
         <div className="space-y-4">
           {/* Search & Filter Bar */}
-          <div className="bg-white border border-[#cbd5e1] rounded-2xl p-4 sm:p-5 shadow-sm">
+          <div className="bg-white border border-[#CFC9BC] rounded-2xl p-4 sm:p-5 shadow-sm">
             <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
               <div className="relative w-full sm:w-80">
                 <Search className="absolute left-3.5 top-2.5 h-4 w-4 text-gray-400" />
@@ -1420,12 +1420,12 @@ export default function CPanelCollectionSheets({
                   placeholder="দাতার নাম, বাড়ি বা রশিদ নং দিয়ে খুঁজুন..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-9 pr-4 py-2 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-xs text-gray-800 focus:outline-none focus:border-[#0f766e] transition"
+                  className="w-full pl-9 pr-4 py-2 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-xs text-gray-800 focus:outline-none focus:border-[#243B6B] transition"
                 />
               </div>
 
               <div className="flex items-center gap-2 w-full sm:w-auto justify-between sm:justify-end">
-                <span className="text-xs font-bold text-[#064e3b] bg-emerald-50 px-3 py-1.5 rounded-xl border border-emerald-200">
+                <span className="text-xs font-bold text-[#17223B] bg-[#EDF1F8] px-3 py-1.5 rounded-xl border border-[#C9D4E8]">
                   মোট রশিদ: {toBanglaNum(filteredReceiptTransactions.length)}টি
                 </span>
               </div>
@@ -1433,11 +1433,11 @@ export default function CPanelCollectionSheets({
           </div>
 
           {/* Receipts Table Grid */}
-          <div className="bg-white border border-[#cbd5e1] rounded-2xl shadow-sm overflow-hidden">
+          <div className="bg-white border border-[#CFC9BC] rounded-2xl shadow-sm overflow-hidden">
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs">
                 <thead>
-                  <tr className="bg-[#f1f5f9] text-[#064e3b] font-black border-b border-[#cbd5e1]">
+                  <tr className="bg-[#EDE9E0] text-[#17223B] font-black border-b border-[#CFC9BC]">
                     <th className="py-3 px-3 w-12 text-center">ক্র.</th>
                     <th className="py-3 px-3">রশিদ নং</th>
                     <th className="py-3 px-3">চাঁদাদাতার নাম</th>
@@ -1447,7 +1447,7 @@ export default function CPanelCollectionSheets({
                     <th className="py-3 px-3 text-center w-36">রশিদ অ্যাকশন</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#e2e8f0]">
+                <tbody className="divide-y divide-[#E4DFD4]">
                   {filteredReceiptTransactions.length === 0 ? (
                     <tr>
                       <td colSpan={7} className="py-8 text-center text-gray-400 italic">
@@ -1456,11 +1456,11 @@ export default function CPanelCollectionSheets({
                     </tr>
                   ) : (
                     filteredReceiptTransactions.map((t, idx) => (
-                      <tr key={t.id} className="hover:bg-[#f8fafc] transition">
+                      <tr key={t.id} className="hover:bg-[#F6F4EF] transition">
                         <td className="py-3 px-3 text-center font-bold text-gray-500">
                           {toBanglaNum(idx + 1)}
                         </td>
-                        <td className="py-3 px-3 font-black text-[#0f766e]">
+                        <td className="py-3 px-3 font-black text-[#243B6B]">
                           {t.receiptNo ? `#${toBanglaNum(t.receiptNo)}` : 'স্বয়ংক্রিয়'}
                         </td>
                         <td className="py-3 px-3 font-bold text-gray-900">
@@ -1469,7 +1469,7 @@ export default function CPanelCollectionSheets({
                         <td className="py-3 px-3">
                           <span className="font-semibold text-gray-700">{t.houseName || 'সরাসরি জমা'}</span>
                         </td>
-                        <td className="py-3 px-3 text-right font-black text-emerald-800">
+                        <td className="py-3 px-3 text-right font-black text-[#17223B]">
                           {t.donationType === 'item' || t.itemName ? (
                             <span className="text-purple-700 font-bold">📦 {t.itemName}</span>
                           ) : (
@@ -1486,7 +1486,7 @@ export default function CPanelCollectionSheets({
                               setSelectedDonorForReceipt(t);
                               setShowReceiptModal(true);
                             }}
-                            className="px-3 py-1.5 bg-[#0f766e] hover:bg-[#0d9488] text-white text-[11px] font-bold rounded-lg shadow-xs transition flex items-center justify-center space-x-1 w-full cursor-pointer"
+                            className="px-3 py-1.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white text-[11px] font-bold rounded-lg shadow-xs transition flex items-center justify-center space-x-1 w-full cursor-pointer"
                           >
                             <Receipt className="h-3.5 w-3.5" />
                             <span>রশিদ ভিউ ও প্রিন্ট</span>
@@ -1505,15 +1505,15 @@ export default function CPanelCollectionSheets({
       {/* ================= HOUSE REORDER & MOVE MANAGER MODAL ================= */}
       {showReorderModal && (
         <div className="fixed inset-0 z-[110] flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs overflow-y-auto">
-          <div className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full p-5 sm:p-6 space-y-4 relative border border-[#cbd5e1]">
+          <div className="bg-white rounded-2xl shadow-2xl max-w-2xl w-full p-5 sm:p-6 space-y-4 relative border border-[#CFC9BC]">
             {/* Header */}
             <div className="flex justify-between items-start border-b border-gray-100 pb-3">
               <div className="flex items-center space-x-2.5">
-                <div className="p-2.5 bg-[#0f766e]/10 text-[#0f766e] rounded-xl">
+                <div className="p-2.5 bg-[#243B6B]/10 text-[#243B6B] rounded-xl">
                   <ListOrdered className="h-6 w-6" />
                 </div>
                 <div>
-                  <h3 className="text-base font-black text-[#064e3b]">
+                  <h3 className="text-base font-black text-[#17223B]">
                     বাড়ির ক্রম সাজান ও মুভ ম্যানেজার
                   </h3>
                   <p className="text-[11px] text-gray-500 font-medium">
@@ -1530,7 +1530,7 @@ export default function CPanelCollectionSheets({
             </div>
 
             {/* Instruction Banner */}
-            <div className="p-3 bg-[#f0fdf4] border border-[#bbf7d0] rounded-xl text-xs text-[#166534] flex items-center justify-between">
+            <div className="p-3 bg-[#EDF1F8] border border-[#C9D4E8] rounded-xl text-xs text-[#1C3461] flex items-center justify-between">
               <div className="flex items-center space-x-2">
                 <span className="font-bold">💡 টিপস:</span>
                 <span>তীর চিহ্নে (⬆/⬇) ক্লিক করে যেকোনো বাড়ির অবস্থান পরিবর্তন করুন। পরিবর্তন সাথে সাথে কালেকশন শিটে প্রয়োগ হবে।</span>
@@ -1549,10 +1549,10 @@ export default function CPanelCollectionSheets({
                 return (
                   <div
                     key={house}
-                    className="flex items-center justify-between p-2.5 bg-gray-50/70 hover:bg-emerald-50/40 rounded-xl border border-gray-200/80 transition"
+                    className="flex items-center justify-between p-2.5 bg-gray-50/70 hover:bg-[#EDF1F8]/40 rounded-xl border border-gray-200/80 transition"
                   >
                     <div className="flex items-center space-x-3 min-w-0">
-                      <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#0f766e] text-white text-xs font-black shrink-0 shadow-2xs">
+                      <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#243B6B] text-white text-xs font-black shrink-0 shadow-2xs">
                         {toBanglaNum(index + 1)}
                       </span>
                       <div className="min-w-0">
@@ -1572,7 +1572,7 @@ export default function CPanelCollectionSheets({
                         type="button"
                         disabled={isFirst}
                         onClick={() => handleMoveHouseToExtreme(house, 'top')}
-                        className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                        className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                         title="একদম শীর্ষে নিয়ে যান"
                       >
                         <ArrowUp className="h-3 w-3" />
@@ -1584,7 +1584,7 @@ export default function CPanelCollectionSheets({
                         type="button"
                         disabled={isFirst}
                         onClick={() => handleMoveHouse(house, 'up')}
-                        className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                        className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                         title="১ ধাপ উপরে তুলুন"
                       >
                         <ChevronUp className="h-4 w-4" />
@@ -1595,7 +1595,7 @@ export default function CPanelCollectionSheets({
                         type="button"
                         disabled={isLast}
                         onClick={() => handleMoveHouse(house, 'down')}
-                        className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
+                        className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer"
                         title="১ ধাপ নিচে নামান"
                       >
                         <ChevronDown className="h-4 w-4" />
@@ -1606,7 +1606,7 @@ export default function CPanelCollectionSheets({
                         type="button"
                         disabled={isLast}
                         onClick={() => handleMoveHouseToExtreme(house, 'bottom')}
-                        className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                        className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-30 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                         title="একদম নিচে নিয়ে যান"
                       >
                         <ArrowDown className="h-3 w-3" />
@@ -1632,7 +1632,7 @@ export default function CPanelCollectionSheets({
               <button
                 type="button"
                 onClick={() => setShowReorderModal(false)}
-                className="px-5 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
+                className="px-5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
               >
                 <Check className="h-4 w-4" />
                 <span>সম্পন্ন / বন্ধ করুন</span>
@@ -1645,18 +1645,18 @@ export default function CPanelCollectionSheets({
       {/* ================= DONOR REORDER & MOVE MODAL ================= */}
       {showDonorReorderModal && (
         <div className="fixed inset-0 z-[110] flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs overflow-y-auto">
-          <div className="bg-white rounded-2xl shadow-2xl max-w-xl w-full overflow-hidden border border-amber-200 flex flex-col max-h-[90vh]">
+          <div className="bg-white rounded-2xl shadow-2xl max-w-xl w-full overflow-hidden border border-[#E6D5B0] flex flex-col max-h-[90vh]">
             {/* Header */}
-            <div className="bg-gradient-to-r from-[#064e3b] via-[#0f766e] to-[#064e3b] text-white px-5 py-4 flex items-center justify-between shadow-xs">
+            <div className="bg-gradient-to-r from-[#10192B] via-[#18243E] to-[#17223B] text-white px-5 py-4 flex items-center justify-between shadow-xs">
               <div className="flex items-center space-x-2.5">
                 <div className="p-2 bg-white/15 backdrop-blur-xs rounded-xl border border-white/20">
-                  <ArrowUpDown className="h-5 w-5 text-amber-300" />
+                  <ArrowUpDown className="h-5 w-5 text-[#E2C27D]" />
                 </div>
                 <div>
                   <h3 className="text-base font-black leading-tight">
                     চাঁদাদাতার ক্রম পরিবর্তন (উপরে / নিচে মুভ)
                   </h3>
-                  <p className="text-[11px] text-emerald-100 font-light mt-0.5">
+                  <p className="text-[11px] text-[#E6ECF6] font-light mt-0.5">
                     প্রিন্ট ও কালেকশন শিটের আগে দাতার নামের ক্রম সাজান
                   </p>
                 </div>
@@ -1674,12 +1674,12 @@ export default function CPanelCollectionSheets({
             {/* Target House Switcher */}
             <div className="p-3 bg-gray-50 border-b border-gray-200 flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center space-x-2">
-                <Home className="h-4 w-4 text-[#0f766e]" />
+                <Home className="h-4 w-4 text-[#243B6B]" />
                 <span className="text-xs font-bold text-gray-700">বাড়ি নির্বাচন:</span>
                 <select
                   value={donorReorderTargetHouse || selectedHouse}
                   onChange={(e) => setDonorReorderTargetHouse(e.target.value)}
-                  className="bg-white border border-gray-300 rounded-lg px-2.5 py-1 text-xs font-black text-[#064e3b] focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                  className="bg-white border border-gray-300 rounded-lg px-2.5 py-1 text-xs font-black text-[#17223B] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                 >
                   {dynamicHouses.map((h) => (
                     <option key={h} value={h}>
@@ -1699,7 +1699,7 @@ export default function CPanelCollectionSheets({
             </div>
 
             {/* Instruction Tip */}
-            <div className="px-4 py-2 bg-amber-50/80 border-b border-amber-200 text-xs text-amber-900 flex items-center justify-between">
+            <div className="px-4 py-2 bg-[#FAF6EC]/80 border-b border-[#E6D5B0] text-xs text-[#593C08] flex items-center justify-between">
               <div className="flex items-center space-x-1.5">
                 <span className="font-bold">💡 টিপস:</span>
                 <span>⬆ বা ⬇ বাটনে ক্লিক করে দাতার নাম উপরে বা নিচে নামান। এই ক্রমেই কালেকশন শিট প্রিন্ট ও ডাউনলোড হবে।</span>
@@ -1730,10 +1730,10 @@ export default function CPanelCollectionSheets({
                   return (
                     <div
                       key={donor.id}
-                      className="pt-2 pb-2 first:pt-0 flex items-center justify-between gap-2 hover:bg-emerald-50/30 px-2 rounded-xl transition"
+                      className="pt-2 pb-2 first:pt-0 flex items-center justify-between gap-2 hover:bg-[#EDF1F8]/30 px-2 rounded-xl transition"
                     >
                       <div className="flex items-center space-x-2.5 min-w-0">
-                        <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#0f766e] text-white text-xs font-black shrink-0 shadow-2xs">
+                        <span className="w-7 h-7 flex items-center justify-center rounded-lg bg-[#243B6B] text-white text-xs font-black shrink-0 shadow-2xs">
                           {toBanglaNum(index + 1)}
                         </span>
                         <div className="min-w-0">
@@ -1742,11 +1742,11 @@ export default function CPanelCollectionSheets({
                           </span>
                           <div className="flex items-center space-x-2 text-[10px] text-gray-500 font-medium">
                             {donor.donationType === 'item' || donor.itemName ? (
-                              <span className="text-amber-800 font-bold bg-amber-50 px-1 rounded">
+                              <span className="text-[#704D0D] font-bold bg-[#FAF6EC] px-1 rounded">
                                 📦 {donor.itemName}
                               </span>
                             ) : (
-                              <span className="text-[#0f766e] font-black">
+                              <span className="text-[#243B6B] font-black">
                                 ৳ {toBanglaNum(donor.amount.toLocaleString('bn-BD'))}
                               </span>
                             )}
@@ -1764,7 +1764,7 @@ export default function CPanelCollectionSheets({
                           type="button"
                           disabled={isFirst}
                           onClick={() => handleMoveDonorToExtreme(donor.id, 'top', currentHouse)}
-                          className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                          className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                           title="একদম শীর্ষে নিয়ে যান"
                         >
                           <ArrowUp className="h-3 w-3" />
@@ -1776,7 +1776,7 @@ export default function CPanelCollectionSheets({
                           type="button"
                           disabled={isFirst}
                           onClick={() => handleMoveDonor(donor.id, 'up', currentHouse)}
-                          className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
+                          className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
                           title="১ ধাপ উপরে তুলুন"
                         >
                           <ChevronUp className="h-4 w-4" />
@@ -1787,7 +1787,7 @@ export default function CPanelCollectionSheets({
                           type="button"
                           disabled={isLast}
                           onClick={() => handleMoveDonor(donor.id, 'down', currentHouse)}
-                          className="p-1.5 bg-white hover:bg-emerald-50 text-gray-700 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
+                          className="p-1.5 bg-white hover:bg-[#EDF1F8] text-gray-700 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer"
                           title="১ ধাপ নিচে নামান"
                         >
                           <ChevronDown className="h-4 w-4" />
@@ -1798,7 +1798,7 @@ export default function CPanelCollectionSheets({
                           type="button"
                           disabled={isLast}
                           onClick={() => handleMoveDonorToExtreme(donor.id, 'bottom', currentHouse)}
-                          className="px-2 py-1 bg-white hover:bg-emerald-50 text-gray-600 hover:text-[#0f766e] border border-gray-300 hover:border-emerald-300 rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
+                          className="px-2 py-1 bg-white hover:bg-[#EDF1F8] text-gray-600 hover:text-[#243B6B] border border-gray-300 hover:border-[#AEBED9] rounded-lg text-[10px] font-bold disabled:opacity-25 disabled:cursor-not-allowed transition cursor-pointer flex items-center space-x-0.5"
                           title="একদম নিচে নিয়ে যান"
                         >
                           <ArrowDown className="h-3 w-3" />
@@ -1825,7 +1825,7 @@ export default function CPanelCollectionSheets({
               <button
                 type="button"
                 onClick={() => setShowDonorReorderModal(false)}
-                className="px-5 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
+                className="px-5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-black rounded-xl text-xs transition shadow-md cursor-pointer flex items-center space-x-1.5"
               >
                 <Check className="h-4 w-4" />
                 <span>সম্পন্ন / শিট দেখুন</span>

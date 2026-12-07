@@ -456,32 +456,32 @@ export default function FinanceSection({
   };
 
   return (
-    <div id="finance-section" className="space-y-8 pb-16 animate-fade-in print:p-0 text-[#3c3c3c]">
+    <div id="finance-section" className="space-y-8 pb-16 animate-fade-in print:p-0 text-[#2F343D]">
       {/* Title & Organization Header */}
       <div className="text-center max-w-3xl mx-auto space-y-2 print:hidden">
-        <span className="text-xs sm:text-sm font-bold tracking-wider text-[#0f766e] uppercase bg-[#0f766e]/10 px-3.5 py-1 rounded-full border border-[#cbd5e1]">
+        <span className="text-xs sm:text-sm font-bold tracking-wider text-[#243B6B] uppercase bg-[#243B6B]/10 px-3.5 py-1 rounded-full border border-[#CFC9BC]">
           আর্থিক ব্যবস্থাপনা ও রিয়েল-টাইম খতিয়ান কেন্দ্র
         </span>
-        <h2 className="text-2xl sm:text-3xl font-black text-[#064e3b] tracking-tight">
+        <h2 className="text-2xl sm:text-3xl font-black text-[#17223B] tracking-tight">
           তহবিল ও আয়-ব্যয় অডিট বিভাগ
         </h2>
-        <div className="h-0.5 w-24 bg-gradient-to-r from-transparent via-[#d97706] to-transparent mx-auto mt-2"></div>
-        <p className="text-[#3c3c3c]/80 text-xs sm:text-sm leading-relaxed font-light pt-1">
+        <div className="h-0.5 w-24 bg-gradient-to-r from-transparent via-[#A97D32] to-transparent mx-auto mt-2"></div>
+        <p className="text-[#2F343D]/80 text-xs sm:text-sm leading-relaxed font-light pt-1">
           হিসাবের শতভাগ স্বচ্ছতা বজায় রাখতে পরিষদের <b>কেন্দ্রীয় ম্যানুয়াল আয়-ব্যয় পোস্টিং</b> এবং <b>পাড়া/বাড়ি ভিত্তিক চাঁদা কালেকশন</b> সম্পূর্ণ আলাদা দুইটি স্বতন্ত্র বিভাগে হিসাবায়ন করা হয়েছে।
         </p>
       </div>
 
       {/* Admin Quick Visibility Control Banner */}
       {isAdminLoggedIn && (
-        <div className="bg-gradient-to-r from-[#064e3b] to-[#0f766e] text-white p-4 sm:p-5 rounded-2xl shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border border-emerald-700 print:hidden">
+        <div className="bg-gradient-to-r from-[#17223B] to-[#243B6B] text-white p-4 sm:p-5 rounded-2xl shadow-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border border-[#2F4B85] print:hidden">
           <div className="flex items-center space-x-3.5">
-            <div className={`p-2.5 rounded-xl shrink-0 ${isFinancePublic ? 'bg-emerald-400/20 text-emerald-300 border border-emerald-400/30' : 'bg-amber-400/20 text-amber-300 border border-amber-400/30'}`}>
+            <div className={`p-2.5 rounded-xl shrink-0 ${isFinancePublic ? 'bg-[#3B5E9E]/20 text-[#B8CBEB] border border-[#7E9CD0]/30' : 'bg-amber-400/20 text-[#E2C27D] border border-amber-400/30'}`}>
               {isFinancePublic ? <CheckCircle2 className="h-6 w-6" /> : <Lock className="h-6 w-6" />}
             </div>
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-emerald-200">পাবলিক ভিজিবিলিটি স্ট্যাটাস</span>
-                <span className={`text-[11px] font-black px-2.5 py-0.5 rounded-full ${isFinancePublic ? 'bg-emerald-500 text-white' : 'bg-amber-500 text-slate-950 font-extrabold'}`}>
+                <span className="text-xs font-bold uppercase tracking-wider text-[#D4E0F5]">পাবলিক ভিজিবিলিটি স্ট্যাটাস</span>
+                <span className={`text-[11px] font-black px-2.5 py-0.5 rounded-full ${isFinancePublic ? 'bg-[#2E4B85] text-white' : 'bg-amber-500 text-slate-950 font-extrabold'}`}>
                   {isFinancePublic ? '🟢 সবার জন্য উন্মুক্ত (Public Approved)' : '🔒 অ্যাডমিন সংরক্ষিত (Restricted)'}
                 </span>
               </div>
@@ -500,7 +500,7 @@ export default function FinanceSection({
               className={`px-5 py-2.5 rounded-xl text-xs font-extrabold shadow-sm transition cursor-pointer flex items-center space-x-2 shrink-0 ${
                 isFinancePublic
                   ? 'bg-amber-400 hover:bg-amber-300 text-slate-950'
-                  : 'bg-emerald-400 hover:bg-emerald-300 text-slate-950'
+                  : 'bg-[#3B5E9E] hover:bg-[#C9D4E8] text-slate-950'
               }`}
             >
               {isFinancePublic ? (
@@ -522,14 +522,14 @@ export default function FinanceSection({
       {/* ========================================================================= */}
       {/* 🌟 CRITICAL USER DIRECTIVE: দুইটা হিসাব পদ্ধতি আলাদা বিভাগে হিসাবে দেখাবেন 🌟 */}
       {/* ========================================================================= */}
-      <div className="bg-white border-2 border-[#cbd5e1] rounded-3xl p-3 sm:p-4 shadow-sm space-y-3 print:hidden">
-        <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-3 border-b border-slate-200 pb-3">
+      <div className="bg-white border-2 border-[#CFC9BC] rounded-3xl p-3 sm:p-4 shadow-sm space-y-3 print:hidden">
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-3 border-b border-[#E4DFD4] pb-3">
           <div className="flex items-center space-x-2">
-            <span className="p-2 bg-[#0f766e]/10 text-[#0f766e] rounded-xl">
+            <span className="p-2 bg-[#243B6B]/10 text-[#243B6B] rounded-xl">
               <Layers className="h-5 w-5" />
             </span>
             <div>
-              <h3 className="text-sm sm:text-base font-extrabold text-[#064e3b]">
+              <h3 className="text-sm sm:text-base font-extrabold text-[#17223B]">
                 হিসাব পদ্ধতি ও বিভাগ নির্বাচন (Accounting Divisions)
               </h3>
               <p className="text-[11px] text-gray-500 font-medium">
@@ -545,7 +545,7 @@ export default function FinanceSection({
               id="global-finance-year-filter"
               value={selectedYear}
               onChange={(e) => setSelectedYear(e.target.value)}
-              className="flex-1 md:flex-none px-3.5 py-2 bg-[#f8fafc] border-2 border-[#0f766e]/30 rounded-xl text-xs sm:text-sm font-bold text-[#064e3b] focus:outline-none focus:border-[#0f766e] cursor-pointer"
+              className="flex-1 md:flex-none px-3.5 py-2 bg-[#F6F4EF] border-2 border-[#243B6B]/30 rounded-xl text-xs sm:text-sm font-bold text-[#17223B] focus:outline-none focus:border-[#243B6B] cursor-pointer"
             >
               <option value="2027">২০২৭ খ্রি. অর্থবছর</option>
               <option value="2026">২০২৬ খ্রি. অর্থবছর</option>
@@ -566,22 +566,22 @@ export default function FinanceSection({
             onClick={() => setActiveDivision('manual-ledger')}
             className={`p-3.5 rounded-2xl text-left transition-all border cursor-pointer relative ${
               activeDivision === 'manual-ledger'
-                ? 'bg-[#0f766e] text-white border-[#064e3b] shadow-md scale-[1.01]'
-                : 'bg-[#f8fafc] hover:bg-slate-100 text-slate-800 border-slate-200'
+                ? 'bg-[#243B6B] text-white border-[#17223B] shadow-md scale-[1.01]'
+                : 'bg-[#F6F4EF] hover:bg-[#EDE9E0] text-[#1A2420] border-[#E4DFD4]'
             }`}
           >
             <div className="flex items-center justify-between mb-1.5">
               <span className="inline-flex items-center space-x-1.5 font-black text-xs sm:text-sm">
-                <FileSpreadsheet className={`h-4 w-4 ${activeDivision === 'manual-ledger' ? 'text-amber-300' : 'text-[#0f766e]'}`} />
+                <FileSpreadsheet className={`h-4 w-4 ${activeDivision === 'manual-ledger' ? 'text-[#E2C27D]' : 'text-[#243B6B]'}`} />
                 <span>বিভাগ ১: ম্যানুয়াল আয়-ব্যয় পোস্টিং</span>
               </span>
               <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full ${
-                activeDivision === 'manual-ledger' ? 'bg-white/20 text-white' : 'bg-emerald-100 text-emerald-900'
+                activeDivision === 'manual-ledger' ? 'bg-white/20 text-white' : 'bg-[#E6ECF6] text-[#10192B]'
               }`}>
                 কেন্দ্রীয় লেজার
               </span>
             </div>
-            <p className={`text-[11px] leading-relaxed font-light ${activeDivision === 'manual-ledger' ? 'text-emerald-50' : 'text-gray-500'}`}>
+            <p className={`text-[11px] leading-relaxed font-light ${activeDivision === 'manual-ledger' ? 'text-[#E6ECF6]' : 'text-gray-500'}`}>
               কেন্দ্রীয় সাধারণ আয়, দান এবং মাহফিলের কেন্দ্রীয় খরচ (মঞ্চ, মাইক, অতিথি হাদিয়া, তাবাররুক ইত্যাদি ভাউচার)।
             </p>
           </button>
@@ -593,22 +593,22 @@ export default function FinanceSection({
             onClick={() => setActiveDivision('house-accounting')}
             className={`p-3.5 rounded-2xl text-left transition-all border cursor-pointer relative ${
               activeDivision === 'house-accounting'
-                ? 'bg-[#064e3b] text-white border-[#064e3b] shadow-md scale-[1.01]'
-                : 'bg-[#f8fafc] hover:bg-slate-100 text-slate-800 border-slate-200'
+                ? 'bg-[#17223B] text-white border-[#17223B] shadow-md scale-[1.01]'
+                : 'bg-[#F6F4EF] hover:bg-[#EDE9E0] text-[#1A2420] border-[#E4DFD4]'
             }`}
           >
             <div className="flex items-center justify-between mb-1.5">
               <span className="inline-flex items-center space-x-1.5 font-black text-xs sm:text-sm">
-                <Building2 className={`h-4 w-4 ${activeDivision === 'house-accounting' ? 'text-amber-300' : 'text-[#064e3b]'}`} />
+                <Building2 className={`h-4 w-4 ${activeDivision === 'house-accounting' ? 'text-[#E2C27D]' : 'text-[#17223B]'}`} />
                 <span>বিভাগ ২: বাড়ি ভিত্তিক আয়-ব্যয়ের হিসাব</span>
               </span>
               <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full ${
-                activeDivision === 'house-accounting' ? 'bg-white/20 text-white' : 'bg-amber-100 text-amber-900'
+                activeDivision === 'house-accounting' ? 'bg-white/20 text-white' : 'bg-amber-100 text-[#593C08]'
               }`}>
                 পাড়া চাঁদা কালেকশন
               </span>
             </div>
-            <p className={`text-[11px] leading-relaxed font-light ${activeDivision === 'house-accounting' ? 'text-emerald-50' : 'text-gray-500'}`}>
+            <p className={`text-[11px] leading-relaxed font-light ${activeDivision === 'house-accounting' ? 'text-[#E6ECF6]' : 'text-gray-500'}`}>
               গ্রামের প্রতিটি বাড়ি (যেমন বৈদ্য বাড়ী, সওদাগর বাড়ী) ও পরিবারসমূহের নিকট থেকে উত্তোলিত চাঁদা ও দাতার তালিকা।
             </p>
           </button>
@@ -620,13 +620,13 @@ export default function FinanceSection({
             onClick={() => setActiveDivision('audit-comparison')}
             className={`p-3.5 rounded-2xl text-left transition-all border cursor-pointer relative ${
               activeDivision === 'audit-comparison'
-                ? 'bg-[#d97706] text-white border-[#b45309] shadow-md scale-[1.01]'
-                : 'bg-[#f8fafc] hover:bg-slate-100 text-slate-800 border-slate-200'
+                ? 'bg-[#A97D32] text-white border-[#825D1D] shadow-md scale-[1.01]'
+                : 'bg-[#F6F4EF] hover:bg-[#EDE9E0] text-[#1A2420] border-[#E4DFD4]'
             }`}
           >
             <div className="flex items-center justify-between mb-1.5">
               <span className="inline-flex items-center space-x-1.5 font-black text-xs sm:text-sm">
-                <ShieldCheck className={`h-4 w-4 ${activeDivision === 'audit-comparison' ? 'text-white' : 'text-[#d97706]'}`} />
+                <ShieldCheck className={`h-4 w-4 ${activeDivision === 'audit-comparison' ? 'text-white' : 'text-[#825D1D]'}`} />
                 <span>বিভাগ ৩: তুলনামূলক ও অডিট সারসংক্ষেপ</span>
               </span>
               <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full ${
@@ -648,13 +648,13 @@ export default function FinanceSection({
       {activeDivision === 'manual-ledger' && (
         <div className="space-y-6 animate-fade-in">
           {/* Informational Division Banner */}
-          <div className="bg-emerald-50/80 border border-emerald-200 rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs">
+          <div className="bg-[#EDF1F8]/80 border border-[#C9D4E8] rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs">
             <div className="flex items-start space-x-3">
-              <span className="p-2 bg-emerald-100 text-[#0f766e] rounded-xl shrink-0 mt-0.5">
+              <span className="p-2 bg-[#E6ECF6] text-[#243B6B] rounded-xl shrink-0 mt-0.5">
                 <FileSpreadsheet className="h-5 w-5" />
               </span>
               <div>
-                <h4 className="text-xs sm:text-sm font-bold text-[#064e3b]">
+                <h4 className="text-xs sm:text-sm font-bold text-[#17223B]">
                   বিভাগ ১: কেন্দ্রীয় ম্যানুয়াল আয়-ব্যয় লেজার ও ভাউচার বিল
                 </h4>
                 <p className="text-[11px] text-gray-600 font-light leading-relaxed">
@@ -668,9 +668,9 @@ export default function FinanceSection({
                 type="button"
                 id="open-manual-posting-modal-btn"
                 onClick={() => setShowManualPostingModal(true)}
-                className="px-3.5 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white rounded-xl text-xs font-bold shadow-xs transition flex items-center space-x-1.5 cursor-pointer"
+                className="px-3.5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white rounded-xl text-xs font-bold shadow-xs transition flex items-center space-x-1.5 cursor-pointer"
               >
-                <PlusCircle className="h-4 w-4 text-amber-300" />
+                <PlusCircle className="h-4 w-4 text-[#E2C27D]" />
                 <span>+ নতুন ভাউচার পোস্টিং</span>
               </button>
 
@@ -678,7 +678,7 @@ export default function FinanceSection({
                 <button
                   type="button"
                   onClick={() => onNavigate('posting')}
-                  className="px-3 py-2 bg-white hover:bg-slate-100 text-[#064e3b] border border-[#cbd5e1] rounded-xl text-xs font-bold shadow-2xs transition flex items-center space-x-1 cursor-pointer"
+                  className="px-3 py-2 bg-white hover:bg-[#EDE9E0] text-[#17223B] border border-[#CFC9BC] rounded-xl text-xs font-bold shadow-2xs transition flex items-center space-x-1 cursor-pointer"
                 >
                   <span>পোস্টিং পেজ</span>
                   <ExternalLink className="h-3.5 w-3.5" />
@@ -690,77 +690,76 @@ export default function FinanceSection({
           {/* Division 1 Summary Cards (Manual Central Only) */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {/* Total Manual Income */}
-            <div className="bg-white border border-[#cbd5e1] rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
+            <div className="bg-white border border-[#CFC9BC] rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
               <div className="space-y-1.5 flex-1 mr-2">
-                <span className="text-[#0f766e] text-xs font-semibold tracking-wide flex items-center gap-1">
-                  <TrendingUp className="h-3.5 w-3.5 text-[#0f766e]" />
+                <span className="text-[#243B6B] text-xs font-semibold tracking-wide flex items-center gap-1">
+                  <TrendingUp className="h-3.5 w-3.5 text-[#243B6B]" />
                   <span>{selectedYear === 'all' ? 'কেন্দ্রীয় সর্বমোট সংগৃহীত আয়' : `${toBanglaNum(selectedYear)} খ্রি. কেন্দ্রীয় মোট আয়`}</span>
                 </span>
-                <div className="text-2xl sm:text-3xl font-black text-[#064e3b] flex items-center">
-                  <span className="text-[#d97706] mr-1">৳</span>
+                <div className="text-2xl sm:text-3xl font-black text-[#17223B] flex items-center">
+                  <span className="text-[#825D1D] mr-1">৳</span>
                   <span>{toBanglaNum(manualTotalIncome.toLocaleString('bn-BD'))}</span>
                 </div>
                 <div className="text-[10px] text-gray-500 font-medium">
                   সাধারণ অনুদান, সদস্য চাঁদা, রশিদ বই ও কেন্দ্রীয় প্রাপ্তি
                 </div>
               </div>
-              <div className="h-11 w-11 bg-emerald-50 border border-emerald-200 rounded-xl flex items-center justify-center text-[#0f766e] group-hover:scale-105 transition shrink-0">
+              <div className="h-11 w-11 bg-[#EDF1F8] border border-[#C9D4E8] rounded-xl flex items-center justify-center text-[#243B6B] group-hover:scale-105 transition shrink-0">
                 <TrendingUp className="h-5 w-5" />
               </div>
             </div>
 
             {/* Total Manual Expense */}
-            <div className="bg-white border-l-4 border-l-red-600 border border-[#cbd5e1] rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
+            <div className="bg-white border border-[#E4DFD4] rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
               <div className="space-y-1.5 flex-1 mr-2">
-                <span className="text-red-700 text-xs font-semibold tracking-wide flex items-center gap-1">
-                  <TrendingDown className="h-3.5 w-3.5 text-red-600" />
+                <span className="text-[#991B1B] text-xs font-semibold tracking-wide flex items-center gap-1">
+                  <TrendingDown className="h-3.5 w-3.5 text-[#991B1B]" />
                   <span>{selectedYear === 'all' ? 'কেন্দ্রীয় সর্বমোট ব্যয়' : `${toBanglaNum(selectedYear)} খ্রি. কেন্দ্রীয় মোট ব্যয়`}</span>
                 </span>
-                <div className="text-2xl sm:text-3xl font-black text-[#064e3b] flex items-center">
-                  <span className="text-[#d97706] mr-1">৳</span>
+                <div className="text-2xl sm:text-3xl font-black text-[#17223B] flex items-center tabular-nums">
+                  <span className="text-[#825D1D] mr-1">৳</span>
                   <span>{toBanglaNum(manualTotalExpense.toLocaleString('bn-BD'))}</span>
                 </div>
-                <div className="text-[10px] text-gray-500 font-medium">
+                <div className="text-[10px] text-[#646873] font-medium">
                   মঞ্চ, তাবাররুক, মাইক, বক্তা হাদিয়া ও ডেকোরেশন খরচ
                 </div>
               </div>
-              <div className="h-11 w-11 bg-red-50 border border-red-200 rounded-xl flex items-center justify-center text-red-600 group-hover:scale-105 transition shrink-0">
+              <div className="h-11 w-11 bg-[#FEF2F2] border border-[#FECACA] rounded-xl flex items-center justify-center text-[#991B1B] group-hover:scale-105 transition shrink-0">
                 <TrendingDown className="h-5 w-5" />
               </div>
             </div>
 
             {/* Net Balance (Closing Cash in Hand for Central Manual Fund) */}
-            <div className="bg-[#064e3b] text-[#f8fafc] border-2 border-[#d97706] rounded-2xl p-5 shadow-md relative overflow-hidden flex items-center justify-between group sm:col-span-1">
+            <div className="bg-[#17223B] text-[#F6F4EF] border border-[#A97D32]/60 rounded-2xl p-5 shadow-md relative overflow-hidden flex items-center justify-between group sm:col-span-1">
               <div className="space-y-1.5 flex-1 mr-2">
-                <span className="text-amber-300 text-xs font-bold tracking-wide flex items-center gap-1">
-                  <DollarSign className="h-3.5 w-3.5 text-amber-300" />
+                <span className="text-[#E2C27D] text-xs font-bold tracking-wide flex items-center gap-1">
+                  <DollarSign className="h-3.5 w-3.5 text-[#E2C27D]" />
                   <span>{selectedYear === 'all' ? 'কেন্দ্রীয় উদ্বৃত্ত তহবিল' : `${toBanglaNum(selectedYear)} খ্রি. কেন্দ্রীয় সমাপনী হাতে নগদ`}</span>
                 </span>
-                <div className={`text-2xl sm:text-3xl font-black flex items-center ${manualEndingBalance >= 0 ? 'text-[#f8fafc]' : 'text-red-300'}`}>
-                  <span className="text-[#d97706] mr-1">৳</span>
+                <div className={`text-2xl sm:text-3xl font-black flex items-center tabular-nums ${manualEndingBalance >= 0 ? 'text-[#F6F4EF]' : 'text-red-300'}`}>
+                  <span className="text-[#E2C27D] mr-1">৳</span>
                   <span>{toBanglaNum(manualEndingBalance.toLocaleString('bn-BD'))}</span>
                 </div>
                 {selectedYear !== 'all' ? (
-                  <div className="text-[10px] text-slate-200 space-y-0.5 bg-black/20 p-1.5 rounded-lg border border-white/10">
+                  <div className="text-[10px] text-[#F6F4EF]/85 space-y-0.5 bg-[#10192B]/60 p-2 rounded-lg border border-white/10">
                     <div className="flex justify-between">
                       <span>প্রারম্ভিক উদ্বৃত্ত:</span>
-                      <span className="font-mono font-bold">৳ {toBanglaNum(manualOpeningBalance.toLocaleString('bn-BD'))}</span>
+                      <span className="font-mono tabular-nums font-bold">৳ {toBanglaNum(manualOpeningBalance.toLocaleString('bn-BD'))}</span>
                     </div>
                     <div className="flex justify-between">
                       <span>চলতি নিট স্থিতি:</span>
-                      <span className="font-mono font-bold">
+                      <span className="font-mono tabular-nums font-bold">
                         {manualNetBalance >= 0 ? '+' : '-'} ৳ {toBanglaNum(Math.abs(manualNetBalance).toLocaleString('bn-BD'))}
                       </span>
                     </div>
                   </div>
                 ) : (
-                  <div className="text-[10px] text-amber-200/90 flex items-center space-x-1">
-                    <span className="h-1.5 w-1.5 bg-[#d97706] rounded-full animate-pulse"></span>
+                  <div className="text-[10px] text-[#E2C27D]/90 flex items-center space-x-1">
                     <span>২০২৩ হতে বর্তমান কেন্দ্রীয় তহবিল স্থিতি</span>
                   </div>
                 )}
               </div>
-              <div className="h-11 w-11 bg-white/10 border border-white/20 rounded-xl flex items-center justify-center text-amber-300 shrink-0">
+              <div className="h-11 w-11 bg-white/10 border border-[#E2C27D]/30 rounded-xl flex items-center justify-center text-[#E2C27D] shrink-0">
                 <Coins className="h-5 w-5" />
               </div>
             </div>
@@ -769,9 +768,9 @@ export default function FinanceSection({
           {/* Central Expense & Income Categories Breakdown */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {/* Expense Breakdown */}
-            <div className="bg-white border border-[#cbd5e1] rounded-2xl p-5 shadow-xs space-y-3">
-              <div className="flex items-center justify-between border-b border-slate-200 pb-2.5">
-                <h4 className="text-xs sm:text-sm font-extrabold text-[#064e3b] flex items-center gap-1.5">
+            <div className="bg-white border border-[#CFC9BC] rounded-2xl p-5 shadow-xs space-y-3">
+              <div className="flex items-center justify-between border-b border-[#E4DFD4] pb-2.5">
+                <h4 className="text-xs sm:text-sm font-extrabold text-[#17223B] flex items-center gap-1.5">
                   <TrendingDown className="h-4 w-4 text-red-600" />
                   <span>কেন্দ্রীয় ব্যয়ের খাতভিত্তিক হিসাব ({toBanglaNum(selectedYear === 'all' ? 'সর্বকালীন' : selectedYear)})</span>
                 </h4>
@@ -791,7 +790,7 @@ export default function FinanceSection({
                           <span className="text-gray-400 text-[10px]">({toBanglaNum(item.percentage)}%)</span>
                         </div>
                       </div>
-                      <div className="h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                      <div className="h-1.5 bg-[#EDE9E0] rounded-full overflow-hidden">
                         <div
                           className="h-full bg-red-600 rounded-full transition-all duration-500"
                           style={{ width: `${Math.min(item.percentage, 100)}%` }}
@@ -806,13 +805,13 @@ export default function FinanceSection({
             </div>
 
             {/* Income Breakdown */}
-            <div className="bg-white border border-[#cbd5e1] rounded-2xl p-5 shadow-xs space-y-3">
-              <div className="flex items-center justify-between border-b border-slate-200 pb-2.5">
-                <h4 className="text-xs sm:text-sm font-extrabold text-[#064e3b] flex items-center gap-1.5">
-                  <TrendingUp className="h-4 w-4 text-[#0f766e]" />
+            <div className="bg-white border border-[#CFC9BC] rounded-2xl p-5 shadow-xs space-y-3">
+              <div className="flex items-center justify-between border-b border-[#E4DFD4] pb-2.5">
+                <h4 className="text-xs sm:text-sm font-extrabold text-[#17223B] flex items-center gap-1.5">
+                  <TrendingUp className="h-4 w-4 text-[#243B6B]" />
                   <span>কেন্দ্রীয় আয়ের খাতভিত্তিক হিসাব ({toBanglaNum(selectedYear === 'all' ? 'সর্বকালীন' : selectedYear)})</span>
                 </h4>
-                <span className="text-[11px] font-mono font-bold text-[#0f766e]">
+                <span className="text-[11px] font-mono font-bold text-[#243B6B]">
                   মোট: ৳{toBanglaNum(manualTotalIncome.toLocaleString('bn-BD'))}
                 </span>
               </div>
@@ -824,13 +823,13 @@ export default function FinanceSection({
                       <div className="flex justify-between text-xs text-gray-700">
                         <span className="font-semibold">{item.category}</span>
                         <div className="space-x-1.5 font-mono">
-                          <span className="font-bold text-[#0f766e]">৳{toBanglaNum(item.amount.toLocaleString('bn-BD'))}</span>
+                          <span className="font-bold text-[#243B6B]">৳{toBanglaNum(item.amount.toLocaleString('bn-BD'))}</span>
                           <span className="text-gray-400 text-[10px]">({toBanglaNum(item.percentage)}%)</span>
                         </div>
                       </div>
-                      <div className="h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                      <div className="h-1.5 bg-[#EDE9E0] rounded-full overflow-hidden">
                         <div
-                          className="h-full bg-[#0f766e] rounded-full transition-all duration-500"
+                          className="h-full bg-[#243B6B] rounded-full transition-all duration-500"
                           style={{ width: `${Math.min(item.percentage, 100)}%` }}
                         ></div>
                       </div>
@@ -845,18 +844,18 @@ export default function FinanceSection({
 
           {/* Dedicated Section: আয়ের সকল খাতের পূর্ণাঙ্গ চিত্র ও পোস্টিং */}
           {(selectedYear === '2027' || selectedYear === '2026' || selectedYear === 'all') && (
-            <div className="bg-white border-2 border-[#0f766e]/30 rounded-2xl p-5 shadow-xs space-y-4">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-3">
+            <div className="bg-white border-2 border-[#243B6B]/30 rounded-2xl p-5 shadow-xs space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#E4DFD4] pb-3">
                 <div className="flex items-center gap-2">
-                  <span className="p-2 bg-emerald-100 text-[#0f766e] rounded-xl shrink-0">
+                  <span className="p-2 bg-[#E6ECF6] text-[#243B6B] rounded-xl shrink-0">
                     <Sparkles className="h-5 w-5" />
                   </span>
                   <div>
                     <div className="flex items-center gap-2 flex-wrap">
-                      <h4 className="text-sm sm:text-base font-black text-[#064e3b]">
+                      <h4 className="text-sm sm:text-base font-black text-[#17223B]">
                         {selectedYear === 'all' ? 'সর্বকালীন' : `${toBanglaNum(selectedYear)}`} সালের সকল আয়ের খাতের বিস্তারিত পোস্ট তালিকা
                       </h4>
-                      <span className="inline-flex items-center gap-1 text-[10px] bg-emerald-100 text-emerald-800 font-extrabold px-2.5 py-0.5 rounded-full">
+                      <span className="inline-flex items-center gap-1 text-[10px] bg-[#E6ECF6] text-[#17223B] font-extrabold px-2.5 py-0.5 rounded-full">
                         📌 মোট {toBanglaNum(detailedIncomeCategoriesForYear.length)}টি খাতের পোস্টিং
                       </span>
                     </div>
@@ -873,16 +872,16 @@ export default function FinanceSection({
                       setManualFilterType('income');
                       setManualSelectedCategory('all');
                     }}
-                    className="px-3 py-1.5 bg-emerald-50 hover:bg-emerald-100 text-[#064e3b] border border-emerald-200 rounded-xl text-xs font-bold transition cursor-pointer"
+                    className="px-3 py-1.5 bg-[#EDF1F8] hover:bg-[#E6ECF6] text-[#17223B] border border-[#C9D4E8] rounded-xl text-xs font-bold transition cursor-pointer"
                   >
                     সকল আয়ের ভাউচার দেখুন
                   </button>
                   <button
                     type="button"
                     onClick={() => setShowManualPostingModal(true)}
-                    className="px-3 py-1.5 bg-[#0f766e] hover:bg-[#0d9488] text-white rounded-xl text-xs font-bold shadow-xs transition flex items-center gap-1 cursor-pointer"
+                    className="px-3 py-1.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white rounded-xl text-xs font-bold shadow-xs transition flex items-center gap-1 cursor-pointer"
                   >
-                    <PlusCircle className="h-3.5 w-3.5 text-amber-300" />
+                    <PlusCircle className="h-3.5 w-3.5 text-[#E2C27D]" />
                     <span>+ নতুন খাত পোস্ট</span>
                   </button>
                 </div>
@@ -897,21 +896,21 @@ export default function FinanceSection({
                         key={catItem.category}
                         className={`rounded-xl p-3.5 border transition-all ${
                           isFiltered
-                            ? 'bg-emerald-50 border-emerald-500 shadow-sm ring-1 ring-emerald-500'
-                            : 'bg-slate-50 hover:bg-slate-100/80 border-slate-200'
+                            ? 'bg-[#EDF1F8] border-[#3B5E9E] shadow-sm ring-1 ring-[#243B6B]'
+                            : 'bg-[#F6F4EF] hover:bg-[#EDE9E0]/80 border-[#E4DFD4]'
                         }`}
                       >
                         <div className="flex items-start justify-between gap-2 mb-2">
-                          <span className="text-xs font-extrabold text-[#064e3b] leading-snug">
+                          <span className="text-xs font-extrabold text-[#17223B] leading-snug">
                             {catItem.category}
                           </span>
-                          <span className="text-[10px] bg-white border border-slate-200 text-gray-600 font-mono font-bold px-1.5 py-0.5 rounded shrink-0">
+                          <span className="text-[10px] bg-white border border-[#E4DFD4] text-gray-600 font-mono font-bold px-1.5 py-0.5 rounded shrink-0">
                             {toBanglaNum(catItem.count)}টি পোস্টিং
                           </span>
                         </div>
 
-                        <div className="flex items-baseline justify-between pt-1 border-t border-slate-200/60">
-                          <span className="text-sm sm:text-base font-black text-[#0f766e] font-mono">
+                        <div className="flex items-baseline justify-between pt-1 border-t border-[#E4DFD4]/60">
+                          <span className="text-sm sm:text-base font-black text-[#243B6B] font-mono">
                             ৳{toBanglaNum(catItem.total.toLocaleString('bn-BD'))}
                           </span>
                           <span className="text-[10px] text-gray-500 font-bold">
@@ -919,7 +918,7 @@ export default function FinanceSection({
                           </span>
                         </div>
 
-                        <div className="mt-2.5 pt-2 border-t border-slate-200/80 flex items-center justify-between">
+                        <div className="mt-2.5 pt-2 border-t border-[#E4DFD4]/80 flex items-center justify-between">
                           <button
                             type="button"
                             onClick={() => {
@@ -932,8 +931,8 @@ export default function FinanceSection({
                             }}
                             className={`text-[11px] font-bold px-2 py-1 rounded-lg transition cursor-pointer flex items-center gap-1 ${
                               isFiltered
-                                ? 'bg-emerald-700 text-white'
-                                : 'bg-white hover:bg-emerald-50 text-[#0f766e] border border-emerald-200'
+                                ? 'bg-[#243B6B] text-white'
+                                : 'bg-white hover:bg-[#EDF1F8] text-[#243B6B] border border-[#C9D4E8]'
                             }`}
                           >
                             <span>{isFiltered ? 'ফিল্টার বাতিল' : 'ভাউচারগুলো ফিল্টার করুন'}</span>
@@ -945,16 +944,16 @@ export default function FinanceSection({
                   })}
                 </div>
               ) : (
-                <div className="py-8 text-center bg-slate-50 rounded-xl border border-dashed border-slate-300">
+                <div className="py-8 text-center bg-[#F6F4EF] rounded-xl border border-dashed border-[#CFC9BC]">
                   <p className="text-xs text-gray-500 font-medium">
                     {toBanglaNum(selectedYear === 'all' ? 'সর্বকালীন' : '২০২৬')} সালের জন্য এখনও কোনো আয়ের খাত পোস্টিং করা হয়নি।
                   </p>
                   <button
                     type="button"
                     onClick={() => setShowManualPostingModal(true)}
-                    className="mt-3 px-4 py-2 bg-[#0f766e] text-white text-xs font-bold rounded-xl hover:bg-[#0d9488] transition inline-flex items-center gap-1.5 shadow-sm cursor-pointer"
+                    className="mt-3 px-4 py-2 bg-[#243B6B] text-white text-xs font-bold rounded-xl hover:bg-[#1A2D54] transition inline-flex items-center gap-1.5 shadow-sm cursor-pointer"
                   >
-                    <PlusCircle className="h-4 w-4 text-amber-300" />
+                    <PlusCircle className="h-4 w-4 text-[#E2C27D]" />
                     <span>২০২৬ সালের আয়ের খাত পোস্টিং শুরু করুন</span>
                   </button>
                 </div>
@@ -963,11 +962,11 @@ export default function FinanceSection({
           )}
 
           {/* Central Timeline Summary (২০২৩-বর্তমান) */}
-          <div className="bg-white border border-[#cbd5e1] rounded-2xl p-5 shadow-xs space-y-3">
-            <div className="flex items-center justify-between border-b border-slate-200 pb-2">
+          <div className="bg-white border border-[#CFC9BC] rounded-2xl p-5 shadow-xs space-y-3">
+            <div className="flex items-center justify-between border-b border-[#E4DFD4] pb-2">
               <div>
-                <h4 className="text-xs sm:text-sm font-black text-[#064e3b] flex items-center gap-1.5">
-                  <Calendar className="h-4 w-4 text-[#0f766e]" />
+                <h4 className="text-xs sm:text-sm font-black text-[#17223B] flex items-center gap-1.5">
+                  <Calendar className="h-4 w-4 text-[#243B6B]" />
                   <span>কেন্দ্রীয় তহবিল প্রবাহ টাইমলাইন (২০২৩ হতে বর্তমান)</span>
                 </h4>
                 <p className="text-[11px] text-gray-500 font-light">
@@ -978,10 +977,10 @@ export default function FinanceSection({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
               {manualYearlySummaryList.map((summary) => (
-                <div key={summary.year} className="bg-[#f8fafc] border border-slate-200 rounded-xl p-3 space-y-2">
-                  <div className="flex justify-between items-center border-b border-slate-200 pb-1">
-                    <span className="text-xs font-bold text-[#064e3b]">{toBanglaNum(summary.year)} অর্থবছর</span>
-                    <span className="text-[10px] bg-emerald-100 text-emerald-900 font-bold px-1.5 py-0.5 rounded-md">
+                <div key={summary.year} className="bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl p-3 space-y-2">
+                  <div className="flex justify-between items-center border-b border-[#E4DFD4] pb-1">
+                    <span className="text-xs font-bold text-[#17223B]">{toBanglaNum(summary.year)} অর্থবছর</span>
+                    <span className="text-[10px] bg-[#E6ECF6] text-[#10192B] font-bold px-1.5 py-0.5 rounded-md">
                       ভাউচার হিসাব
                     </span>
                   </div>
@@ -990,7 +989,7 @@ export default function FinanceSection({
                       <span>প্রারম্ভিক:</span>
                       <span className="font-mono font-bold">৳{toBanglaNum(summary.opening.toLocaleString('bn-BD'))}</span>
                     </div>
-                    <div className="flex justify-between text-[#0f766e]">
+                    <div className="flex justify-between text-[#243B6B]">
                       <span>আয়:</span>
                       <span className="font-mono font-bold">+৳{toBanglaNum(summary.income.toLocaleString('bn-BD'))}</span>
                     </div>
@@ -998,9 +997,9 @@ export default function FinanceSection({
                       <span>ব্যয়:</span>
                       <span className="font-mono font-bold">-৳{toBanglaNum(summary.expense.toLocaleString('bn-BD'))}</span>
                     </div>
-                    <div className="flex justify-between pt-1 border-t border-dashed border-slate-200 font-bold text-[#064e3b]">
+                    <div className="flex justify-between pt-1 border-t border-dashed border-[#E4DFD4] font-bold text-[#17223B]">
                       <span>সমাপনী স্থিতি:</span>
-                      <span className="font-mono text-[#0f766e]">৳{toBanglaNum(summary.cumulative.toLocaleString('bn-BD'))}</span>
+                      <span className="font-mono text-[#243B6B]">৳{toBanglaNum(summary.cumulative.toLocaleString('bn-BD'))}</span>
                     </div>
                   </div>
                 </div>
@@ -1009,15 +1008,15 @@ export default function FinanceSection({
           </div>
 
           {/* Central Ledger Table with Search & Filter */}
-          <section className="bg-white border border-[#cbd5e1] rounded-2xl shadow-xs overflow-hidden">
-            <div className="p-4 sm:p-5 bg-[#f8fafc] border-b border-[#cbd5e1] space-y-3">
+          <section className="bg-white border border-[#CFC9BC] rounded-2xl shadow-xs overflow-hidden">
+            <div className="p-4 sm:p-5 bg-[#F6F4EF] border-b border-[#CFC9BC] space-y-3">
               <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2.5">
                 <div>
                   <div className="flex items-center gap-2 flex-wrap">
-                    <h3 className="text-sm sm:text-base font-extrabold text-[#064e3b]">
+                    <h3 className="text-sm sm:text-base font-extrabold text-[#17223B]">
                       কেন্দ্রীয় ম্যানুয়াল ভাউচার ও আয়-ব্যয় তালিকা
                     </h3>
-                    <span className="inline-flex items-center gap-1 text-[11px] bg-emerald-50 text-emerald-800 font-bold px-2 py-0.5 rounded-full border border-emerald-200">
+                    <span className="inline-flex items-center gap-1 text-[11px] bg-[#EDF1F8] text-[#17223B] font-bold px-2 py-0.5 rounded-full border border-[#C9D4E8]">
                       📌 প্রথমের পোস্টিং প্রথমে (FIFO ক্রম)
                     </span>
                   </div>
@@ -1030,9 +1029,9 @@ export default function FinanceSection({
                   <button
                     type="button"
                     onClick={exportManualToCSV}
-                    className="px-3 py-1.5 bg-white hover:bg-slate-100 border border-[#cbd5e1] rounded-lg text-xs font-bold text-[#064e3b] shadow-2xs transition flex items-center space-x-1 cursor-pointer"
+                    className="px-3 py-1.5 bg-white hover:bg-[#EDE9E0] border border-[#CFC9BC] rounded-lg text-xs font-bold text-[#17223B] shadow-2xs transition flex items-center space-x-1 cursor-pointer"
                   >
-                    <Download className="h-3.5 w-3.5 text-[#0f766e]" />
+                    <Download className="h-3.5 w-3.5 text-[#243B6B]" />
                     <span>CSV ডাউনলোড</span>
                   </button>
 
@@ -1044,7 +1043,7 @@ export default function FinanceSection({
                         setShowReportModal(true);
                       });
                     }}
-                    className="px-3 py-1.5 bg-[#0f766e] hover:bg-[#0d9488] text-white rounded-lg text-xs font-bold shadow-2xs transition flex items-center space-x-1 cursor-pointer"
+                    className="px-3 py-1.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white rounded-lg text-xs font-bold shadow-2xs transition flex items-center space-x-1 cursor-pointer"
                   >
                     <Printer className="h-3.5 w-3.5" />
                     <span>PDF ও প্রিন্ট ভিউ</span>
@@ -1064,7 +1063,7 @@ export default function FinanceSection({
                     placeholder="খাত, বিবরণ, দাতা বা ভাউচার নং..."
                     value={manualSearchQuery}
                     onChange={(e) => setManualSearchQuery(e.target.value)}
-                    className="w-full pl-8 pr-3 py-1.5 bg-white border border-[#cbd5e1] rounded-xl text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#0f766e]"
+                    className="w-full pl-8 pr-3 py-1.5 bg-white border border-[#CFC9BC] rounded-xl text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#243B6B]"
                   />
                 </div>
 
@@ -1074,7 +1073,7 @@ export default function FinanceSection({
                     type="button"
                     onClick={() => setManualFilterType('all')}
                     className={`flex-1 py-1 rounded-lg text-xs font-bold transition ${
-                      manualFilterType === 'all' ? 'bg-[#0f766e] text-white shadow-2xs' : 'text-gray-700 hover:text-black'
+                      manualFilterType === 'all' ? 'bg-[#243B6B] text-white shadow-2xs' : 'text-gray-700 hover:text-black'
                     }`}
                   >
                     সকল
@@ -1083,7 +1082,7 @@ export default function FinanceSection({
                     type="button"
                     onClick={() => setManualFilterType('income')}
                     className={`flex-1 py-1 rounded-lg text-xs font-bold transition ${
-                      manualFilterType === 'income' ? 'bg-[#064e3b] text-white shadow-2xs' : 'text-gray-700 hover:text-black'
+                      manualFilterType === 'income' ? 'bg-[#17223B] text-white shadow-2xs' : 'text-gray-700 hover:text-black'
                     }`}
                   >
                     আয়
@@ -1122,7 +1121,7 @@ export default function FinanceSection({
                   <select
                     value={manualSelectedCategory}
                     onChange={(e) => setManualSelectedCategory(e.target.value)}
-                    className="w-full px-2.5 py-1.5 bg-white border border-[#cbd5e1] rounded-xl text-xs text-gray-800 focus:outline-none focus:border-[#0f766e] cursor-pointer"
+                    className="w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-xl text-xs text-gray-800 focus:outline-none focus:border-[#243B6B] cursor-pointer"
                   >
                     <option value="all">সকল খাত (All)</option>
                     {Array.from(new Set(yearManualTransactions.map((t) => t.category).filter(Boolean))).map((c) => (
@@ -1137,35 +1136,35 @@ export default function FinanceSection({
 
             {/* Table */}
             <div className="overflow-x-auto">
-              <table className="min-w-full divide-y divide-[#cbd5e1] text-xs">
-                <thead className="bg-[#f1f5f9]">
+              <table className="min-w-full divide-y divide-[#CFC9BC] text-xs">
+                <thead className="bg-[#EDE9E0]">
                   <tr>
-                    <th scope="col" className="px-2.5 py-2.5 text-center font-bold text-[#064e3b] w-12">ক্রম</th>
-                    <th scope="col" className="px-3.5 py-2.5 text-left font-bold text-[#064e3b]">তারিখ</th>
-                    <th scope="col" className="px-3 py-2.5 text-center font-bold text-[#064e3b]">ভাউচার/রশিদ</th>
-                    <th scope="col" className="px-3.5 py-2.5 text-left font-bold text-[#064e3b]">খাত</th>
-                    <th scope="col" className="px-3.5 py-2.5 text-left font-bold text-[#064e3b]">বিবরণ / দাতার নাম</th>
-                    <th scope="col" className="px-2.5 py-2.5 text-center font-bold text-[#064e3b]">উৎস</th>
-                    <th scope="col" className="px-2.5 py-2.5 text-center font-bold text-[#064e3b]">ধরন</th>
-                    <th scope="col" className="px-3.5 py-2.5 text-right font-bold text-[#064e3b]">টাকা</th>
-                    <th scope="col" className="px-3 py-2.5 text-center font-bold text-[#064e3b] print:hidden">অ্যাকশন</th>
+                    <th scope="col" className="px-2.5 py-2.5 text-center font-bold text-[#17223B] w-12">ক্রম</th>
+                    <th scope="col" className="px-3.5 py-2.5 text-left font-bold text-[#17223B]">তারিখ</th>
+                    <th scope="col" className="px-3 py-2.5 text-center font-bold text-[#17223B]">ভাউচার/রশিদ</th>
+                    <th scope="col" className="px-3.5 py-2.5 text-left font-bold text-[#17223B]">খাত</th>
+                    <th scope="col" className="px-3.5 py-2.5 text-left font-bold text-[#17223B]">বিবরণ / দাতার নাম</th>
+                    <th scope="col" className="px-2.5 py-2.5 text-center font-bold text-[#17223B]">উৎস</th>
+                    <th scope="col" className="px-2.5 py-2.5 text-center font-bold text-[#17223B]">ধরন</th>
+                    <th scope="col" className="px-3.5 py-2.5 text-right font-bold text-[#17223B]">টাকা</th>
+                    <th scope="col" className="px-3 py-2.5 text-center font-bold text-[#17223B] print:hidden">অ্যাকশন</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#e2e8f0] bg-white">
+                <tbody className="divide-y divide-[#E4DFD4] bg-white">
                   {filteredManualTransactions.length > 0 ? (
                     filteredManualTransactions.map((t, idx) => {
                       const isAuto = isAutoUploadedTransaction(t);
                       return (
-                        <tr key={t.id} className="hover:bg-[#f1f5f9]/60 transition">
+                        <tr key={t.id} className="hover:bg-[#EDE9E0]/60 transition">
                           <td className="px-2.5 py-2.5 whitespace-nowrap text-center font-mono font-bold text-gray-500">
                             {toBanglaNum(idx + 1)}
                           </td>
                           <td className="px-3.5 py-2.5 whitespace-nowrap text-gray-700">{toBanglaDate(t.date)}</td>
-                          <td className="px-3 py-2.5 whitespace-nowrap text-center font-mono font-bold text-[#0f766e]">
+                          <td className="px-3 py-2.5 whitespace-nowrap text-center font-mono font-bold text-[#243B6B]">
                             {t.receiptNo ? toBanglaNum(t.receiptNo) : '—'}
                           </td>
                           <td className="px-3.5 py-2.5 whitespace-nowrap">
-                            <span className="font-bold text-[#064e3b]">{t.category || 'অন্যান্য'}</span>
+                            <span className="font-bold text-[#17223B]">{t.category || 'অন্যান্য'}</span>
                           </td>
                           <td className="px-3.5 py-2.5 max-w-xs truncate text-gray-800">
                             {t.type === 'income' ? t.donorName || '-' : t.description || '-'}
@@ -1177,7 +1176,7 @@ export default function FinanceSection({
                                 <span>অটো</span>
                               </span>
                             ) : (
-                              <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-50 text-amber-800 border border-amber-200">
+                              <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[10px] font-bold bg-[#FAF6EC] text-[#704D0D] border border-[#E6D5B0]">
                                 <Pencil className="h-2.5 w-2.5" />
                                 <span>ম্যানুয়াল</span>
                               </span>
@@ -1187,7 +1186,7 @@ export default function FinanceSection({
                             <span
                               className={`inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-extrabold ${
                                 t.type === 'income'
-                                  ? 'bg-[#0f766e]/10 text-[#0f766e]'
+                                  ? 'bg-[#243B6B]/10 text-[#243B6B]'
                                   : 'bg-red-100 text-red-700'
                               }`}
                             >
@@ -1196,7 +1195,7 @@ export default function FinanceSection({
                           </td>
                           <td
                             className={`px-3.5 py-2.5 whitespace-nowrap text-right font-black font-mono ${
-                              t.type === 'income' ? 'text-[#0f766e]' : 'text-red-700'
+                              t.type === 'income' ? 'text-[#243B6B]' : 'text-red-700'
                             }`}
                           >
                             {t.type === 'income' ? '+' : '-'} {toBanglaNum(t.amount.toLocaleString('bn-BD'))} ৳
@@ -1209,7 +1208,7 @@ export default function FinanceSection({
                                   setReceiptModalData(t);
                                   setShowDonationReceiptModal(true);
                                 }}
-                                className="p-1 hover:bg-slate-100 rounded text-[#0f766e] transition cursor-pointer"
+                                className="p-1 hover:bg-[#EDE9E0] rounded text-[#243B6B] transition cursor-pointer"
                                 title="রশিদ প্রিভিউ"
                               >
                                 <Eye className="h-3.5 w-3.5" />
@@ -1223,7 +1222,7 @@ export default function FinanceSection({
                                       setEditingTransaction(t);
                                       setShowEditModal(true);
                                     }}
-                                    className="p-1 hover:bg-amber-50 rounded text-amber-700 transition cursor-pointer"
+                                    className="p-1 hover:bg-[#FAF6EC] rounded text-[#825D1D] transition cursor-pointer"
                                     title="এডিট করুন"
                                   >
                                     <Pencil className="h-3.5 w-3.5" />
@@ -1262,10 +1261,10 @@ export default function FinanceSection({
             </div>
 
             {/* Footer Total */}
-            <div className="p-3.5 bg-[#f8fafc] text-xs font-bold border-t border-[#cbd5e1] flex justify-between items-center text-gray-700">
+            <div className="p-3.5 bg-[#F6F4EF] text-xs font-bold border-t border-[#CFC9BC] flex justify-between items-center text-gray-700">
               <span>প্রদর্শিত রেকর্ড: {toBanglaNum(filteredManualTransactions.length)} টি</span>
-              <span className="text-[#064e3b]">
-                নিট চলতি ব্যালেন্স: <span className={manualNetBalance >= 0 ? 'text-[#0f766e]' : 'text-red-700 font-bold'}>৳ {toBanglaNum(manualNetBalance.toLocaleString('bn-BD'))}</span>
+              <span className="text-[#17223B]">
+                নিট চলতি ব্যালেন্স: <span className={manualNetBalance >= 0 ? 'text-[#243B6B]' : 'text-red-700 font-bold'}>৳ {toBanglaNum(manualNetBalance.toLocaleString('bn-BD'))}</span>
               </span>
             </div>
           </section>
@@ -1278,16 +1277,16 @@ export default function FinanceSection({
       {activeDivision === 'house-accounting' && (
         <div className="space-y-6 animate-fade-in">
           {/* Informational Division Banner */}
-          <div className="bg-amber-50/80 border border-amber-200 rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs">
+          <div className="bg-[#FAF6EC]/80 border border-[#E6D5B0] rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs">
             <div className="flex items-start space-x-3">
-              <span className="p-2 bg-amber-100 text-amber-900 rounded-xl shrink-0 mt-0.5">
+              <span className="p-2 bg-amber-100 text-[#593C08] rounded-xl shrink-0 mt-0.5">
                 <Building2 className="h-5 w-5" />
               </span>
               <div>
                 <h4 className="text-xs sm:text-sm font-bold text-amber-950">
                   বিভাগ ২: বাড়ি ভিত্তিক আয় ও চাঁদা কালেকশন হিসাব
                 </h4>
-                <p className="text-[11px] text-amber-900/80 font-light leading-relaxed">
+                <p className="text-[11px] text-[#593C08]/80 font-light leading-relaxed">
                   গ্রামের প্রতিটি বাড়ি ও পরিবারের ব্যক্তিকেন্দ্রিক চাঁদা আদায়ের বিস্তারিত খতিয়ান। কেন্দ্রীয় মঞ্চ, প্রচার বা অতিথি খরচের হিসাব এই বিভাগে অন্তর্ভুক্ত নয়—তা সম্পূর্ণ আলাদাভাবে বিভাগ ১-এ সংরক্ষিত।
                 </p>
               </div>
@@ -1299,18 +1298,18 @@ export default function FinanceSection({
                   <button
                     type="button"
                     onClick={() => onNavigate('house-report')}
-                    className="px-3 py-2 bg-[#064e3b] hover:bg-[#0f766e] text-white rounded-xl text-xs font-bold shadow-2xs transition flex items-center space-x-1 cursor-pointer"
+                    className="px-3 py-2 bg-[#17223B] hover:bg-[#243B6B] text-white rounded-xl text-xs font-bold shadow-2xs transition flex items-center space-x-1 cursor-pointer"
                   >
-                    <Printer className="h-3.5 w-3.5 text-amber-300" />
+                    <Printer className="h-3.5 w-3.5 text-[#E2C27D]" />
                     <span>বাড়ি রিপোর্ট ও কালেকশন শিট</span>
                   </button>
 
                   <button
                     type="button"
                     onClick={() => onNavigate('house-donations')}
-                    className="px-3 py-2 bg-white hover:bg-slate-100 text-amber-950 border border-amber-300 rounded-xl text-xs font-bold shadow-2xs transition flex items-center space-x-1 cursor-pointer"
+                    className="px-3 py-2 bg-white hover:bg-[#EDE9E0] text-amber-950 border border-[#D8BE84] rounded-xl text-xs font-bold shadow-2xs transition flex items-center space-x-1 cursor-pointer"
                   >
-                    <PlusCircle className="h-3.5 w-3.5 text-amber-700" />
+                    <PlusCircle className="h-3.5 w-3.5 text-[#825D1D]" />
                     <span>বাড়ি চাঁদা এন্ট্রি</span>
                   </button>
                 </>
@@ -1321,33 +1320,33 @@ export default function FinanceSection({
           {/* Division 2 Summary Cards (House Collections Only) */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {/* Total House Collection */}
-            <div className="bg-white border-2 border-emerald-600/30 rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
+            <div className="bg-white border-2 border-[#243B6B]/30 rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
               <div className="space-y-1.5 flex-1 mr-2">
-                <span className="text-[#064e3b] text-xs font-bold tracking-wide flex items-center gap-1">
-                  <Building2 className="h-3.5 w-3.5 text-[#0f766e]" />
+                <span className="text-[#17223B] text-xs font-bold tracking-wide flex items-center gap-1">
+                  <Building2 className="h-3.5 w-3.5 text-[#243B6B]" />
                   <span>{selectedYear === 'all' ? 'সর্বমোট সংগৃহীত বাড়ি চাঁদা' : `${toBanglaNum(selectedYear)} খ্রি. সর্বমোট বাড়ি চাঁদা`}</span>
                 </span>
-                <div className="text-2xl sm:text-3xl font-black text-[#064e3b] flex items-center">
-                  <span className="text-[#d97706] mr-1">৳</span>
+                <div className="text-2xl sm:text-3xl font-black text-[#17223B] flex items-center">
+                  <span className="text-[#825D1D] mr-1">৳</span>
                   <span>{toBanglaNum(houseTotalIncome.toLocaleString('bn-BD'))}</span>
                 </div>
                 <div className="text-[10px] text-gray-500 font-medium">
                   গ্রামের সকল বাড়ি হতে সংগৃহীত মোট চাঁদা
                 </div>
               </div>
-              <div className="h-11 w-11 bg-emerald-50 border border-emerald-200 rounded-xl flex items-center justify-center text-[#064e3b] group-hover:scale-105 transition shrink-0">
+              <div className="h-11 w-11 bg-[#EDF1F8] border border-[#C9D4E8] rounded-xl flex items-center justify-center text-[#17223B] group-hover:scale-105 transition shrink-0">
                 <Coins className="h-5 w-5" />
               </div>
             </div>
 
             {/* Total Active Houses */}
-            <div className="bg-white border border-[#cbd5e1] rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
+            <div className="bg-white border border-[#CFC9BC] rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
               <div className="space-y-1.5 flex-1 mr-2">
-                <span className="text-amber-800 text-xs font-bold tracking-wide flex items-center gap-1">
-                  <Home className="h-3.5 w-3.5 text-amber-700" />
+                <span className="text-[#704D0D] text-xs font-bold tracking-wide flex items-center gap-1">
+                  <Home className="h-3.5 w-3.5 text-[#825D1D]" />
                   <span>সক্রিয় সংগ্রাহক বাড়ির সংখ্যা</span>
                 </span>
-                <div className="text-2xl sm:text-3xl font-black text-[#064e3b] flex items-center">
+                <div className="text-2xl sm:text-3xl font-black text-[#17223B] flex items-center">
                   <span>{toBanglaNum(activeHousesCount)}</span>
                   <span className="text-xs font-semibold text-gray-500 ml-1.5">টি বাড়ি</span>
                 </div>
@@ -1355,40 +1354,40 @@ export default function FinanceSection({
                   যেসব বাড়ি হতে চাঁদা জমা হয়েছে
                 </div>
               </div>
-              <div className="h-11 w-11 bg-amber-50 border border-amber-200 rounded-xl flex items-center justify-center text-amber-700 group-hover:scale-105 transition shrink-0">
+              <div className="h-11 w-11 bg-[#FAF6EC] border border-[#E6D5B0] rounded-xl flex items-center justify-center text-[#825D1D] group-hover:scale-105 transition shrink-0">
                 <Building2 className="h-5 w-5" />
               </div>
             </div>
 
             {/* Total Donors Count */}
-            <div className="bg-white border border-[#cbd5e1] rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
+            <div className="bg-white border border-[#CFC9BC] rounded-2xl p-5 shadow-xs relative overflow-hidden flex items-center justify-between group">
               <div className="space-y-1.5 flex-1 mr-2">
-                <span className="text-[#0f766e] text-xs font-bold tracking-wide flex items-center gap-1">
-                  <Users className="h-3.5 w-3.5 text-[#0f766e]" />
+                <span className="text-[#243B6B] text-xs font-bold tracking-wide flex items-center gap-1">
+                  <Users className="h-3.5 w-3.5 text-[#243B6B]" />
                   <span>মোট চাঁতাদাতা পরিবার/সদস্য</span>
                 </span>
-                <div className="text-2xl sm:text-3xl font-black text-[#064e3b] flex items-center">
+                <div className="text-2xl sm:text-3xl font-black text-[#17223B] flex items-center">
                   <span>{toBanglaNum(totalHouseDonorsCount)}</span>
                   <span className="text-xs font-semibold text-gray-500 ml-1.5">জন সম্মানিত দাতা</span>
                 </div>
                 {topHouse && (
-                  <div className="text-[10px] text-emerald-800 font-semibold truncate">
+                  <div className="text-[10px] text-[#17223B] font-semibold truncate">
                     শীর্ষ বাড়ি: {topHouse.houseName} (৳{toBanglaNum(topHouse.total.toLocaleString('bn-BD'))})
                   </div>
                 )}
               </div>
-              <div className="h-11 w-11 bg-teal-50 border border-teal-200 rounded-xl flex items-center justify-center text-[#0f766e] group-hover:scale-105 transition shrink-0">
+              <div className="h-11 w-11 bg-[#EDF1F8] border border-[#C9D4E8] rounded-xl flex items-center justify-center text-[#243B6B] group-hover:scale-105 transition shrink-0">
                 <Users className="h-5 w-5" />
               </div>
             </div>
           </div>
 
           {/* House-by-House Collection Cards & Grid */}
-          <div className="bg-white border border-[#cbd5e1] rounded-2xl p-5 shadow-xs space-y-4">
-            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b border-slate-200 pb-3">
+          <div className="bg-white border border-[#CFC9BC] rounded-2xl p-5 shadow-xs space-y-4">
+            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b border-[#E4DFD4] pb-3">
               <div>
-                <h3 className="text-sm sm:text-base font-black text-[#064e3b] flex items-center gap-1.5">
-                  <Building2 className="h-4 w-4 text-[#0f766e]" />
+                <h3 className="text-sm sm:text-base font-black text-[#17223B] flex items-center gap-1.5">
+                  <Building2 className="h-4 w-4 text-[#243B6B]" />
                   <span>বাড়ি ভিত্তিক চাঁদা কালেকশন তালিকা ({toBanglaNum(selectedYear === 'all' ? 'সর্বকালীন' : selectedYear)})</span>
                 </h3>
                 <p className="text-[11px] text-gray-500 font-medium">
@@ -1406,16 +1405,16 @@ export default function FinanceSection({
                     placeholder="বাড়ির নাম বা দাতার নাম..."
                     value={houseSearchQuery}
                     onChange={(e) => setHouseSearchQuery(e.target.value)}
-                    className="w-full pl-8 pr-3 py-1.5 bg-[#f8fafc] border border-[#cbd5e1] rounded-xl text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#0f766e]"
+                    className="w-full pl-8 pr-3 py-1.5 bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl text-xs text-gray-800 placeholder-gray-400 focus:outline-none focus:border-[#243B6B]"
                   />
                 </div>
 
                 <button
                   type="button"
                   onClick={exportHouseToCSV}
-                  className="px-3 py-1.5 bg-white hover:bg-slate-100 border border-[#cbd5e1] rounded-xl text-xs font-bold text-[#064e3b] shadow-2xs transition flex items-center space-x-1 cursor-pointer"
+                  className="px-3 py-1.5 bg-white hover:bg-[#EDE9E0] border border-[#CFC9BC] rounded-xl text-xs font-bold text-[#17223B] shadow-2xs transition flex items-center space-x-1 cursor-pointer"
                 >
-                  <Download className="h-3.5 w-3.5 text-[#0f766e]" />
+                  <Download className="h-3.5 w-3.5 text-[#243B6B]" />
                   <span>CSV এক্সপোর্ট</span>
                 </button>
               </div>
@@ -1430,27 +1429,27 @@ export default function FinanceSection({
                   return (
                     <div
                       key={house.houseName}
-                      className="border border-slate-200 rounded-2xl bg-[#f8fafc] hover:bg-white transition duration-200 shadow-2xs overflow-hidden"
+                      className="border border-[#E4DFD4] rounded-2xl bg-[#F6F4EF] hover:bg-white transition duration-200 shadow-2xs overflow-hidden"
                     >
                       {/* House Card Header */}
                       <div className="p-4 space-y-2.5">
                         <div className="flex items-center justify-between">
                           <div className="flex items-center space-x-2">
-                            <span className="h-6 w-6 rounded-full bg-emerald-100 text-[#064e3b] font-black text-xs flex items-center justify-center font-mono">
+                            <span className="h-6 w-6 rounded-full bg-[#E6ECF6] text-[#17223B] font-black text-xs flex items-center justify-center font-mono">
                               {toBanglaNum(idx + 1)}
                             </span>
-                            <h4 className="text-sm font-black text-[#064e3b]">{house.houseName}</h4>
+                            <h4 className="text-sm font-black text-[#17223B]">{house.houseName}</h4>
                           </div>
 
                           <div className="text-right font-mono">
-                            <span className="text-base font-black text-[#0f766e]">
+                            <span className="text-base font-black text-[#243B6B]">
                               ৳ {toBanglaNum(house.total.toLocaleString('bn-BD'))}
                             </span>
                           </div>
                         </div>
 
                         {/* House Quick Metrics */}
-                        <div className="grid grid-cols-3 gap-2 text-center text-[10px] bg-white p-2 rounded-xl border border-slate-200">
+                        <div className="grid grid-cols-3 gap-2 text-center text-[10px] bg-white p-2 rounded-xl border border-[#E4DFD4]">
                           <div>
                             <span className="text-gray-400 block">মোট দাতা</span>
                             <span className="font-bold text-gray-800">{toBanglaNum(house.count)} জন</span>
@@ -1461,7 +1460,7 @@ export default function FinanceSection({
                           </div>
                           <div>
                             <span className="text-gray-400 block">সর্বোচ্চ দান</span>
-                            <span className="font-bold text-[#064e3b]">৳{toBanglaNum(house.maxDonation.toLocaleString('bn-BD'))}</span>
+                            <span className="font-bold text-[#17223B]">৳{toBanglaNum(house.maxDonation.toLocaleString('bn-BD'))}</span>
                           </div>
                         </div>
 
@@ -1469,7 +1468,7 @@ export default function FinanceSection({
                         <button
                           type="button"
                           onClick={() => setExpandedHouse(isExpanded ? null : house.houseName)}
-                          className="w-full py-1.5 px-3 bg-emerald-50 hover:bg-emerald-100 text-[#064e3b] rounded-xl text-xs font-bold transition flex items-center justify-center space-x-1.5 cursor-pointer"
+                          className="w-full py-1.5 px-3 bg-[#EDF1F8] hover:bg-[#E6ECF6] text-[#17223B] rounded-xl text-xs font-bold transition flex items-center justify-center space-x-1.5 cursor-pointer"
                         >
                           <span>{isExpanded ? 'তালিকা লুকান' : 'বিস্তারিত দাতা তালিকা দেখুন'}</span>
                           {isExpanded ? <ChevronUp className="h-3.5 w-3.5" /> : <ChevronDown className="h-3.5 w-3.5" />}
@@ -1478,7 +1477,7 @@ export default function FinanceSection({
 
                       {/* Expandable Donor List Table */}
                       {isExpanded && (
-                        <div className="border-t border-slate-200 bg-white p-3 space-y-2 max-h-60 overflow-y-auto">
+                        <div className="border-t border-[#E4DFD4] bg-white p-3 space-y-2 max-h-60 overflow-y-auto">
                           <table className="min-w-full divide-y divide-slate-100 text-xs">
                             <thead>
                               <tr className="text-gray-500 text-[10px]">
@@ -1490,13 +1489,13 @@ export default function FinanceSection({
                             </thead>
                             <tbody className="divide-y divide-slate-100">
                               {house.donors.map((d, dIdx) => (
-                                <tr key={d.id} className="hover:bg-slate-50">
+                                <tr key={d.id} className="hover:bg-[#F6F4EF]">
                                   <td className="py-1 text-gray-400 font-mono">{toBanglaNum(dIdx + 1)}</td>
                                   <td className="py-1 font-medium text-gray-800">{d.donorName || 'নাম প্রকাশে অনিচ্ছুক'}</td>
                                   <td className="py-1 text-center font-mono text-gray-500">
                                     {d.receiptNo ? toBanglaNum(d.receiptNo) : '-'}
                                   </td>
-                                  <td className="py-1 text-right font-black font-mono text-[#0f766e]">
+                                  <td className="py-1 text-right font-black font-mono text-[#243B6B]">
                                     ৳ {toBanglaNum(d.amount.toLocaleString('bn-BD'))}
                                   </td>
                                 </tr>
@@ -1524,22 +1523,22 @@ export default function FinanceSection({
       {activeDivision === 'audit-comparison' && (
         <div className="space-y-6 animate-fade-in">
           {/* Audit Declaration Banner */}
-          <div className="bg-gradient-to-r from-amber-500/10 via-emerald-500/10 to-teal-500/10 border-2 border-amber-300 rounded-3xl p-5 sm:p-6 space-y-3 shadow-xs">
+          <div className="bg-gradient-to-r from-[#A97D32]/10 via-[#335494]/10 to-[#243B6B]/10 border border-[#D8BE84] rounded-3xl p-5 sm:p-6 space-y-3 shadow-xs">
             <div className="flex items-center space-x-3">
               <span className="p-2 bg-amber-500 text-white rounded-2xl shadow-xs">
                 <ShieldCheck className="h-6 w-6" />
               </span>
               <div>
-                <h3 className="text-base sm:text-lg font-black text-[#064e3b]">
+                <h3 className="text-base sm:text-lg font-black text-[#17223B]">
                   হিসাবের স্বচ্ছতা ও সঠিকতার প্রাতিষ্ঠানিক নিরীক্ষা নীতি
                 </h3>
-                <span className="text-xs font-bold text-[#d97706]">
+                <span className="text-xs font-bold text-[#825D1D]">
                   সোনারগাঁও পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ
                 </span>
               </div>
             </div>
 
-            <p className="text-xs sm:text-sm text-gray-700 leading-relaxed font-light bg-white p-4 rounded-2xl border border-amber-200">
+            <p className="text-xs sm:text-sm text-gray-700 leading-relaxed font-light bg-white p-4 rounded-2xl border border-[#E6D5B0]">
               <b>কেন দুইটা হিসাব পদ্ধতি আলাদা বিভাগে রাখা হয়েছে?</b>
               <br />
               ১. <b>ম্যানুয়াল আয়-ব্যয় পোস্টিং (বিভাগ ১):</b> মাহফিলের কেন্দ্রীয় তহবিল ও সার্বিক খরচাদি—যেমন তাবাররুক, সাউন্ড সিস্টেম, স্টেজ ডেকোরেশন, মেহমান ও বক্তা হাদিয়া এবং কেন্দ্রীয় সাধারণ অনুদানের খতিয়ান।
@@ -1553,51 +1552,51 @@ export default function FinanceSection({
           {/* Side-by-Side Comparison Columns */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Column 1: Manual Central Ledger Summary */}
-            <div className="bg-white border-2 border-[#0f766e]/30 rounded-3xl p-5 sm:p-6 shadow-sm space-y-4">
-              <div className="flex items-center justify-between border-b border-slate-200 pb-3">
+            <div className="bg-white border-2 border-[#243B6B]/30 rounded-3xl p-5 sm:p-6 shadow-sm space-y-4">
+              <div className="flex items-center justify-between border-b border-[#E4DFD4] pb-3">
                 <div className="flex items-center space-x-2">
-                  <span className="p-2 bg-emerald-100 text-[#0f766e] rounded-xl">
+                  <span className="p-2 bg-[#E6ECF6] text-[#243B6B] rounded-xl">
                     <FileSpreadsheet className="h-5 w-5" />
                   </span>
                   <div>
-                    <h4 className="text-sm font-black text-[#064e3b]">কেন্দ্রীয় ম্যানুয়াল আয়-ব্যয় লেজার</h4>
+                    <h4 className="text-sm font-black text-[#17223B]">কেন্দ্রীয় ম্যানুয়াল আয়-ব্যয় লেজার</h4>
                     <span className="text-[11px] text-gray-500">বিভাগ ১ এর নির্যাস</span>
                   </div>
                 </div>
-                <span className="text-xs font-bold px-2.5 py-1 bg-emerald-100 text-emerald-900 rounded-full font-mono">
+                <span className="text-xs font-bold px-2.5 py-1 bg-[#E6ECF6] text-[#10192B] rounded-full font-mono">
                   {toBanglaNum(selectedYear === 'all' ? 'সব বছর' : `${selectedYear} খ্রি.`)}
                 </span>
               </div>
 
               <div className="space-y-2.5 text-xs">
-                <div className="flex justify-between py-1 border-b border-dashed border-slate-200">
+                <div className="flex justify-between py-1 border-b border-dashed border-[#E4DFD4]">
                   <span className="text-gray-600">বিগত বছরের প্রারম্ভিক উদ্বৃত্ত:</span>
                   <span className="font-mono font-bold text-gray-800">৳ {toBanglaNum(manualOpeningBalance.toLocaleString('bn-BD'))}</span>
                 </div>
-                <div className="flex justify-between py-1 border-b border-dashed border-slate-200 text-[#0f766e]">
+                <div className="flex justify-between py-1 border-b border-dashed border-[#E4DFD4] text-[#243B6B]">
                   <span className="font-semibold">কেন্দ্রীয় মোট আয় (প্রাপ্তি):</span>
                   <span className="font-mono font-black">+ ৳ {toBanglaNum(manualTotalIncome.toLocaleString('bn-BD'))}</span>
                 </div>
-                <div className="flex justify-between py-1 border-b border-dashed border-slate-200 text-red-600">
+                <div className="flex justify-between py-1 border-b border-dashed border-[#E4DFD4] text-red-600">
                   <span className="font-semibold">কেন্দ্রীয় মোট ব্যয় (খরচ):</span>
                   <span className="font-mono font-black">- ৳ {toBanglaNum(manualTotalExpense.toLocaleString('bn-BD'))}</span>
                 </div>
-                <div className="flex justify-between py-1 border-b border-dashed border-slate-200 text-gray-700">
+                <div className="flex justify-between py-1 border-b border-dashed border-[#E4DFD4] text-gray-700">
                   <span>চলতি বছরের নিট স্থিতি:</span>
-                  <span className={`font-mono font-bold ${manualNetBalance >= 0 ? 'text-[#0f766e]' : 'text-red-600'}`}>
+                  <span className={`font-mono font-bold ${manualNetBalance >= 0 ? 'text-[#243B6B]' : 'text-red-600'}`}>
                     {manualNetBalance >= 0 ? '+' : '-'} ৳ {toBanglaNum(Math.abs(manualNetBalance).toLocaleString('bn-BD'))}
                   </span>
                 </div>
-                <div className="flex justify-between pt-2 text-sm font-black text-[#064e3b] bg-emerald-50 p-2.5 rounded-xl border border-emerald-200">
+                <div className="flex justify-between pt-2 text-sm font-black text-[#17223B] bg-[#EDF1F8] p-2.5 rounded-xl border border-[#C9D4E8]">
                   <span>সমাপনী হাতে নগদ (তহবিল):</span>
-                  <span className="font-mono text-[#0f766e]">৳ {toBanglaNum(manualEndingBalance.toLocaleString('bn-BD'))}</span>
+                  <span className="font-mono text-[#243B6B]">৳ {toBanglaNum(manualEndingBalance.toLocaleString('bn-BD'))}</span>
                 </div>
               </div>
 
               <button
                 type="button"
                 onClick={() => setActiveDivision('manual-ledger')}
-                className="w-full py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white rounded-xl text-xs font-bold transition flex items-center justify-center space-x-1 cursor-pointer"
+                className="w-full py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white rounded-xl text-xs font-bold transition flex items-center justify-center space-x-1 cursor-pointer"
               >
                 <span>ম্যানুয়াল লেজারের বিস্তারিত দেখুন</span>
                 <ArrowRight className="h-3.5 w-3.5" />
@@ -1605,10 +1604,10 @@ export default function FinanceSection({
             </div>
 
             {/* Column 2: House Collections Summary */}
-            <div className="bg-white border-2 border-[#d97706]/30 rounded-3xl p-5 sm:p-6 shadow-sm space-y-4">
-              <div className="flex items-center justify-between border-b border-slate-200 pb-3">
+            <div className="bg-white border-2 border-[#A97D32]/30 rounded-3xl p-5 sm:p-6 shadow-sm space-y-4">
+              <div className="flex items-center justify-between border-b border-[#E4DFD4] pb-3">
                 <div className="flex items-center space-x-2">
-                  <span className="p-2 bg-amber-100 text-amber-800 rounded-xl">
+                  <span className="p-2 bg-amber-100 text-[#704D0D] rounded-xl">
                     <Building2 className="h-5 w-5" />
                   </span>
                   <div>
@@ -1616,40 +1615,40 @@ export default function FinanceSection({
                     <span className="text-[11px] text-gray-500">বিভাগ ২ এর নির্যাস</span>
                   </div>
                 </div>
-                <span className="text-xs font-bold px-2.5 py-1 bg-amber-100 text-amber-900 rounded-full font-mono">
+                <span className="text-xs font-bold px-2.5 py-1 bg-amber-100 text-[#593C08] rounded-full font-mono">
                   {toBanglaNum(selectedYear === 'all' ? 'সব বছর' : `${selectedYear} খ্রি.`)}
                 </span>
               </div>
 
               <div className="space-y-2.5 text-xs">
-                <div className="flex justify-between py-1 border-b border-dashed border-slate-200">
+                <div className="flex justify-between py-1 border-b border-dashed border-[#E4DFD4]">
                   <span className="text-gray-600">মোট সক্রিয় বাড়ির সংখ্যা:</span>
                   <span className="font-mono font-bold text-gray-800">{toBanglaNum(activeHousesCount)} টি বাড়ি</span>
                 </div>
-                <div className="flex justify-between py-1 border-b border-dashed border-slate-200">
+                <div className="flex justify-between py-1 border-b border-dashed border-[#E4DFD4]">
                   <span className="text-gray-600">মোট চাঁতাদাতার সংখ্যা:</span>
                   <span className="font-mono font-bold text-gray-800">{toBanglaNum(totalHouseDonorsCount)} জন দাতা</span>
                 </div>
-                <div className="flex justify-between py-1 border-b border-dashed border-slate-200">
+                <div className="flex justify-between py-1 border-b border-dashed border-[#E4DFD4]">
                   <span className="text-gray-600">শীর্ষ সংগ্রহকারী বাড়ি:</span>
-                  <span className="font-bold text-[#064e3b]">{topHouse ? topHouse.houseName : '—'}</span>
+                  <span className="font-bold text-[#17223B]">{topHouse ? topHouse.houseName : '—'}</span>
                 </div>
-                <div className="flex justify-between py-1 border-b border-dashed border-slate-200">
+                <div className="flex justify-between py-1 border-b border-dashed border-[#E4DFD4]">
                   <span className="text-gray-600">শীর্ষ বাড়ির আদায়:</span>
-                  <span className="font-mono font-bold text-amber-800">
+                  <span className="font-mono font-bold text-[#704D0D]">
                     ৳ {toBanglaNum((topHouse?.total || 0).toLocaleString('bn-BD'))}
                   </span>
                 </div>
-                <div className="flex justify-between pt-2 text-sm font-black text-[#064e3b] bg-amber-50 p-2.5 rounded-xl border border-amber-200">
+                <div className="flex justify-between pt-2 text-sm font-black text-[#17223B] bg-[#FAF6EC] p-2.5 rounded-xl border border-[#E6D5B0]">
                   <span>সর্বমোট বাড়ি চাঁদা আদায়:</span>
-                  <span className="font-mono text-amber-800">৳ {toBanglaNum(houseTotalIncome.toLocaleString('bn-BD'))}</span>
+                  <span className="font-mono text-[#704D0D]">৳ {toBanglaNum(houseTotalIncome.toLocaleString('bn-BD'))}</span>
                 </div>
               </div>
 
               <button
                 type="button"
                 onClick={() => setActiveDivision('house-accounting')}
-                className="w-full py-2 bg-[#064e3b] hover:bg-[#0f766e] text-white rounded-xl text-xs font-bold transition flex items-center justify-center space-x-1 cursor-pointer"
+                className="w-full py-2 bg-[#17223B] hover:bg-[#243B6B] text-white rounded-xl text-xs font-bold transition flex items-center justify-center space-x-1 cursor-pointer"
               >
                 <span>বাড়ি ভিত্তিক বিস্তারিত দেখুন</span>
                 <ArrowRight className="h-3.5 w-3.5" />
@@ -1677,18 +1676,18 @@ export default function FinanceSection({
       {/* MODAL 2: Full Summary Print Report Modal */}
       {showReportModal && (
         <div className="fixed inset-0 z-50 overflow-y-auto flex items-center justify-center p-2 sm:p-4 bg-black/70 backdrop-blur-sm">
-          <div className="relative bg-[#f8fafc] border-2 border-[#0f766e] rounded-3xl max-w-5xl w-full p-4 sm:p-6 shadow-2xl animate-scale-in max-h-[92vh] overflow-y-auto">
-            <div className="flex justify-between items-center pb-3 mb-3 border-b border-[#cbd5e1] print:hidden">
+          <div className="relative bg-[#F6F4EF] border-2 border-[#243B6B] rounded-3xl max-w-5xl w-full p-4 sm:p-6 shadow-2xl animate-scale-in max-h-[92vh] overflow-y-auto">
+            <div className="flex justify-between items-center pb-3 mb-3 border-b border-[#CFC9BC] print:hidden">
               <div className="flex items-center space-x-2">
-                <span className="p-1.5 bg-[#0f766e]/10 text-[#0f766e] rounded-lg">
+                <span className="p-1.5 bg-[#243B6B]/10 text-[#243B6B] rounded-lg">
                   <BookOpen className="h-5 w-5" />
                 </span>
-                <span className="font-bold text-[#064e3b] text-base">বার্ষিক আয়-ব্যয় বিবরণী রিপোর্ট</span>
+                <span className="font-bold text-[#17223B] text-base">বার্ষিক আয়-ব্যয় বিবরণী রিপোর্ট</span>
               </div>
               <button
                 id="close-report-modal"
                 onClick={() => setShowReportModal(false)}
-                className="p-1.5 rounded-full bg-[#f1f5f9] hover:bg-[#e2e8f0] text-[#0f766e] hover:text-[#064e3b] transition cursor-pointer"
+                className="p-1.5 rounded-full bg-[#EDE9E0] hover:bg-[#E4DFD4] text-[#243B6B] hover:text-[#17223B] transition cursor-pointer"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -1750,14 +1749,14 @@ export default function FinanceSection({
       {/* MODAL 5: Admin Password Verification for Report Download */}
       {showAdminAuthModal && (
         <div className="fixed inset-0 z-50 overflow-y-auto flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm animate-fade-in">
-          <div className="relative bg-white border border-[#cbd5e1] rounded-2xl max-w-md w-full p-6 shadow-2xl animate-scale-in space-y-4">
+          <div className="relative bg-white border border-[#CFC9BC] rounded-2xl max-w-md w-full p-6 shadow-2xl animate-scale-in space-y-4">
             <div className="flex justify-between items-start">
               <div className="flex items-center space-x-3">
-                <div className="p-2.5 bg-amber-50 text-[#d97706] rounded-xl border border-amber-200/60 shadow-xs">
+                <div className="p-2.5 bg-[#FAF6EC] text-[#825D1D] rounded-xl border border-[#E6D5B0]/60 shadow-xs">
                   <Lock className="h-6 w-6" />
                 </div>
                 <div>
-                  <h3 className="text-base font-extrabold text-[#064e3b]">অ্যাডমিন পাসওয়ার্ড আবশ্যক</h3>
+                  <h3 className="text-base font-extrabold text-[#17223B]">অ্যাডমিন পাসওয়ার্ড আবশ্যক</h3>
                   <p className="text-xs text-gray-500 font-medium">রিপোর্ট ডাউনলোড বা দেখতে অ্যাডমিন অনুমোদন প্রয়োজন</p>
                 </div>
               </div>
@@ -1773,15 +1772,15 @@ export default function FinanceSection({
               </button>
             </div>
 
-            <p className="text-xs text-[#3c3c3c]/80 leading-relaxed bg-slate-50 p-3 rounded-xl border border-slate-200">
+            <p className="text-xs text-[#2F343D]/80 leading-relaxed bg-[#F6F4EF] p-3 rounded-xl border border-[#E4DFD4]">
               নিরাপত্তা স্বার্থে পূর্ণাঙ্গ বার্ষিক আয়-ব্যয় রিপোর্ট, হিসাব খতিয়ান শিট ও এক্সপোর্ট ফাইল ডাউনলোডের জন্য নির্ধারিত অ্যাডমিন পাসওয়ার্ড প্রদান করুন।
             </p>
 
             <form onSubmit={handleAdminAuthSubmit} className="space-y-4 pt-1">
               <div>
-                <label className="block text-xs font-bold text-[#064e3b] mb-1.5 flex items-center justify-between">
+                <label className="block text-xs font-bold text-[#17223B] mb-1.5 flex items-center justify-between">
                   <span>অ্যাডমিন পাসওয়ার্ড</span>
-                  <KeyRound className="h-3.5 w-3.5 text-[#0f766e]" />
+                  <KeyRound className="h-3.5 w-3.5 text-[#243B6B]" />
                 </label>
                 <input
                   type="password"
@@ -1792,7 +1791,7 @@ export default function FinanceSection({
                     setAdminPasswordInput(e.target.value);
                     if (adminAuthError) setAdminAuthError('');
                   }}
-                  className="w-full bg-[#f8fafc] border border-[#cbd5e1] rounded-xl px-3.5 py-2.5 text-sm font-semibold text-gray-900 focus:ring-2 focus:ring-[#0f766e] focus:outline-none placeholder:text-gray-400"
+                  className="w-full bg-[#F6F4EF] border border-[#CFC9BC] rounded-xl px-3.5 py-2.5 text-sm font-semibold text-gray-900 focus:ring-2 focus:ring-[#243B6B] focus:outline-none placeholder:text-gray-400"
                 />
                 {adminAuthError && (
                   <p className="text-xs text-red-600 font-bold mt-1.5 flex items-center space-x-1">
@@ -1816,7 +1815,7 @@ export default function FinanceSection({
                 </button>
                 <button
                   type="submit"
-                  className="flex-1 py-2.5 px-3 bg-[#0f766e] hover:bg-[#0d9488] text-white rounded-xl text-xs font-bold transition shadow-md cursor-pointer flex items-center justify-center space-x-1.5"
+                  className="flex-1 py-2.5 px-3 bg-[#243B6B] hover:bg-[#1A2D54] text-white rounded-xl text-xs font-bold transition shadow-md cursor-pointer flex items-center justify-center space-x-1.5"
                 >
                   <CheckCircle2 className="h-4 w-4" />
                   <span>যাচাই ও ডাউনলোড</span>

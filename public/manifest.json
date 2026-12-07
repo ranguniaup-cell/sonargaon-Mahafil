@@ -10,8 +10,8 @@
   "display": "standalone",
   "display_override": ["standalone", "window-controls-overlay", "minimal-ui"],
   "orientation": "portrait",
-  "background_color": "#064e3b",
-  "theme_color": "#0f766e",
+  "background_color": "#10192B",
+  "theme_color": "#18243E",
   "prefer_related_applications": false,
   "categories": ["utilities", "lifestyle", "education", "books"],
   "icons": [

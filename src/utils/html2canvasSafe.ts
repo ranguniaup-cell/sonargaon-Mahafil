@@ -10,7 +10,7 @@ export function oklabToRgb(str: string): string {
     const inner = str.replace(/^oklab\(/i, '').replace(/\)$/, '').trim();
     const [colorPart, alphaPart] = inner.split('/');
     const parts = colorPart.trim().split(/[\s,]+/);
-    if (parts.length < 3) return 'rgb(15, 118, 110)';
+    if (parts.length < 3) return 'rgb(36, 59, 107)';
 
     let L = parseFloat(parts[0]);
     if (parts[0].includes('%')) L = L / 100;
@@ -55,7 +55,7 @@ export function oklabToRgb(str: string): string {
     }
     return `rgb(${r255}, ${g255}, ${b255})`;
   } catch {
-    return 'rgb(15, 118, 110)';
+    return 'rgb(36, 59, 107)';
   }
 }
 
@@ -64,7 +64,7 @@ export function oklchToRgb(str: string): string {
     const inner = str.replace(/^oklch\(/i, '').replace(/\)$/, '').trim();
     const [colorPart, alphaPart] = inner.split('/');
     const parts = colorPart.trim().split(/[\s,]+/);
-    if (parts.length < 3) return 'rgb(15, 118, 110)';
+    if (parts.length < 3) return 'rgb(36, 59, 107)';
 
     let L = parseFloat(parts[0]);
     if (parts[0].includes('%')) L = L / 100;
@@ -116,7 +116,7 @@ export function oklchToRgb(str: string): string {
     }
     return `rgb(${r255}, ${g255}, ${b255})`;
   } catch {
-    return 'rgb(15, 118, 110)';
+    return 'rgb(36, 59, 107)';
   }
 }
 
@@ -151,7 +151,7 @@ export function replaceColorFunction(cssText: string, funcName: string, converte
     try {
       result += converter(fullMatch);
     } catch {
-      result += 'rgb(15, 118, 110)';
+      result += 'rgb(36, 59, 107)';
     }
     i = j;
   }

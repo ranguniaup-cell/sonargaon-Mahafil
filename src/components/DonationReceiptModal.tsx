@@ -217,7 +217,7 @@ export default function DonationReceiptModal({
         const b_clamped = Math.round(Math.max(0, Math.min(1, f(b_val))) * 255);
         return `rgba(${r_clamped}, ${g_clamped}, ${b_clamped}, ${A})`;
       } catch (e) {
-        return 'rgb(15, 118, 110)';
+        return 'rgb(36, 59, 107)';
       }
     });
   };
@@ -344,20 +344,20 @@ export default function DonationReceiptModal({
 
   return (
     <div className="fixed inset-0 z-[120] flex items-center justify-center p-2 sm:p-4 bg-black/75 backdrop-blur-md overflow-y-auto print:p-0 print:bg-white print:static">
-      <div className="bg-white rounded-3xl shadow-2xl max-w-4xl w-full my-auto overflow-hidden border-2 border-[#d97706]/40 flex flex-col max-h-[96vh] print:border-none print:shadow-none print:max-w-none print:max-h-none">
+      <div className="bg-white rounded-3xl shadow-2xl max-w-4xl w-full my-auto overflow-hidden border-2 border-[#A97D32]/40 flex flex-col max-h-[96vh] print:border-none print:shadow-none print:max-w-none print:max-h-none">
         
         {/* Modal Top Control Bar */}
-        <div className="bg-gradient-to-r from-[#064e3b] via-[#0f766e] to-[#064e3b] px-4 sm:px-6 py-3.5 text-white flex items-center justify-between shadow-md print:hidden">
+        <div className="bg-gradient-to-r from-[#10192B] via-[#18243E] to-[#17223B] px-4 sm:px-6 py-3.5 text-white flex items-center justify-between shadow-md print:hidden">
           <div className="flex items-center space-x-2.5">
-            <div className="p-1.5 bg-amber-400/20 rounded-xl border border-amber-300/40 text-amber-300">
+            <div className="p-1.5 bg-amber-400/20 rounded-xl border border-[#D8BE84]/40 text-[#E2C27D]">
               <Sparkles className="h-5 w-5" />
             </div>
             <div>
               <h3 className="font-extrabold text-sm sm:text-base leading-tight tracking-tight flex items-center gap-1.5">
                 <span>চাঁদা আদায়ের অফিসিয়াল রশিদ</span>
-                <span className="bg-amber-400 text-[#064e3b] text-[10px] font-black px-2 py-0.5 rounded-full">ডিজিটাল ভাউচার</span>
+                <span className="bg-amber-400 text-[#17223B] text-[10px] font-black px-2 py-0.5 rounded-full">ডিজিটাল ভাউচার</span>
               </h3>
-              <p className="text-[11px] text-emerald-100/90 font-light">চাঁদাদাতার নামে নান্দনিক ইসলামিক ডিজাইনের পূর্ণাঙ্গ রশিদ</p>
+              <p className="text-[11px] text-[#E6ECF6]/90 font-light">চাঁদাদাতার নামে নান্দনিক ইসলামিক ডিজাইনের পূর্ণাঙ্গ রশিদ</p>
             </div>
           </div>
 
@@ -366,7 +366,7 @@ export default function DonationReceiptModal({
               onClick={() => setIsEditing(!isEditing)}
               className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer border ${
                 isEditing
-                  ? 'bg-amber-400 text-[#064e3b] border-amber-300 shadow-sm'
+                  ? 'bg-amber-400 text-[#17223B] border-[#D8BE84] shadow-sm'
                   : 'bg-white/10 hover:bg-white/20 text-white border-white/20'
               }`}
               title="তথ্য পরিবর্তন বা নতুন নাম লিখুন"
@@ -386,71 +386,71 @@ export default function DonationReceiptModal({
         </div>
 
         {/* Modal Main Content (Split view: Editor & Live Receipt Preview) */}
-        <div className="flex-1 overflow-y-auto p-3 sm:p-5 space-y-4 bg-slate-100/70 print:p-0 print:bg-white">
+        <div className="flex-1 overflow-y-auto p-3 sm:p-5 space-y-4 bg-[#EDE9E0]/70 print:p-0 print:bg-white">
           
           {/* Collapsible Easy Data Input Form */}
           {isEditing && (
-            <div className="bg-white p-4 sm:p-5 rounded-2xl border-2 border-emerald-600/30 shadow-sm space-y-4 print:hidden animate-fade-in">
-              <div className="flex items-center justify-between pb-2 border-b border-slate-200">
-                <span className="text-xs font-black text-[#064e3b] flex items-center gap-1.5">
-                  <User className="h-4 w-4 text-[#0f766e]" />
+            <div className="bg-white p-4 sm:p-5 rounded-2xl border-2 border-[#243B6B]/30 shadow-sm space-y-4 print:hidden animate-fade-in">
+              <div className="flex items-center justify-between pb-2 border-b border-[#E4DFD4]">
+                <span className="text-xs font-black text-[#17223B] flex items-center gap-1.5">
+                  <User className="h-4 w-4 text-[#243B6B]" />
                   <span>চাঁদাদাতার তথ্য ইনপুট ফরম (সহজেই পূরণ করুন):</span>
                 </span>
-                <span className="text-[11px] text-slate-500 font-medium">যেকোনো নাম লিখলে সাথে সাথে রশিদে আপডেট হবে</span>
+                <span className="text-[11px] text-[#646873] font-medium">যেকোনো নাম লিখলে সাথে সাথে রশিদে আপডেট হবে</span>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
                 {/* Donor Name */}
                 <div className="space-y-1">
-                  <label className="font-bold text-slate-700 block">চাঁদাদাতার নাম *</label>
+                  <label className="font-bold text-[#2F343D] block">চাঁদাদাতার নাম *</label>
                   <input
                     type="text"
                     value={formData.donorName}
                     onChange={(e) => setFormData({ ...formData, donorName: e.target.value })}
                     placeholder="যেমন: হাজী মোঃ আবুল বশর"
-                    className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#0f766e] focus:outline-none font-bold text-slate-900 bg-emerald-50/40"
+                    className="w-full px-3 py-2 border border-[#CFC9BC] rounded-xl focus:ring-2 focus:ring-[#243B6B] focus:outline-none font-bold text-[#17223B] bg-[#EDF1F8]/40"
                   />
                 </div>
 
                 {/* House Name / Address */}
                 <div className="space-y-1">
-                  <label className="font-bold text-slate-700 block">বাড়ি / ঠিকানা</label>
+                  <label className="font-bold text-[#2F343D] block">বাড়ি / ঠিকানা</label>
                   <input
                     type="text"
                     value={formData.houseName || ''}
                     onChange={(e) => setFormData({ ...formData, houseName: e.target.value })}
                     placeholder="যেমন: মৌলভী বাড়ি / সোনারগাঁও"
-                    className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#0f766e] focus:outline-none text-slate-900"
+                    className="w-full px-3 py-2 border border-[#CFC9BC] rounded-xl focus:ring-2 focus:ring-[#243B6B] focus:outline-none text-[#17223B]"
                   />
                 </div>
 
                 {/* Amount */}
                 <div className="space-y-1">
-                  <label className="font-bold text-slate-700 block">টাকার পরিমাণ (৳) *</label>
+                  <label className="font-bold text-[#2F343D] block">টাকার পরিমাণ (৳) *</label>
                   <input
                     type="number"
                     value={formData.amount}
                     onChange={(e) => setFormData({ ...formData, amount: e.target.value })}
                     placeholder="যেমন: ৫০০০"
-                    className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#0f766e] focus:outline-none font-black text-[#064e3b] bg-amber-50/50"
+                    className="w-full px-3 py-2 border border-[#CFC9BC] rounded-xl focus:ring-2 focus:ring-[#243B6B] focus:outline-none font-black text-[#17223B] bg-[#FAF6EC]/50"
                   />
                 </div>
 
                 {/* Receipt Number */}
                 <div className="space-y-1">
-                  <label className="font-bold text-slate-700 block">রশিদ নম্বর</label>
+                  <label className="font-bold text-[#2F343D] block">রশিদ নম্বর</label>
                   <div className="flex space-x-1.5">
                     <input
                       type="text"
                       value={formData.receiptNo}
                       onChange={(e) => setFormData({ ...formData, receiptNo: e.target.value })}
                       placeholder="যেমন: ১২৪"
-                      className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#0f766e] focus:outline-none font-bold text-red-700"
+                      className="w-full px-3 py-2 border border-[#CFC9BC] rounded-xl focus:ring-2 focus:ring-[#243B6B] focus:outline-none font-bold text-red-700"
                     />
                     <button
                       type="button"
                       onClick={() => setFormData({ ...formData, receiptNo: `${Math.floor(100 + Math.random() * 900)}` })}
-                      className="px-2 py-1 bg-slate-200 hover:bg-slate-300 rounded-xl text-slate-700 transition"
+                      className="px-2 py-1 bg-slate-200 hover:bg-slate-300 rounded-xl text-[#2F343D] transition"
                       title="অটো নম্বর"
                     >
                       <RefreshCw className="h-3.5 w-3.5" />
@@ -460,22 +460,22 @@ export default function DonationReceiptModal({
 
                 {/* Date */}
                 <div className="space-y-1">
-                  <label className="font-bold text-slate-700 block">তারিখ</label>
+                  <label className="font-bold text-[#2F343D] block">তারিখ</label>
                   <input
                     type="date"
                     value={formData.date}
                     onChange={(e) => setFormData({ ...formData, date: e.target.value })}
-                    className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#0f766e] focus:outline-none text-slate-900"
+                    className="w-full px-3 py-2 border border-[#CFC9BC] rounded-xl focus:ring-2 focus:ring-[#243B6B] focus:outline-none text-[#17223B]"
                   />
                 </div>
 
                 {/* Category */}
                 <div className="space-y-1">
-                  <label className="font-bold text-slate-700 block">আদায়ের খাত</label>
+                  <label className="font-bold text-[#2F343D] block">আদায়ের খাত</label>
                   <select
                     value={formData.category}
                     onChange={(e) => setFormData({ ...formData, category: e.target.value })}
-                    className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#0f766e] focus:outline-none font-semibold text-slate-900 bg-white"
+                    className="w-full px-3 py-2 border border-[#CFC9BC] rounded-xl focus:ring-2 focus:ring-[#243B6B] focus:outline-none font-semibold text-[#17223B] bg-white"
                   >
                     <option value="পবিত্র ঈদে মিলাদুন্নবী (দঃ) মাহফিল চাঁদা">পবিত্র ঈদে মিলাদুন্নবী (দঃ) মাহফিল চাঁদা</option>
                     <option value="বাড়ি ভিত্তিক বার্ষিক সাধারণ চাঁদা">বাড়ি ভিত্তিক বার্ষিক সাধারণ চাঁদা</option>
@@ -489,11 +489,11 @@ export default function DonationReceiptModal({
 
                 {/* Payment Mode */}
                 <div className="space-y-1">
-                  <label className="font-bold text-slate-700 block">পরিশোধের মাধ্যম</label>
+                  <label className="font-bold text-[#2F343D] block">পরিশোধের মাধ্যম</label>
                   <select
                     value={formData.paymentMethod || 'নগদ ক্যাশ (Cash)'}
                     onChange={(e) => setFormData({ ...formData, paymentMethod: e.target.value })}
-                    className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#0f766e] focus:outline-none text-slate-900 bg-white"
+                    className="w-full px-3 py-2 border border-[#CFC9BC] rounded-xl focus:ring-2 focus:ring-[#243B6B] focus:outline-none text-[#17223B] bg-white"
                   >
                     <option value="নগদ ক্যাশ (Cash)">নগদ ক্যাশ (Cash)</option>
                     <option value="বিকাশ (bKash)">বিকাশ (bKash)</option>
@@ -505,25 +505,25 @@ export default function DonationReceiptModal({
 
                 {/* Collector / Recorded By */}
                 <div className="space-y-1">
-                  <label className="font-bold text-slate-700 block">আদায়কারী / হিসাবরক্ষক</label>
+                  <label className="font-bold text-[#2F343D] block">আদায়কারী / হিসাবরক্ষক</label>
                   <input
                     type="text"
                     value={formData.recordedBy || ''}
                     onChange={(e) => setFormData({ ...formData, recordedBy: e.target.value })}
                     placeholder="যেমন: মো: তারেক জামাল"
-                    className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#0f766e] focus:outline-none text-slate-900"
+                    className="w-full px-3 py-2 border border-[#CFC9BC] rounded-xl focus:ring-2 focus:ring-[#243B6B] focus:outline-none text-[#17223B]"
                   />
                 </div>
 
                 {/* Year */}
                 <div className="space-y-1">
-                  <label className="font-bold text-slate-700 block">অর্থবছর / সন</label>
+                  <label className="font-bold text-[#2F343D] block">অর্থবছর / সন</label>
                   <input
                     type="text"
                     value={formData.year || '২০২৬'}
                     onChange={(e) => setFormData({ ...formData, year: e.target.value })}
                     placeholder="২০২৬"
-                    className="w-full px-3 py-2 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#0f766e] focus:outline-none text-slate-900"
+                    className="w-full px-3 py-2 border border-[#CFC9BC] rounded-xl focus:ring-2 focus:ring-[#243B6B] focus:outline-none text-[#17223B]"
                   />
                 </div>
               </div>
@@ -534,19 +534,19 @@ export default function DonationReceiptModal({
           <div className="flex justify-center">
             <div
               id="donation-receipt-render-card"
-              className="bg-white border-[3px] border-[#064e3b] rounded-2xl p-5 sm:p-7 max-w-2xl w-full shadow-xl relative text-[#1e293b] select-none overflow-hidden print:border-[2px] print:p-4 print:shadow-none print:max-w-none"
+              className="bg-white border-[3px] border-[#17223B] rounded-2xl p-5 sm:p-7 max-w-2xl w-full shadow-xl relative text-[#1e293b] select-none overflow-hidden print:border-[2px] print:p-4 print:shadow-none print:max-w-none"
               style={{
                 boxShadow: '0 10px 25px -5px rgba(6, 78, 59, 0.1), 0 8px 10px -6px rgba(6, 78, 59, 0.1)'
               }}
             >
               {/* Inner Decorative Golden Islamic Border */}
-              <div className="absolute inset-1.5 border border-dashed border-[#d97706]/70 rounded-xl pointer-events-none"></div>
+              <div className="absolute inset-1.5 border border-dashed border-[#A97D32]/70 rounded-xl pointer-events-none"></div>
               
               {/* Subtle Corner Ornaments */}
-              <div className="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-[#d97706] rounded-tl-sm pointer-events-none"></div>
-              <div className="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-[#d97706] rounded-tr-sm pointer-events-none"></div>
-              <div className="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-[#d97706] rounded-bl-sm pointer-events-none"></div>
-              <div className="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-[#d97706] rounded-br-sm pointer-events-none"></div>
+              <div className="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-[#A97D32] rounded-tl-sm pointer-events-none"></div>
+              <div className="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-[#A97D32] rounded-tr-sm pointer-events-none"></div>
+              <div className="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-[#A97D32] rounded-bl-sm pointer-events-none"></div>
+              <div className="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-[#A97D32] rounded-br-sm pointer-events-none"></div>
 
               {/* Watermark of Official Logo in the center */}
               <div className="absolute inset-0 flex items-center justify-center opacity-[0.055] pointer-events-none">
@@ -560,10 +560,10 @@ export default function DonationReceiptModal({
               </div>
 
               {/* 1. RECEIPT TOP HEADER */}
-              <div className="relative text-center pb-3 border-b-2 border-double border-[#0f766e]/30">
+              <div className="relative text-center pb-3 border-b-2 border-double border-[#243B6B]/30">
                 {/* Top Logo */}
                 <div className="absolute left-0 top-1/2 -translate-y-1/2 flex items-center">
-                  <div className="p-0.5 bg-gradient-to-tr from-[#d97706] to-[#0f766e] rounded-full shadow-sm">
+                  <div className="p-0.5 bg-gradient-to-tr from-[#A97D32] to-[#243B6B] rounded-full shadow-sm">
                     <img
                       src={logo}
                       onError={handleLogoError}
@@ -576,71 +576,71 @@ export default function DonationReceiptModal({
 
                 {/* Right Verified Seal Pill */}
                 <div className="absolute right-0 top-1/2 -translate-y-1/2 flex flex-col items-center">
-                  <div className="w-10 h-10 sm:w-13 sm:h-13 rounded-full border-2 border-dashed border-[#d97706] bg-amber-50/70 p-0.5 sm:p-1 flex flex-col items-center justify-center text-center shadow-xs">
-                    <ShieldCheck className="h-3.5 w-3.5 sm:h-5 sm:w-5 text-[#064e3b]" />
-                    <span className="text-[6px] sm:text-[7px] font-black text-[#064e3b] uppercase leading-tight tracking-tighter mt-0.5">যাচাইকৃত</span>
+                  <div className="w-10 h-10 sm:w-13 sm:h-13 rounded-full border-2 border-dashed border-[#A97D32] bg-[#FAF6EC]/70 p-0.5 sm:p-1 flex flex-col items-center justify-center text-center shadow-xs">
+                    <ShieldCheck className="h-3.5 w-3.5 sm:h-5 sm:w-5 text-[#17223B]" />
+                    <span className="text-[6px] sm:text-[7px] font-black text-[#17223B] uppercase leading-tight tracking-tighter mt-0.5">যাচাইকৃত</span>
                   </div>
                 </div>
 
                 {/* Arabic Bismillah */}
-                <div className="font-serif text-sm sm:text-base font-bold text-[#064e3b] tracking-wider mb-1">
+                <div className="font-serif text-sm sm:text-base font-bold text-[#17223B] tracking-wider mb-1">
                   بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
                 </div>
                 
                 {/* Organization Title */}
-                <h1 className="text-lg sm:text-2xl font-black text-[#064e3b] tracking-tight sm:px-16 leading-tight">
+                <h1 className="text-lg sm:text-2xl font-black text-[#17223B] tracking-tight sm:px-16 leading-tight">
                   পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ
                 </h1>
-                <p className="text-xs sm:text-sm font-bold text-[#0f766e] mt-0.5">
+                <p className="text-xs sm:text-sm font-bold text-[#243B6B] mt-0.5">
                   সোনারগাঁও (তুপ্পারপাড়), রাঙ্গুনিয়া, চট্টগ্রাম।
                 </p>
 
                 {/* Receipt Badge Header */}
-                <div className="inline-flex items-center justify-center mt-2 px-5 py-1 bg-gradient-to-r from-[#064e3b] via-[#0f766e] to-[#064e3b] text-amber-200 text-xs sm:text-sm font-black rounded-full border border-amber-300 shadow-sm">
+                <div className="inline-flex items-center justify-center mt-2 px-5 py-1 bg-gradient-to-r from-[#10192B] via-[#18243E] to-[#17223B] text-amber-200 text-xs sm:text-sm font-black rounded-full border border-[#D8BE84] shadow-sm">
                   <span>চাঁদা ও অনুদান আদায়ের রশিদ</span>
                 </div>
               </div>
 
               {/* 2. META DATA ROW (Receipt No, Date, Fiscal Year) */}
-              <div className="relative grid grid-cols-2 sm:grid-cols-3 gap-2 py-3 border-b border-slate-200 text-xs font-bold text-slate-800">
+              <div className="relative grid grid-cols-2 sm:grid-cols-3 gap-2 py-3 border-b border-[#E4DFD4] text-xs font-bold text-[#1A2420]">
                 <div className="flex items-center space-x-1.5">
-                  <span className="text-slate-500 font-semibold">রশিদ নম্বর:</span>
+                  <span className="text-[#646873] font-semibold">রশিদ নম্বর:</span>
                   <span className="px-2.5 py-0.5 bg-red-50 text-red-700 font-black font-mono border border-red-200 rounded-md">
                     #{toBanglaNum(formData.receiptNo || '০০১')}
                   </span>
                 </div>
 
                 <div className="flex items-center justify-start sm:justify-center space-x-1.5">
-                  <span className="text-slate-500 font-semibold">তারিখ:</span>
-                  <span className="text-[#064e3b] font-extrabold">{toBanglaDate(formData.date)}</span>
+                  <span className="text-[#646873] font-semibold">তারিখ:</span>
+                  <span className="text-[#17223B] font-extrabold">{toBanglaDate(formData.date)}</span>
                 </div>
 
                 <div className="col-span-2 sm:col-span-1 flex items-center justify-end space-x-1.5">
-                  <span className="text-slate-500 font-semibold">অর্থ সন:</span>
-                  <span className="text-emerald-800 font-black">{toBanglaNum(formData.year || 2026)} খ্রি. / ১৪৪৭-৪৮ হিজরী</span>
+                  <span className="text-[#646873] font-semibold">অর্থ সন:</span>
+                  <span className="text-[#17223B] font-black">{toBanglaNum(formData.year || 2026)} খ্রি. / ১৪৪৭-৪৮ হিজরী</span>
                 </div>
               </div>
 
               {/* 3. MAIN DONOR DETAILS IN STRUCTURED ROWS */}
-              <div className="relative py-4 space-y-3.5 text-xs sm:text-sm text-slate-900 leading-relaxed">
+              <div className="relative py-4 space-y-3.5 text-xs sm:text-sm text-[#17223B] leading-relaxed">
                 {/* Donor Name Row */}
-                <div className="flex items-baseline bg-emerald-50/50 p-2.5 rounded-xl border border-emerald-600/20">
-                  <span className="w-28 sm:w-32 shrink-0 font-extrabold text-[#064e3b] flex items-center gap-1">
-                    <User className="h-3.5 w-3.5 text-[#0f766e]" />
+                <div className="flex items-baseline bg-[#EDF1F8]/50 p-2.5 rounded-xl border border-[#243B6B]/20">
+                  <span className="w-28 sm:w-32 shrink-0 font-extrabold text-[#17223B] flex items-center gap-1">
+                    <User className="h-3.5 w-3.5 text-[#243B6B]" />
                     <span>চাঁদাদাতার নাম:</span>
                   </span>
-                  <span className="flex-1 font-black text-sm sm:text-base text-[#064e3b] tracking-wide">
+                  <span className="flex-1 font-black text-sm sm:text-base text-[#17223B] tracking-wide">
                     {formData.donorName || 'সম্মানিত চাঁদাদাতা'}
                   </span>
                 </div>
 
                 {/* House / Village & Address */}
                 <div className="flex items-baseline px-2">
-                  <span className="w-28 sm:w-32 shrink-0 font-bold text-slate-600 flex items-center gap-1">
-                    <Home className="h-3.5 w-3.5 text-[#0f766e]" />
+                  <span className="w-28 sm:w-32 shrink-0 font-bold text-[#4A524D] flex items-center gap-1">
+                    <Home className="h-3.5 w-3.5 text-[#243B6B]" />
                     <span>বাড়ি / ঠিকানা:</span>
                   </span>
-                  <span className="flex-1 font-bold text-slate-800 border-b border-dashed border-slate-400 pb-0.5">
+                  <span className="flex-1 font-bold text-[#1A2420] border-b border-dashed border-slate-400 pb-0.5">
                     {formData.houseName || 'সোনারগাঁও (তুপ্পারপাড়), রাঙ্গুনিয়া, চট্টগ্রাম'}
                   </span>
                 </div>
@@ -648,18 +648,18 @@ export default function DonationReceiptModal({
                 {/* Category & Payment Method */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 px-2">
                   <div className="flex items-baseline">
-                    <span className="w-24 shrink-0 font-bold text-slate-600 flex items-center gap-1">
-                      <Tag className="h-3.5 w-3.5 text-[#0f766e]" />
+                    <span className="w-24 shrink-0 font-bold text-[#4A524D] flex items-center gap-1">
+                      <Tag className="h-3.5 w-3.5 text-[#243B6B]" />
                       <span>আদায়ের খাত:</span>
                     </span>
-                    <span className="flex-1 font-extrabold text-[#064e3b] border-b border-dashed border-slate-400 pb-0.5">
+                    <span className="flex-1 font-extrabold text-[#17223B] border-b border-dashed border-slate-400 pb-0.5">
                       {formData.category === 'সাধারণ রশিদ কালেকশন' ? 'চাঁদা ও অনুদান' : (formData.category || 'চাঁদা ও অনুদান')}
                     </span>
                   </div>
 
                   <div className="flex items-baseline">
-                    <span className="w-24 shrink-0 font-bold text-slate-600">মাধ্যম:</span>
-                    <span className="flex-1 font-bold text-slate-800 border-b border-dashed border-slate-400 pb-0.5">
+                    <span className="w-24 shrink-0 font-bold text-[#4A524D]">মাধ্যম:</span>
+                    <span className="flex-1 font-bold text-[#1A2420] border-b border-dashed border-slate-400 pb-0.5">
                       {formData.paymentMethod || 'নগদ ক্যাশ (Cash)'}
                     </span>
                   </div>
@@ -668,89 +668,89 @@ export default function DonationReceiptModal({
                 {/* Amount / In-Kind Box - High Contrast & Prestigious */}
                 <div className="pt-2">
                   {formData.donationType === 'item' || formData.itemName ? (
-                    <div className="bg-gradient-to-r from-amber-500/15 via-amber-50 to-amber-500/15 border-2 border-[#d97706] rounded-2xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-between gap-2 shadow-xs">
+                    <div className="bg-gradient-to-r from-amber-500/15 via-amber-50 to-amber-500/15 border-2 border-[#A97D32] rounded-2xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-between gap-2 shadow-xs">
                       <div className="flex items-center space-x-2">
-                        <span className="text-xs sm:text-sm font-black text-[#064e3b] uppercase flex items-center gap-1">
-                          <Package className="h-4 w-4 text-[#d97706]" />
+                        <span className="text-xs sm:text-sm font-black text-[#17223B] uppercase flex items-center gap-1">
+                          <Package className="h-4 w-4 text-[#825D1D]" />
                           <span>দানকৃত পণ্য (Item):</span>
                         </span>
-                        <span className="text-base sm:text-lg font-black text-[#064e3b] bg-white px-3 py-1 rounded-xl border border-amber-400 shadow-xs">
+                        <span className="text-base sm:text-lg font-black text-[#17223B] bg-white px-3 py-1 rounded-xl border border-amber-400 shadow-xs">
                           {formData.itemName}
                         </span>
                       </div>
 
-                      <div className="text-xs font-bold text-emerald-950 italic text-center sm:text-right">
+                      <div className="text-xs font-bold text-[#10192B] italic text-center sm:text-right">
                         {numAmount > 0 ? (
                           <>
-                            <span className="text-slate-500 not-italic mr-1">আনুমানিক মূল্য:</span>
-                            <span className="font-extrabold text-[#064e3b]">৳ {toBanglaNum(numAmount.toLocaleString('bn-BD'))}/= ({toBanglaWords(numAmount)})</span>
+                            <span className="text-[#646873] not-italic mr-1">আনুমানিক মূল্য:</span>
+                            <span className="font-extrabold text-[#17223B]">৳ {toBanglaNum(numAmount.toLocaleString('bn-BD'))}/= ({toBanglaWords(numAmount)})</span>
                           </>
                         ) : (
-                          <span className="font-extrabold text-[#064e3b]">পণ্য ও খাদ্যসামগ্রী অনুদান</span>
+                          <span className="font-extrabold text-[#17223B]">পণ্য ও খাদ্যসামগ্রী অনুদান</span>
                         )}
                       </div>
                     </div>
                   ) : (
-                    <div className="bg-gradient-to-r from-[#064e3b]/10 via-amber-50 to-[#064e3b]/10 border-2 border-[#d97706] rounded-2xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-between gap-2 shadow-xs">
+                    <div className="bg-gradient-to-r from-[#17223B]/10 via-amber-50 to-[#17223B]/10 border-2 border-[#A97D32] rounded-2xl p-3 sm:p-4 flex flex-col sm:flex-row items-center justify-between gap-2 shadow-xs">
                       <div className="flex items-center space-x-2">
-                        <span className="text-xs sm:text-sm font-black text-[#064e3b] uppercase">টাকার পরিমাণ (Amount):</span>
-                        <span className="text-xl sm:text-2xl font-black text-[#064e3b] font-mono bg-white px-3 py-1 rounded-xl border border-emerald-600/30 shadow-xs">
+                        <span className="text-xs sm:text-sm font-black text-[#17223B] uppercase">টাকার পরিমাণ (Amount):</span>
+                        <span className="text-xl sm:text-2xl font-black text-[#17223B] font-mono bg-white px-3 py-1 rounded-xl border border-[#243B6B]/30 shadow-xs">
                           ৳ {toBanglaNum(numAmount.toLocaleString('bn-BD'))}/=
                         </span>
                       </div>
 
-                      <div className="text-xs font-bold text-emerald-950 italic text-center sm:text-right">
-                        <span className="text-slate-500 not-italic mr-1">কথায়:</span>
-                        <span className="font-extrabold text-[#064e3b]">{toBanglaWords(numAmount)}</span>
+                      <div className="text-xs font-bold text-[#10192B] italic text-center sm:text-right">
+                        <span className="text-[#646873] not-italic mr-1">কথায়:</span>
+                        <span className="font-extrabold text-[#17223B]">{toBanglaWords(numAmount)}</span>
                       </div>
                     </div>
                   )}
                 </div>
 
                 {/* Dua / Islamic Blessings Message */}
-                <div className="bg-[#0f766e]/5 border border-[#0f766e]/15 rounded-xl p-2.5 text-center text-[11px] sm:text-xs text-[#064e3b] font-bold leading-relaxed italic">
+                <div className="bg-[#243B6B]/5 border border-[#243B6B]/15 rounded-xl p-2.5 text-center text-[11px] sm:text-xs text-[#17223B] font-bold leading-relaxed italic">
                   "আল্লাহ্ সুবহানাহু ওয়া তা'আলা আপনার এই নেক দান ও আর্থিক সহযোগিতাকে কবুল করুন এবং পরিবারে অফুরন্ত বরকত ও শান্তি দান করুন। আমিন।"
                 </div>
               </div>
 
               {/* 4. OFFICIAL SIGNATURES & STAMP AREA */}
-              <div className="relative pt-8 pb-2 grid grid-cols-3 gap-2 text-center text-[11px] sm:text-xs text-[#064e3b]">
+              <div className="relative pt-8 pb-2 grid grid-cols-3 gap-2 text-center text-[11px] sm:text-xs text-[#17223B]">
                 {/* 1. Collector Signature */}
                 <div className="space-y-1">
-                  <div className="h-6 flex items-end justify-center text-[10px] text-slate-500 font-semibold italic">
+                  <div className="h-6 flex items-end justify-center text-[10px] text-[#646873] font-semibold italic">
                     {formData.recordedBy || 'অনলাইন এন্ট্রি'}
                   </div>
                   <div className="border-t border-slate-400 pt-1 font-black">
                     আদায়কারী / হিসাবরক্ষক
                   </div>
-                  <p className="text-[9px] text-slate-500">স্বাক্ষর ও সিল</p>
+                  <p className="text-[9px] text-[#646873]">স্বাক্ষর ও সিল</p>
                 </div>
 
                 {/* 2. Treasurer / Finance Secretary */}
                 <div className="space-y-1">
-                  <div className="h-6 flex items-end justify-center text-[10px] text-[#064e3b] font-bold">
+                  <div className="h-6 flex items-end justify-center text-[10px] text-[#17223B] font-bold">
                     মো: তারেক জামাল
                   </div>
                   <div className="border-t border-slate-400 pt-1 font-black">
                     অর্থ সম্পাদক / কোষাধ্যক্ষ
                   </div>
-                  <p className="text-[9px] text-slate-500">অনুমোদিত কপি</p>
+                  <p className="text-[9px] text-[#646873]">অনুমোদিত কপি</p>
                 </div>
 
                 {/* 3. President / Convener */}
                 <div className="space-y-1">
-                  <div className="h-6 flex items-end justify-center text-[10px] text-[#064e3b] font-bold">
+                  <div className="h-6 flex items-end justify-center text-[10px] text-[#17223B] font-bold">
                     মাস্টার মো: আবদুস সত্তার
                   </div>
                   <div className="border-t border-slate-400 pt-1 font-black">
                     সভাপতি / আহ্বায়ক
                   </div>
-                  <p className="text-[9px] text-slate-500">উদযাপন পরিষদ</p>
+                  <p className="text-[9px] text-[#646873]">উদযাপন পরিষদ</p>
                 </div>
               </div>
 
               {/* Bottom Micro Footer */}
-              <div className="relative pt-2 mt-2 border-t border-slate-200 flex justify-between items-center text-[9px] text-slate-400 font-medium">
+              <div className="relative pt-2 mt-2 border-t border-[#E4DFD4] flex justify-between items-center text-[9px] text-slate-400 font-medium">
                 <span>সোনারগাঁও পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ ম্যানেজমেন্ট সিস্টেম</span>
                 <span>স্বাক্ষরিত অফিসিয়াল ভাউচার</span>
               </div>
@@ -759,18 +759,18 @@ export default function DonationReceiptModal({
         </div>
 
         {/* Modal Bottom Action Toolbar */}
-        <div className="bg-white border-t border-slate-200 px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2.5 print:hidden">
+        <div className="bg-white border-t border-[#E4DFD4] px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-2.5 print:hidden">
           <div className="flex items-center space-x-2">
             <button
               onClick={handleCopySummary}
               className={`px-3 py-2 rounded-xl text-xs font-bold transition flex items-center space-x-1.5 cursor-pointer border ${
                 copied
-                  ? 'bg-emerald-600 text-white border-emerald-600'
-                  : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-300'
+                  ? 'bg-[#243B6B] text-white border-[#243B6B]'
+                  : 'bg-[#F6F4EF] hover:bg-[#EDE9E0] text-[#2F343D] border-[#CFC9BC]'
               }`}
               title="রশিদের বিবরণ টেক্সট কপি করুন"
             >
-              {copied ? <CheckCircle2 className="h-4 w-4 text-white" /> : <Copy className="h-4 w-4 text-slate-500" />}
+              {copied ? <CheckCircle2 className="h-4 w-4 text-white" /> : <Copy className="h-4 w-4 text-[#646873]" />}
               <span>{copied ? 'কপি হয়েছে!' : 'বিবরণ কপি'}</span>
             </button>
           </div>
@@ -780,10 +780,10 @@ export default function DonationReceiptModal({
             <button
               onClick={handleDownloadPNG}
               disabled={isDownloadingPng}
-              className="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold rounded-xl text-xs transition flex items-center space-x-1.5 border border-slate-300 cursor-pointer disabled:opacity-50"
+              className="px-3.5 py-2 bg-[#EDE9E0] hover:bg-slate-200 text-[#1A2420] font-bold rounded-xl text-xs transition flex items-center space-x-1.5 border border-[#CFC9BC] cursor-pointer disabled:opacity-50"
               title="ছবি হিসেবে সংরক্ষণ করুন"
             >
-              <ImageIcon className="h-4 w-4 text-[#0f766e]" />
+              <ImageIcon className="h-4 w-4 text-[#243B6B]" />
               <span>{isDownloadingPng ? 'প্রসেসিং...' : 'ছবি (PNG)'}</span>
             </button>
 
@@ -791,7 +791,7 @@ export default function DonationReceiptModal({
             <button
               onClick={handleDownloadPDF}
               disabled={isDownloadingPdf}
-              className="px-4 py-2 bg-gradient-to-r from-[#d97706] to-[#b45309] hover:from-[#b45309] hover:to-[#92400e] text-white font-bold rounded-xl text-xs shadow-md transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
+              className="px-4 py-2 bg-gradient-to-r from-[#A97D32] to-[#825D1D] hover:from-[#825D1D] hover:to-[#92400e] text-white font-bold rounded-xl text-xs shadow-md transition flex items-center space-x-1.5 cursor-pointer disabled:opacity-50"
               title="পিডিএফ ফাইল ডাউনলোড"
             >
               {isDownloadingPdf ? (
@@ -810,9 +810,9 @@ export default function DonationReceiptModal({
             {/* Print Button */}
             <button
               onClick={handlePrint}
-              className="px-4 py-2 bg-gradient-to-r from-[#064e3b] to-[#0f766e] hover:from-[#0f766e] hover:to-[#047857] text-white font-black rounded-xl text-xs shadow-md transition flex items-center space-x-1.5 cursor-pointer"
+              className="px-4 py-2 bg-gradient-to-r from-[#17223B] to-[#243B6B] hover:from-[#243B6B] hover:to-[#243B6B] text-white font-black rounded-xl text-xs shadow-md transition flex items-center space-x-1.5 cursor-pointer"
             >
-              <Printer className="h-4 w-4 text-amber-300" />
+              <Printer className="h-4 w-4 text-[#E2C27D]" />
               <span>প্রিন্ট করুন</span>
             </button>
           </div>

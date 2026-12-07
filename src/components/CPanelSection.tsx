@@ -291,16 +291,16 @@ export default function CPanelSection({
   // Define metadata for CPanel tabs to support responsive menus
   const cpanelTabs = [
     { id: 'quick-post', label: 'সহজ আয়-ব্যয় পোস্টিং', shortLabel: 'সহজ পোস্টিং', icon: Zap, color: 'text-amber-500' },
-    { id: 'manual-ledger', label: 'বছর ভিত্তিক ম্যানুয়াল পোস্টিং', shortLabel: 'ম্যানুয়াল পোস্টিং', icon: FileSpreadsheet, color: 'text-[#0f766e]' },
-    { id: 'collection-sheets', label: 'বাড়ি রিপোর্ট ও কালেকশন শিট', shortLabel: 'বাড়ি রিপোর্ট', icon: Building2, color: 'text-[#0f766e]' },
-    { id: 'visitors', label: 'লাইভ ভিজিটর ও ট্রাফিক', shortLabel: 'ভিজিটর', icon: Activity, color: 'text-emerald-600' },
-    { id: 'transactions', label: 'বিস্তারিত পোস্টিং', shortLabel: 'বিস্তারিত', icon: Coins, color: 'text-[#0f766e]' },
+    { id: 'manual-ledger', label: 'বছর ভিত্তিক ম্যানুয়াল পোস্টিং', shortLabel: 'ম্যানুয়াল পোস্টিং', icon: FileSpreadsheet, color: 'text-[#243B6B]' },
+    { id: 'collection-sheets', label: 'বাড়ি রিপোর্ট ও কালেকশন শিট', shortLabel: 'বাড়ি রিপোর্ট', icon: Building2, color: 'text-[#243B6B]' },
+    { id: 'visitors', label: 'লাইভ ভিজিটর ও ট্রাফিক', shortLabel: 'ভিজিটর', icon: Activity, color: 'text-[#243B6B]' },
+    { id: 'transactions', label: 'বিস্তারিত পোস্টিং', shortLabel: 'বিস্তারিত', icon: Coins, color: 'text-[#243B6B]' },
     { id: 'gallery', label: 'ফটো গ্যালারী ও ছবি আপলোড', shortLabel: 'ছবি আপলোড', icon: ImageIcon, color: 'text-amber-600' },
     { id: 'committee', label: 'কমিটি এডিট ও সংযোজন', shortLabel: 'কমিটি', icon: Users, color: 'text-blue-500' },
     { id: 'mahfil', label: 'মাহফিল বিবরণী এডিট', shortLabel: 'মাহফিল', icon: Calendar, color: 'text-rose-500' },
     { id: 'scholars', label: 'হুজুরদের তালিকা এডিট', shortLabel: 'হুজুরগণ', icon: Mic, color: 'text-purple-500' },
-    { id: 'activities', label: 'কার্যক্রম ও সেবাসমূহ', shortLabel: 'সেবা এডিট', icon: Sparkles, color: 'text-emerald-500' },
-    { id: 'settings', label: 'সিস্টেম সেটিংস প্যানেল', shortLabel: 'সেটিংস', icon: Settings, color: 'text-slate-600' }
+    { id: 'activities', label: 'কার্যক্রম ও সেবাসমূহ', shortLabel: 'সেবা এডিট', icon: Sparkles, color: 'text-[#3B5E9E]' },
+    { id: 'settings', label: 'সিস্টেম সেটিংস প্যানেল', shortLabel: 'সেটিংস', icon: Settings, color: 'text-[#4A524D]' }
   ] as const;
 
   // Translate numbers to Bengali digits
@@ -484,29 +484,29 @@ export default function CPanelSection({
   // Render Login Panel if not logged in
   if (!isAdminLoggedIn) {
     return (
-      <div id="cpanel-login-section" className="max-w-md mx-auto py-12 px-4 sm:px-6 lg:px-8 animate-fade-in text-[#3c3c3c]">
-        <div className="bg-white border-2 border-[#cbd5e1] hover:border-[#d97706] rounded-2xl p-6 sm:p-8 shadow-md space-y-6 relative transition duration-300">
+      <div id="cpanel-login-section" className="max-w-md mx-auto py-12 px-4 sm:px-6 lg:px-8 animate-fade-in text-[#2F343D]">
+        <div className="bg-white border-2 border-[#CFC9BC] hover:border-[#A97D32] rounded-2xl p-6 sm:p-8 shadow-md space-y-6 relative transition duration-300">
           {/* Decorative Corner Filigree */}
-          <div className="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-[#cbd5e1] rounded-tl-xl"></div>
-          <div className="absolute top-0 right-0 w-6 h-6 border-t-2 border-r-2 border-[#cbd5e1] rounded-tr-xl"></div>
+          <div className="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-[#CFC9BC] rounded-tl-xl"></div>
+          <div className="absolute top-0 right-0 w-6 h-6 border-t-2 border-r-2 border-[#CFC9BC] rounded-tr-xl"></div>
 
           <div className="text-center space-y-2">
-            <div className="h-12 w-12 bg-[#f1f5f9] border border-[#cbd5e1] rounded-full flex items-center justify-center mx-auto text-[#0f766e]">
+            <div className="h-12 w-12 bg-[#EDE9E0] border border-[#CFC9BC] rounded-full flex items-center justify-center mx-auto text-[#243B6B]">
               <Lock className="h-6 w-6" />
             </div>
-            <h3 className="text-xl font-bold text-[#064e3b] tracking-wide">সি-প্যানেল প্রবেশদ্বার (C-Panel)</h3>
-            <p className="text-xs text-[#3c3c3c]/80 font-light">
+            <h3 className="text-xl font-bold text-[#17223B] tracking-wide">সি-প্যানেল প্রবেশদ্বার (C-Panel)</h3>
+            <p className="text-xs text-[#2F343D]/80 font-light">
               উদযাপন পরিষদের অর্থ সম্পাদক ও পরিচালকদের জন্য সংরক্ষিত প্রশাসনিক প্যানেল।
             </p>
           </div>
 
           <form onSubmit={handleLogin} className="space-y-4">
             <div>
-              <label className="block text-xs font-semibold text-[#0f766e] uppercase tracking-wider mb-1.5">
+              <label className="block text-xs font-semibold text-[#243B6B] uppercase tracking-wider mb-1.5">
                 পাসওয়ার্ড প্রদান করুন (Password)
               </label>
               <div className="relative">
-                <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#d97706]">
+                <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#825D1D]">
                   <Key className="h-4 w-4" />
                 </div>
                 <input
@@ -516,7 +516,7 @@ export default function CPanelSection({
                   placeholder="পাসওয়ার্ড লিখুন..."
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="block w-full pl-9 pr-3 py-2.5 bg-white border border-[#cbd5e1] rounded-xl text-sm text-[#3c3c3c] placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] focus:ring-1 focus:ring-[#d97706] transition"
+                  className="block w-full pl-9 pr-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-sm text-[#2F343D] placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] focus:ring-1 focus:ring-[#A97D32] transition"
                 />
               </div>
             </div>
@@ -531,7 +531,7 @@ export default function CPanelSection({
             <button
               id="admin-login-submit"
               type="submit"
-              className="w-full py-3 px-4 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-xl text-sm transition-all duration-300 shadow-md cursor-pointer"
+              className="w-full py-3 px-4 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-xl text-sm transition-all duration-300 shadow-md cursor-pointer"
             >
               লগইন করুন
             </button>
@@ -543,25 +543,25 @@ export default function CPanelSection({
 
   // Render Logged-In Administrative Controls
   return (
-    <div id="cpanel-admin-section" className="space-y-8 pb-24 md:pb-16 animate-fade-in text-[#3c3c3c]">
+    <div id="cpanel-admin-section" className="space-y-8 pb-24 md:pb-16 animate-fade-in text-[#2F343D]">
       {/* Live Visitor Status Ribbon for Admin Awareness */}
-      <div className="bg-gradient-to-r from-emerald-50 via-teal-50/60 to-white border border-emerald-300/80 rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-2.5 shadow-xs">
+      <div className="bg-gradient-to-r from-[#EDF1F8] via-[#F6F4EF]/60 to-white border border-[#AEBED9]/80 rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-2.5 shadow-xs">
         <div className="flex items-center gap-2.5 flex-wrap">
-          <div className="flex items-center gap-2 bg-white px-2.5 py-1 rounded-full border border-emerald-200 shadow-xs">
+          <div className="flex items-center gap-2 bg-white px-2.5 py-1 rounded-full border border-[#C9D4E8] shadow-xs">
             <span className="relative flex h-2.5 w-2.5">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-600"></span>
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#3B5E9E] opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#243B6B]"></span>
             </span>
-            <span className="text-xs font-bold text-emerald-800">
-              লাইভ অনলাইনে: <span className="text-emerald-950 font-black">{toBanglaNum(activeVisitorCount)} জন</span>
+            <span className="text-xs font-bold text-[#17223B]">
+              লাইভ অনলাইনে: <span className="text-[#10192B] font-black">{toBanglaNum(activeVisitorCount)} জন</span>
             </span>
           </div>
 
-          <div className="flex items-center gap-2 text-xs text-slate-700 font-medium">
+          <div className="flex items-center gap-2 text-xs text-[#2F343D] font-medium">
             <span className="text-slate-300">|</span>
-            <span>আজকের ভিজিট: <span className="font-bold text-amber-700">{toBanglaNum(visitorSummary?.dailyVisits?.[new Date().toISOString().slice(0,10)] ?? visitorSummary?.todayVisits ?? 0)} বার</span></span>
+            <span>আজকের ভিজিট: <span className="font-bold text-[#825D1D]">{toBanglaNum(visitorSummary?.dailyVisits?.[new Date().toISOString().slice(0,10)] ?? visitorSummary?.todayVisits ?? 0)} বার</span></span>
             <span className="text-slate-300 hidden sm:inline">|</span>
-            <span className="hidden sm:inline">সর্বমোট ভিউ: <span className="font-bold text-[#0f766e]">{toBanglaNum(visitorSummary?.totalVisits ?? 0)} বার</span></span>
+            <span className="hidden sm:inline">সর্বমোট ভিউ: <span className="font-bold text-[#243B6B]">{toBanglaNum(visitorSummary?.totalVisits ?? 0)} বার</span></span>
           </div>
         </div>
 
@@ -569,17 +569,17 @@ export default function CPanelSection({
           <button
             type="button"
             onClick={() => setShowDuplicateAuditModal(true)}
-            className="px-3 py-1 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300 shadow-2xs"
+            className="px-3 py-1 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer bg-amber-100 hover:bg-amber-200 text-[#593C08] border border-[#D8BE84] shadow-2xs"
             title="একই ব্যক্তির নামে কোন ডুপ্লিকেট পোস্টিং রয়েছে কি না নিরীক্ষা ও সমাধান করুন"
           >
-            <Copy className="h-3.5 w-3.5 text-amber-700" />
+            <Copy className="h-3.5 w-3.5 text-[#825D1D]" />
             <span>ডুপ্লিকেট পোস্টিং চেক</span>
             {duplicateExactCount > 0 ? (
               <span className="bg-red-600 text-white text-[10px] px-1.5 py-0.2 rounded-full font-black animate-pulse">
                 {toBanglaNum(duplicateExactCount)}
               </span>
             ) : (
-              <span className="bg-emerald-600 text-white text-[10px] px-1.5 py-0.2 rounded-full font-bold">
+              <span className="bg-[#243B6B] text-white text-[10px] px-1.5 py-0.2 rounded-full font-bold">
                 ০
               </span>
             )}
@@ -590,8 +590,8 @@ export default function CPanelSection({
             onClick={() => setCpanelTab('visitors')}
             className={`px-3 py-1 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
               cpanelTab === 'visitors'
-                ? 'bg-[#0f766e] text-white shadow-xs'
-                : 'bg-emerald-100 hover:bg-emerald-200 text-emerald-900'
+                ? 'bg-[#243B6B] text-white shadow-xs'
+                : 'bg-[#E6ECF6] hover:bg-[#DCE4F2] text-[#10192B]'
             }`}
           >
             <Activity className="h-3.5 w-3.5" />
@@ -605,22 +605,22 @@ export default function CPanelSection({
         {/* Card 1: Report Menu Public Approval */}
         <div className={`rounded-2xl p-4 sm:p-5 border transition-all duration-300 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 ${
           mahfilDetails?.isReportPublic 
-            ? 'bg-gradient-to-r from-emerald-900 to-[#064e3b] text-white border-emerald-700' 
+            ? 'bg-gradient-to-r from-[#17223B] to-[#17223B] text-white border-[#2F4B85]' 
             : 'bg-gradient-to-r from-amber-950/90 to-slate-900 text-white border-amber-800/80'
         }`}>
           <div className="flex items-center space-x-3.5">
             <div className={`p-2.5 rounded-xl shrink-0 ${
               mahfilDetails?.isReportPublic 
-                ? 'bg-emerald-400/20 text-emerald-300 border border-emerald-400/30' 
-                : 'bg-amber-400/20 text-amber-300 border border-amber-400/30'
+                ? 'bg-[#3B5E9E]/20 text-[#B8CBEB] border border-[#7E9CD0]/30' 
+                : 'bg-amber-400/20 text-[#E2C27D] border border-amber-400/30'
             }`}>
               {mahfilDetails?.isReportPublic ? <FileText className="h-6 w-6" /> : <Lock className="h-6 w-6" />}
             </div>
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-emerald-200">রিপোর্ট মেনু পাবলিক অনুমোদন</span>
+                <span className="text-xs font-bold uppercase tracking-wider text-[#D4E0F5]">রিপোর্ট মেনু পাবলিক অনুমোদন</span>
                 <span className={`text-[10px] font-black px-2 py-0.5 rounded-full ${
-                  mahfilDetails?.isReportPublic ? 'bg-emerald-500 text-white shadow-xs' : 'bg-amber-500 text-slate-950 font-extrabold shadow-xs'
+                  mahfilDetails?.isReportPublic ? 'bg-[#2E4B85] text-white shadow-xs' : 'bg-amber-500 text-slate-950 font-extrabold shadow-xs'
                 }`}>
                   {mahfilDetails?.isReportPublic ? '🟢 উন্মুক্ত ও সক্রিয়' : '🔒 অ্যাডমিন সংরক্ষিত'}
                 </span>
@@ -646,7 +646,7 @@ export default function CPanelSection({
             className={`px-4 py-2.5 rounded-xl text-xs font-extrabold shadow-md transition-all transform hover:scale-102 cursor-pointer flex items-center space-x-2 shrink-0 ${
               mahfilDetails?.isReportPublic 
                 ? 'bg-amber-400 hover:bg-amber-300 text-slate-950' 
-                : 'bg-emerald-400 hover:bg-emerald-300 text-slate-950'
+                : 'bg-[#3B5E9E] hover:bg-[#C9D4E8] text-slate-950'
             }`}
           >
             {mahfilDetails?.isReportPublic ? (
@@ -666,22 +666,22 @@ export default function CPanelSection({
         {/* Card 2: Finance Menu Public Approval */}
         <div className={`rounded-2xl p-4 sm:p-5 border transition-all duration-300 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 ${
           mahfilDetails?.isFinancePublic 
-            ? 'bg-gradient-to-r from-emerald-900 to-[#064e3b] text-white border-emerald-700' 
+            ? 'bg-gradient-to-r from-[#17223B] to-[#17223B] text-white border-[#2F4B85]' 
             : 'bg-gradient-to-r from-amber-950/90 to-slate-900 text-white border-amber-800/80'
         }`}>
           <div className="flex items-center space-x-3.5">
             <div className={`p-2.5 rounded-xl shrink-0 ${
               mahfilDetails?.isFinancePublic 
-                ? 'bg-emerald-400/20 text-emerald-300 border border-emerald-400/30' 
-                : 'bg-amber-400/20 text-amber-300 border border-amber-400/30'
+                ? 'bg-[#3B5E9E]/20 text-[#B8CBEB] border border-[#7E9CD0]/30' 
+                : 'bg-amber-400/20 text-[#E2C27D] border border-amber-400/30'
             }`}>
               {mahfilDetails?.isFinancePublic ? <Globe className="h-6 w-6" /> : <Lock className="h-6 w-6" />}
             </div>
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-emerald-200">আয়-ব্যয় হিসাব পাবলিক অনুমোদন</span>
+                <span className="text-xs font-bold uppercase tracking-wider text-[#D4E0F5]">আয়-ব্যয় হিসাব পাবলিক অনুমোদন</span>
                 <span className={`text-[10px] font-black px-2 py-0.5 rounded-full ${
-                  mahfilDetails?.isFinancePublic ? 'bg-emerald-500 text-white shadow-xs' : 'bg-amber-500 text-slate-950 font-extrabold shadow-xs'
+                  mahfilDetails?.isFinancePublic ? 'bg-[#2E4B85] text-white shadow-xs' : 'bg-amber-500 text-slate-950 font-extrabold shadow-xs'
                 }`}>
                   {mahfilDetails?.isFinancePublic ? '🟢 উন্মুক্ত ও সক্রিয়' : '🔒 অ্যাডমিন সংরক্ষিত'}
                 </span>
@@ -707,7 +707,7 @@ export default function CPanelSection({
             className={`px-4 py-2.5 rounded-xl text-xs font-extrabold shadow-md transition-all transform hover:scale-102 cursor-pointer flex items-center space-x-2 shrink-0 ${
               mahfilDetails?.isFinancePublic 
                 ? 'bg-amber-400 hover:bg-amber-300 text-slate-950' 
-                : 'bg-emerald-400 hover:bg-emerald-300 text-slate-950'
+                : 'bg-[#3B5E9E] hover:bg-[#C9D4E8] text-slate-950'
             }`}
           >
             {mahfilDetails?.isFinancePublic ? (
@@ -726,11 +726,11 @@ export default function CPanelSection({
       </div>
 
       {/* Sub-Tabs Navigation Row */}
-      <div className={`bg-white border border-[#cbd5e1] rounded-2xl p-3 flex-col md:flex-row justify-between items-center shadow-sm ${
+      <div className={`bg-white border border-[#CFC9BC] rounded-2xl p-3 flex-col md:flex-row justify-between items-center shadow-sm ${
         cpanelTab === 'quick-post' ? 'hidden md:flex' : 'flex'
       }`}>
         {/* Sub-tabs within Cpanel (Desktop View - Side-by-side Flow) */}
-        <div className="hidden md:flex flex-wrap gap-1 bg-[#f1f5f9] p-1 rounded-xl border border-[#cbd5e1] justify-start w-full">
+        <div className="hidden md:flex flex-wrap gap-1 bg-[#EDE9E0] p-1 rounded-xl border border-[#CFC9BC] justify-start w-full">
           {cpanelTabs.map((tab) => {
             const Icon = tab.icon;
             const isActive = cpanelTab === tab.id;
@@ -741,8 +741,8 @@ export default function CPanelSection({
                 onClick={() => setCpanelTab(tab.id)}
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer flex items-center space-x-1.5 ${
                   isActive 
-                    ? 'bg-[#0f766e] text-white font-bold shadow-sm' 
-                    : 'text-[#3c3c3c] hover:text-[#064e3b] hover:bg-[#cbd5e1]/20'
+                    ? 'bg-[#243B6B] text-white font-bold shadow-sm' 
+                    : 'text-[#2F343D] hover:text-[#17223B] hover:bg-[#CFC9BC]/20'
                 }`}
               >
                 <Icon className={`h-3.5 w-3.5 ${tab.id === 'quick-post' ? 'text-amber-500 fill-amber-500 animate-pulse' : ''}`} />
@@ -753,7 +753,7 @@ export default function CPanelSection({
         </div>
 
         {/* Sub-tabs within Cpanel (Mobile/Tablet View - Grid Layout with No Horizontal Scrollbar) */}
-        <div className="grid md:hidden grid-cols-5 gap-1 w-full bg-[#f1f5f9]/70 p-1 rounded-xl border border-[#cbd5e1]/60">
+        <div className="grid md:hidden grid-cols-5 gap-1 w-full bg-[#EDE9E0]/70 p-1 rounded-xl border border-[#CFC9BC]/60">
           {cpanelTabs.map((tab) => {
             const Icon = tab.icon;
             const isActive = cpanelTab === tab.id;
@@ -764,8 +764,8 @@ export default function CPanelSection({
                 onClick={() => setCpanelTab(tab.id)}
                 className={`py-1.5 px-0.5 rounded-lg text-[10px] font-black transition-all flex flex-col items-center justify-center gap-0.5 cursor-pointer min-h-[44px] ${
                   isActive 
-                    ? 'bg-[#0f766e] text-white font-black shadow-sm' 
-                    : 'text-[#3c3c3c] bg-white border border-[#cbd5e1]/30 hover:bg-[#cbd5e1]/15'
+                    ? 'bg-[#243B6B] text-white font-black shadow-sm' 
+                    : 'text-[#2F343D] bg-white border border-[#CFC9BC]/30 hover:bg-[#CFC9BC]/15'
                 }`}
               >
                 <Icon className={`h-3.5 w-3.5 ${isActive ? 'scale-110' : ''}`} />
@@ -777,7 +777,7 @@ export default function CPanelSection({
       </div>
 
       {/* Sticky Bottom Nav Bar for Admin on Mobile - Highly responsive dock with tap highlight */}
-      <div className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#f8fafc]/95 backdrop-blur-md border-t-2 border-[#cbd5e1]/80 shadow-[0_-8px_24px_rgba(0,0,0,0.08)] px-1 pt-1.5 pb-3 flex justify-around items-center w-full max-w-full overflow-x-auto no-scrollbar">
+      <div className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#F6F4EF]/95 backdrop-blur-md border-t-2 border-[#CFC9BC]/80 shadow-[0_-8px_24px_rgba(0,0,0,0.08)] px-1 pt-1.5 pb-3 flex justify-around items-center w-full max-w-full overflow-x-auto no-scrollbar">
         {cpanelTabs.map((tab) => {
           const Icon = tab.icon;
           const isActive = cpanelTab === tab.id;
@@ -786,11 +786,11 @@ export default function CPanelSection({
               key={tab.id}
               onClick={() => setCpanelTab(tab.id)}
               className={`flex flex-col items-center justify-center flex-shrink-0 min-w-[52px] py-1 px-0.5 transition duration-150 min-h-[42px] ${
-                isActive ? 'text-[#0f766e]' : 'text-[#8a817c]/80'
+                isActive ? 'text-[#243B6B]' : 'text-[#8a817c]/80'
               }`}
             >
               <div className={`relative p-1 rounded-full transition-all duration-200 ${
-                isActive ? 'bg-[#0f766e]/15 text-[#0f766e] scale-105' : 'text-[#8a817c]/80 hover:bg-gray-100/30'
+                isActive ? 'bg-[#243B6B]/15 text-[#243B6B] scale-105' : 'text-[#8a817c]/80 hover:bg-gray-100/30'
               }`}>
                 <Icon className="h-4 w-4" />
                 {tab.id === 'quick-post' && (
@@ -801,7 +801,7 @@ export default function CPanelSection({
                 )}
               </div>
               <span className={`text-[8px] mt-0.5 tracking-tight select-none transition-all duration-200 leading-none ${
-                isActive ? 'font-black text-[#064e3b] scale-105' : 'font-medium text-[#8a817c]'
+                isActive ? 'font-black text-[#17223B] scale-105' : 'font-medium text-[#8a817c]'
               }`}>
                 {tab.shortLabel}
               </span>
@@ -814,17 +814,17 @@ export default function CPanelSection({
       {cpanelTab === 'quick-post' && (
         <div className="max-w-2xl mx-auto w-full animate-fade-in">
           {/* Add Transaction Form Panel */}
-          <div className="bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm relative">
+          <div className="bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm relative">
 
             <form onSubmit={handleTransactionSubmit} className="space-y-4 text-xs sm:text-sm">
-              <div className="flex items-center justify-between border-b border-[#e2e8f0] pb-3 mb-5">
-                <h4 className="text-sm sm:text-base font-bold text-[#064e3b] flex items-center space-x-2">
-                  <Coins className="h-5 w-5 text-[#0f766e]" />
+              <div className="flex items-center justify-between border-b border-[#E4DFD4] pb-3 mb-5">
+                <h4 className="text-sm sm:text-base font-bold text-[#17223B] flex items-center space-x-2">
+                  <Coins className="h-5 w-5 text-[#243B6B]" />
                   <span>দ্রুত পোস্টিং</span>
                 </h4>
                 <button
                   type="submit"
-                  className="p-1.5 bg-[#0f766e]/10 hover:bg-[#0f766e] text-[#0f766e] hover:text-white rounded-lg border border-[#0f766e]/30 hover:border-transparent transition cursor-pointer flex items-center space-x-1 shadow-sm"
+                  className="p-1.5 bg-[#243B6B]/10 hover:bg-[#243B6B] text-[#243B6B] hover:text-white rounded-lg border border-[#243B6B]/30 hover:border-transparent transition cursor-pointer flex items-center space-x-1 shadow-sm"
                   title="ভাউচার এন্ট্রি সংরক্ষণ করুন"
                 >
                   <Save className="h-3.5 w-3.5" />
@@ -833,14 +833,14 @@ export default function CPanelSection({
               </div>
               {/* Type Switcher */}
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-black uppercase tracking-wider mb-1.5">লেনদেনের ধরন (Transaction Type)</label>
-                <div className="grid grid-cols-2 gap-2 bg-[#f1f5f9] p-1 rounded-xl border border-[#cbd5e1]">
+                <label className="block text-[#243B6B] text-[10px] font-black uppercase tracking-wider mb-1.5">লেনদেনের ধরন (Transaction Type)</label>
+                <div className="grid grid-cols-2 gap-2 bg-[#EDE9E0] p-1 rounded-xl border border-[#CFC9BC]">
                   <button
                     id="quick-type-select-income"
                     type="button"
                     onClick={() => setTType('income')}
                     className={`py-2.5 rounded-lg font-black text-center transition cursor-pointer flex items-center justify-center space-x-2 ${
-                      tType === 'income' ? 'bg-[#0f766e] text-white shadow-sm' : 'text-[#3c3c3c] hover:text-[#064e3b]'
+                      tType === 'income' ? 'bg-[#243B6B] text-white shadow-sm' : 'text-[#2F343D] hover:text-[#17223B]'
                     }`}
                   >
                     <TrendingUp className="h-4 w-4" />
@@ -851,7 +851,7 @@ export default function CPanelSection({
                     type="button"
                     onClick={() => setTType('expense')}
                     className={`py-2.5 rounded-lg font-black text-center transition cursor-pointer flex items-center justify-center space-x-2 ${
-                      tType === 'expense' ? 'bg-red-600 text-white shadow-sm' : 'text-[#3c3c3c] hover:text-[#064e3b]'
+                      tType === 'expense' ? 'bg-red-600 text-white shadow-sm' : 'text-[#2F343D] hover:text-[#17223B]'
                     }`}
                   >
                     <TrendingDown className="h-4 w-4" />
@@ -862,9 +862,9 @@ export default function CPanelSection({
 
               {/* Amount Box */}
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-black uppercase mb-1">টাকার পরিমাণ (৳) *</label>
+                <label className="block text-[#243B6B] text-[10px] font-black uppercase mb-1">টাকার পরিমাণ (৳) *</label>
                 <div className="relative">
-                  <span className="absolute left-3 top-2.5 text-lg font-bold text-[#0f766e]">৳</span>
+                  <span className="absolute left-3 top-2.5 text-lg font-bold text-[#243B6B]">৳</span>
                   <input
                     id="quick-amount-input"
                     type="text"
@@ -873,14 +873,14 @@ export default function CPanelSection({
                     placeholder="টাকার পরিমাণ লিখুন..."
                     value={tAmount}
                     onChange={(e) => setTAmount(cleanNumericInput(e.target.value))}
-                    className="block w-full pl-8 pr-3 py-2.5 bg-[#f8fafc] border-2 border-[#cbd5e1] rounded-xl text-lg font-black text-gray-800 placeholder-[#8a817c] focus:outline-none focus:border-[#0f766e] transition"
+                    className="block w-full pl-8 pr-3 py-2.5 bg-[#F6F4EF] border-2 border-[#CFC9BC] rounded-xl text-lg font-black text-gray-800 placeholder-[#8a817c] focus:outline-none focus:border-[#243B6B] transition"
                   />
                 </div>
               </div>
 
               {/* Quick Category Badges Grid or Dropdown depending on Income/Expense */}
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-black uppercase mb-1.5">খাত নির্বাচন (Category) *</label>
+                <label className="block text-[#243B6B] text-[10px] font-black uppercase mb-1.5">খাত নির্বাচন (Category) *</label>
                 {tType === 'income' ? (
                   <div className="grid grid-cols-2 gap-2">
                     {Array.from(new Set(defaultCategories.income)).map((cat) => {
@@ -892,12 +892,12 @@ export default function CPanelSection({
                           onClick={() => setTCategory(cat)}
                           className={`p-2.5 rounded-xl border text-left text-xs font-semibold transition cursor-pointer flex items-center justify-between ${
                             isSelected 
-                              ? 'bg-[#0f766e]/10 border-[#0f766e] text-[#064e3b] font-bold ring-2 ring-[#0f766e]/20' 
-                              : 'bg-white border-[#cbd5e1] hover:bg-[#f1f5f9]'
+                              ? 'bg-[#243B6B]/10 border-[#243B6B] text-[#17223B] font-bold ring-2 ring-[#243B6B]/20' 
+                              : 'bg-white border-[#CFC9BC] hover:bg-[#EDE9E0]'
                           }`}
                         >
                           <span className="truncate">{cat}</span>
-                          {isSelected && <Check className="h-3.5 w-3.5 text-[#0f766e] flex-shrink-0 ml-1" />}
+                          {isSelected && <Check className="h-3.5 w-3.5 text-[#243B6B] flex-shrink-0 ml-1" />}
                         </button>
                       );
                     })}
@@ -913,7 +913,7 @@ export default function CPanelSection({
                           setTCustomCategory('');
                         }
                       }}
-                      className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-xl text-xs text-[#3c3c3c] focus:outline-none focus:border-[#0f766e] transition cursor-pointer"
+                      className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-xs text-[#2F343D] focus:outline-none focus:border-[#243B6B] transition cursor-pointer"
                     >
                       <option value="" disabled>ব্যয়ের খাত নির্বাচন করুন...</option>
                       {expenseCategories.map((cat) => (
@@ -921,7 +921,7 @@ export default function CPanelSection({
                           {cat}
                         </option>
                       ))}
-                      <option value="new_category" className="font-bold text-[#0f766e]">
+                      <option value="new_category" className="font-bold text-[#243B6B]">
                         + নতুন ব্যয়ের খাত যুক্ত করুন (Add New)
                       </option>
                     </select>
@@ -933,7 +933,7 @@ export default function CPanelSection({
               {((tType === 'income' && tCategory === 'অন্যান্য') || 
                 (tType === 'expense' && (tCategory === 'অন্যান্য' || tCategory === 'new_category'))) && (
                 <div className="animate-scale-in">
-                  <label className="block text-[#d97706] text-[10px] font-bold uppercase mb-1">নতুন ব্যয়ের খাতের নাম লিখুন</label>
+                  <label className="block text-[#825D1D] text-[10px] font-bold uppercase mb-1">নতুন ব্যয়ের খাতের নাম লিখুন</label>
                   <input
                     id="quick-custom-category-input"
                     type="text"
@@ -941,7 +941,7 @@ export default function CPanelSection({
                     placeholder="উদা: গেট নির্মাণ"
                     value={tCustomCategory}
                     onChange={(e) => setTCustomCategory(e.target.value)}
-                    className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-xl text-xs text-[#3c3c3c] placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                    className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-xs text-[#2F343D] placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                   />
                 </div>
               )}
@@ -949,7 +949,7 @@ export default function CPanelSection({
               {/* Donor Name Input (Only for Income) */}
               {tType === 'income' && (
                 <div>
-                  <label className="block text-[#0f766e] text-[10px] font-black uppercase mb-1">
+                  <label className="block text-[#243B6B] text-[10px] font-black uppercase mb-1">
                     দাতার নাম / উৎস (Contributor/Source) *
                   </label>
                   <input
@@ -959,7 +959,7 @@ export default function CPanelSection({
                     placeholder="উদা: মো: আলমগীর (সিনিয়র সদস্য)"
                     value={tDonor}
                     onChange={(e) => setTDonor(e.target.value)}
-                    className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-xl text-xs text-[#3c3c3c] placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                    className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-xs text-[#2F343D] placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                   />
                 </div>
               )}
@@ -967,14 +967,14 @@ export default function CPanelSection({
               {/* House Name Selection (Only for Income) */}
               {tType === 'income' && (
                 <div>
-                  <label className="block text-[#0f766e] text-[10px] font-black uppercase mb-1">
+                  <label className="block text-[#243B6B] text-[10px] font-black uppercase mb-1">
                     চাঁদা দাতার বাড়ির নাম (Donor's House Name)
                   </label>
                   <select
                     id="quick-house-select"
                     value={tHouseName}
                     onChange={(e) => setTHouseName(e.target.value)}
-                    className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-xl text-xs text-[#3c3c3c] focus:outline-none focus:border-[#d97706] transition"
+                    className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-xs text-[#2F343D] focus:outline-none focus:border-[#A97D32] transition"
                   >
                     <option value="">বাড়ির নাম প্রযোজ্য নয় / সিলেক্ট করুন</option>
                     {availableHouses.map((house) => (
@@ -982,7 +982,7 @@ export default function CPanelSection({
                         {house}
                       </option>
                     ))}
-                    <option value="new_house" className="font-bold text-[#0f766e]">
+                    <option value="new_house" className="font-bold text-[#243B6B]">
                       + নতুন বাড়ির নাম লিখুন (Add New House)
                     </option>
                   </select>
@@ -990,7 +990,7 @@ export default function CPanelSection({
                   {/* If "new_house" selected, show text field to type custom house name */}
                   {tHouseName === 'new_house' && (
                     <div className="mt-2 animate-scale-in">
-                      <label className="block text-[#d97706] text-[10px] font-bold uppercase mb-1">
+                      <label className="block text-[#825D1D] text-[10px] font-bold uppercase mb-1">
                         নতুন বাড়ির নাম লিখুন
                       </label>
                       <input
@@ -1000,7 +1000,7 @@ export default function CPanelSection({
                         placeholder="উদা: মিস্ত্রি বাড়ী"
                         value={tCustomHouseName}
                         onChange={(e) => setTCustomHouseName(e.target.value)}
-                        className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-xl text-xs text-[#3c3c3c] placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                        className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-xs text-[#2F343D] placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                       />
                     </div>
                   )}
@@ -1010,7 +1010,7 @@ export default function CPanelSection({
               {/* Expense Details Input (Only for Expense) */}
               {tType === 'expense' && (
                 <div>
-                  <label className="block text-[#0f766e] text-[10px] font-black uppercase mb-1">
+                  <label className="block text-[#243B6B] text-[10px] font-black uppercase mb-1">
                     ব্যয়ের বিস্তারিত বিবরণ (Expense Details) *
                   </label>
                   <textarea
@@ -1020,44 +1020,44 @@ export default function CPanelSection({
                     placeholder="উদা: সাউন্ড সার্ভিসকে ডেকোরেশন পেমেন্ট দেওয়া হলো..."
                     value={tDesc}
                     onChange={(e) => setTDesc(e.target.value)}
-                    className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-xl text-xs text-[#3c3c3c] placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                    className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs text-[#2F343D] placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                   />
                 </div>
               )}
 
               {/* Optional details toggle wrapper */}
-              <div className="border border-[#e2e8f0] rounded-xl overflow-hidden bg-[#f8fafc]/50">
+              <div className="border border-[#E4DFD4] rounded-xl overflow-hidden bg-[#F6F4EF]/50">
                 <button
                   type="button"
                   onClick={() => setShowOptionalFields(!showOptionalFields)}
-                  className="w-full px-4 py-2.5 bg-[#f1f5f9] hover:bg-[#e2e8f0] text-[11px] font-bold text-[#0f766e] flex justify-between items-center transition cursor-pointer"
+                  className="w-full px-4 py-2.5 bg-[#EDE9E0] hover:bg-[#E4DFD4] text-[11px] font-bold text-[#243B6B] flex justify-between items-center transition cursor-pointer"
                 >
                   <span>অতিরিক্ত তথ্য (তারিখ, রশিদ নং ও অন্যান্য)</span>
                   {showOptionalFields ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
                 </button>
                 
                 {showOptionalFields && (
-                  <div className="p-3.5 space-y-3 border-t border-[#e2e8f0] animate-fade-in text-xs">
+                  <div className="p-3.5 space-y-3 border-t border-[#E4DFD4] animate-fade-in text-xs">
                     {/* Date & Year Grid */}
                     <div className="grid grid-cols-2 gap-3">
                       <div>
-                        <label className="block text-[#0f766e] text-[9px] font-bold mb-1 uppercase">ভাউচার তারিখ (Date)</label>
+                        <label className="block text-[#243B6B] text-[9px] font-bold mb-1 uppercase">ভাউচার তারিখ (Date)</label>
                         <input
                           id="quick-date-input"
                           type="date"
                           required
                           value={tDate}
                           onChange={(e) => setTDate(e.target.value)}
-                          className="block w-full px-2.5 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c]"
+                          className="block w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D]"
                         />
                       </div>
                       <div>
-                        <label className="block text-[#0f766e] text-[9px] font-bold mb-1 uppercase">হিসাবের বছর</label>
+                        <label className="block text-[#243B6B] text-[9px] font-bold mb-1 uppercase">হিসাবের বছর</label>
                         <select
                           id="quick-year-input"
                           value={tYear}
                           onChange={(e) => setTYear(parseInt(e.target.value, 10))}
-                          className="block w-full px-2.5 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c]"
+                          className="block w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D]"
                         >
                           <option value={2024}>২০২৪ খ্রি.</option>
                           <option value={2025}>২০২৫ খ্রি.</option>
@@ -1068,41 +1068,41 @@ export default function CPanelSection({
 
                     {/* Receipt No */}
                     <div>
-                      <label className="block text-[#0f766e] text-[9px] font-bold mb-1 uppercase">রশিদ নম্বর / ভাউচার রেফারেন্স (Receipt No)</label>
+                      <label className="block text-[#243B6B] text-[9px] font-bold mb-1 uppercase">রশিদ নম্বর / ভাউচার রেফারেন্স (Receipt No)</label>
                       <input
                         id="quick-receipt-input"
                         type="text"
                         placeholder="উদা: ০১০৫ বা ই-০৫৫"
                         value={tReceipt}
                         onChange={(e) => setTReceipt(toEnglishDigits(e.target.value))}
-                        className="block w-full px-2.5 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c] placeholder-[#8a817c]"
+                        className="block w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D] placeholder-[#8a817c]"
                       />
                     </div>
 
                     {/* Entry Person Name */}
                     <div>
-                      <label className="block text-[#0f766e] text-[9px] font-bold mb-1 uppercase">এন্ট্রি কারী কর্মকর্তা</label>
+                      <label className="block text-[#243B6B] text-[9px] font-bold mb-1 uppercase">এন্ট্রি কারী কর্মকর্তা</label>
                       <input
                         id="quick-recorder-input"
                         type="text"
                         required
                         value={tRecordedBy}
                         onChange={(e) => setTRecordedBy(e.target.value)}
-                        className="block w-full px-2.5 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c]"
+                        className="block w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D]"
                       />
                     </div>
 
                     {/* Optional description/notes for Income */}
                     {tType === 'income' && (
                       <div>
-                        <label className="block text-[#0f766e] text-[9px] font-bold mb-1 uppercase">বিবরণ / মন্তব্য (ঐচ্ছিক)</label>
+                        <label className="block text-[#243B6B] text-[9px] font-bold mb-1 uppercase">বিবরণ / মন্তব্য (ঐচ্ছিক)</label>
                         <input
                           id="quick-income-desc-input"
                           type="text"
                           placeholder="অতিরিক্ত কোনো মন্তব্য..."
                           value={tDesc}
                           onChange={(e) => setTDesc(e.target.value)}
-                          className="block w-full px-2.5 py-1.5 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c]"
+                          className="block w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D]"
                         />
                       </div>
                     )}
@@ -1112,7 +1112,7 @@ export default function CPanelSection({
 
               {/* Success Notification Alert */}
               {tSuccessMsg && (
-                <div className="flex items-center space-x-2 text-xs text-[#0f766e] bg-[#0f766e]/10 p-2.5 rounded-lg border border-[#0f766e]/20 animate-scale-in">
+                <div className="flex items-center space-x-2 text-xs text-[#243B6B] bg-[#243B6B]/10 p-2.5 rounded-lg border border-[#243B6B]/20 animate-scale-in">
                   <CheckCircle className="h-4 w-4" />
                   <span>{tSuccessMsg}</span>
                 </div>
@@ -1121,7 +1121,7 @@ export default function CPanelSection({
               <button
                 id="quick-transaction-submit-btn"
                 type="submit"
-                className="w-full py-3 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-xl text-sm transition cursor-pointer shadow-md hover:shadow-lg flex items-center justify-center space-x-2"
+                className="w-full py-3 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-xl text-sm transition cursor-pointer shadow-md hover:shadow-lg flex items-center justify-center space-x-2"
               >
                 <CheckCircle className="h-4 w-4" />
                 <span>ভাউচার এন্ট্রি সংরক্ষণ করুন</span>
@@ -1155,16 +1155,16 @@ export default function CPanelSection({
       {cpanelTab === 'transactions' && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Add Transaction Form Panel */}
-          <div className="lg:col-span-5 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm relative">
+          <div className="lg:col-span-5 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm relative">
             <form onSubmit={handleTransactionSubmit} className="space-y-4 text-xs sm:text-sm">
-              <div className="flex items-center justify-between border-b border-[#e2e8f0] pb-3 mb-5">
-                <h4 className="text-sm sm:text-base font-bold text-[#064e3b] flex items-center space-x-2">
-                  <Plus className="h-5 w-5 text-[#0f766e]" />
+              <div className="flex items-center justify-between border-b border-[#E4DFD4] pb-3 mb-5">
+                <h4 className="text-sm sm:text-base font-bold text-[#17223B] flex items-center space-x-2">
+                  <Plus className="h-5 w-5 text-[#243B6B]" />
                   <span>নতুন ভাউচার পোস্টিং</span>
                 </h4>
                 <button
                   type="submit"
-                  className="p-1.5 bg-[#0f766e]/10 hover:bg-[#0f766e] text-[#0f766e] hover:text-white rounded-lg border border-[#0f766e]/30 hover:border-transparent transition cursor-pointer flex items-center space-x-1 shadow-sm"
+                  className="p-1.5 bg-[#243B6B]/10 hover:bg-[#243B6B] text-[#243B6B] hover:text-white rounded-lg border border-[#243B6B]/30 hover:border-transparent transition cursor-pointer flex items-center space-x-1 shadow-sm"
                   title="ভাউচার এন্ট্রি সংরক্ষণ করুন"
                 >
                   <Save className="h-3.5 w-3.5" />
@@ -1173,14 +1173,14 @@ export default function CPanelSection({
               </div>
               {/* Type Switcher */}
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-bold uppercase tracking-wider mb-1.5">লেনদেনের ধরন (Transaction Type)</label>
-                <div className="grid grid-cols-2 gap-2 bg-[#f1f5f9] p-1 rounded-xl border border-[#cbd5e1]">
+                <label className="block text-[#243B6B] text-[10px] font-bold uppercase tracking-wider mb-1.5">লেনদেনের ধরন (Transaction Type)</label>
+                <div className="grid grid-cols-2 gap-2 bg-[#EDE9E0] p-1 rounded-xl border border-[#CFC9BC]">
                   <button
                     id="type-select-income"
                     type="button"
                     onClick={() => setTType('income')}
                     className={`py-2 rounded-lg font-bold text-center transition cursor-pointer ${
-                      tType === 'income' ? 'bg-[#0f766e] text-white shadow-sm' : 'text-[#3c3c3c] hover:text-[#064e3b]'
+                      tType === 'income' ? 'bg-[#243B6B] text-white shadow-sm' : 'text-[#2F343D] hover:text-[#17223B]'
                     }`}
                   >
                     আয় (Income)
@@ -1190,7 +1190,7 @@ export default function CPanelSection({
                     type="button"
                     onClick={() => setTType('expense')}
                     className={`py-2 rounded-lg font-bold text-center transition cursor-pointer ${
-                      tType === 'expense' ? 'bg-red-600 text-white shadow-sm' : 'text-[#3c3c3c] hover:text-[#064e3b]'
+                      tType === 'expense' ? 'bg-red-600 text-white shadow-sm' : 'text-[#2F343D] hover:text-[#17223B]'
                     }`}
                   >
                     ব্যয় (Expense)
@@ -1201,7 +1201,7 @@ export default function CPanelSection({
               {/* Amount, Date & Year Grid */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">টাকার পরিমাণ (টাকা) *</label>
+                  <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">টাকার পরিমাণ (টাকা) *</label>
                   <input
                     id="amount-input"
                     type="text"
@@ -1210,27 +1210,27 @@ export default function CPanelSection({
                     placeholder="উদা: ৫০০০"
                     value={tAmount}
                     onChange={(e) => setTAmount(cleanNumericInput(e.target.value))}
-                    className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                    className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                   />
                 </div>
                 <div>
-                  <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">ভাউচার তারিখ (Date)</label>
+                  <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">ভাউচার তারিখ (Date)</label>
                   <input
                     id="date-input"
                     type="date"
                     required
                     value={tDate}
                     onChange={(e) => setTDate(e.target.value)}
-                    className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs focus:outline-none focus:border-[#d97706] transition cursor-pointer"
+                    className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs focus:outline-none focus:border-[#A97D32] transition cursor-pointer"
                   />
                 </div>
                 <div>
-                  <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">হিসাবের বছর (Financial Year)</label>
+                  <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">হিসাবের বছর (Financial Year)</label>
                   <select
                     id="year-input"
                     value={tYear}
                     onChange={(e) => setTYear(parseInt(e.target.value, 10))}
-                    className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs focus:outline-none focus:border-[#d97706] transition cursor-pointer"
+                    className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs focus:outline-none focus:border-[#A97D32] transition cursor-pointer"
                   >
                     <option value={2024}>২০২৪ খ্রি.</option>
                     <option value={2025}>২০২৫ খ্রি.</option>
@@ -1241,20 +1241,20 @@ export default function CPanelSection({
 
               {/* Receipt No */}
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">রশিদ নম্বর / ভাউচার রেফারেন্স (Receipt No)</label>
+                <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">রশিদ নম্বর / ভাউচার রেফারেন্স (Receipt No)</label>
                 <input
                   id="receipt-input"
                   type="text"
                   placeholder="উদা: ০১০৫ বা ই-০৫৫"
                   value={tReceipt}
                   onChange={(e) => setTReceipt(toEnglishDigits(e.target.value))}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                 />
               </div>
 
               {/* Category dropdown */}
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">খাত নির্বাচন (Category)</label>
+                <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">খাত নির্বাচন (Category)</label>
                 <select
                   id="category-select"
                   value={tCategory}
@@ -1264,7 +1264,7 @@ export default function CPanelSection({
                       setTCustomCategory('');
                     }
                   }}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs focus:outline-none focus:border-[#d97706] transition cursor-pointer"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs focus:outline-none focus:border-[#A97D32] transition cursor-pointer"
                 >
                   {tType === 'income' ? (
                     defaultCategories.income.map((cat) => (
@@ -1279,7 +1279,7 @@ export default function CPanelSection({
                           {cat}
                         </option>
                       ))}
-                      <option value="new_category" className="font-bold text-[#0f766e]">
+                      <option value="new_category" className="font-bold text-[#243B6B]">
                         + নতুন ব্যয়ের খাত যুক্ত করুন (Add New)
                       </option>
                     </>
@@ -1291,7 +1291,7 @@ export default function CPanelSection({
               {((tType === 'income' && tCategory === 'অন্যান্য') || 
                 (tType === 'expense' && (tCategory === 'অন্যান্য' || tCategory === 'new_category'))) && (
                 <div className="animate-scale-in">
-                  <label className="block text-[#d97706] text-[10px] font-bold uppercase mb-1">নতুন ব্যয়ের খাতের নাম লিখুন</label>
+                  <label className="block text-[#825D1D] text-[10px] font-bold uppercase mb-1">নতুন ব্যয়ের খাতের নাম লিখুন</label>
                   <input
                     id="custom-category-input"
                     type="text"
@@ -1299,7 +1299,7 @@ export default function CPanelSection({
                     placeholder="উদা: গেট নির্মাণ"
                     value={tCustomCategory}
                     onChange={(e) => setTCustomCategory(e.target.value)}
-                    className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                    className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                   />
                 </div>
               )}
@@ -1307,7 +1307,7 @@ export default function CPanelSection({
               {/* Contributor Name (For Income) */}
               {tType === 'income' ? (
                 <div>
-                  <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">দাতার নাম / উৎস (Contributor/Source) *</label>
+                  <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">দাতার নাম / উৎস (Contributor/Source) *</label>
                   <input
                     id="donor-input"
                     type="text"
@@ -1315,13 +1315,13 @@ export default function CPanelSection({
                     placeholder="উদা: মো: আলমগীর (সিনিয়র সদস্য)"
                     value={tDonor}
                     onChange={(e) => setTDonor(e.target.value)}
-                    className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                    className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                   />
                 </div>
               ) : (
                 /* Expense Details */
                 <div>
-                  <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">ব্যয়ের বিস্তারিত বিবরণ (Expense Details) *</label>
+                  <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">ব্যয়ের বিস্তারিত বিবরণ (Expense Details) *</label>
                   <textarea
                     id="desc-input"
                     required
@@ -1329,7 +1329,7 @@ export default function CPanelSection({
                     placeholder="উদা: সাউন্ড সার্ভিসকে ডেকোরেশন পেমেন্ট দেওয়া হলো..."
                     value={tDesc}
                     onChange={(e) => setTDesc(e.target.value)}
-                    className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                    className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                   />
                 </div>
               )}
@@ -1337,21 +1337,21 @@ export default function CPanelSection({
               {/* Description/Notes for Income (Optional) */}
               {tType === 'income' && (
                 <div>
-                  <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">বিবরণ / মন্তব্য (ঐচ্ছিক)</label>
+                  <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">বিবরণ / মন্তব্য (ঐচ্ছিক)</label>
                   <textarea
                     id="income-desc-input"
                     rows={1}
                     placeholder="অতিরিক্ত কোনো মন্তব্য..."
                     value={tDesc}
                     onChange={(e) => setTDesc(e.target.value)}
-                    className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                    className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                   />
                 </div>
               )}
 
               {/* Entry Person Name */}
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">এন্ট্রি কারী কর্মকর্তা (Recorded By)</label>
+                <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">এন্ট্রি কারী কর্মকর্তা (Recorded By)</label>
                 <input
                   id="recorder-input"
                   type="text"
@@ -1359,13 +1359,13 @@ export default function CPanelSection({
                   placeholder="উদা: মো: তারেক জামাল"
                   value={tRecordedBy}
                   onChange={(e) => setTRecordedBy(e.target.value)}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                 />
               </div>
 
               {/* Success Notification Alert */}
               {tSuccessMsg && (
-                <div className="flex items-center space-x-2 text-xs text-[#0f766e] bg-[#0f766e]/10 p-2.5 rounded-lg border border-[#0f766e]/20">
+                <div className="flex items-center space-x-2 text-xs text-[#243B6B] bg-[#243B6B]/10 p-2.5 rounded-lg border border-[#243B6B]/20">
                   <CheckCircle className="h-4 w-4" />
                   <span>{tSuccessMsg}</span>
                 </div>
@@ -1374,7 +1374,7 @@ export default function CPanelSection({
               <button
                 id="transaction-submit-btn"
                 type="submit"
-                className="w-full py-2.5 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-lg text-xs transition cursor-pointer shadow-sm"
+                className="w-full py-2.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-lg text-xs transition cursor-pointer shadow-sm"
               >
                 ভাউচার এন্ট্রি সংরক্ষণ করুন
               </button>
@@ -1382,19 +1382,19 @@ export default function CPanelSection({
           </div>
 
           {/* List/Delete Transaction Panel */}
-          <div className="lg:col-span-7 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm relative overflow-hidden">
-            <h4 className="text-base font-bold text-[#064e3b] mb-5 flex flex-wrap items-center justify-between gap-2 border-b border-[#e2e8f0] pb-3">
+          <div className="lg:col-span-7 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm relative overflow-hidden">
+            <h4 className="text-base font-bold text-[#17223B] mb-5 flex flex-wrap items-center justify-between gap-2 border-b border-[#E4DFD4] pb-3">
               <div className="flex items-center gap-2">
                 <span>লেনদেন সংশোধন ও অপসারণ তালিকা</span>
-                <span className="text-[10px] font-semibold text-[#0f766e]">({toBanglaNum(transactions.length)} টি)</span>
+                <span className="text-[10px] font-semibold text-[#243B6B]">({toBanglaNum(transactions.length)} টি)</span>
               </div>
               <button
                 type="button"
                 onClick={() => setShowDuplicateAuditModal(true)}
-                className="px-2.5 py-1 bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 rounded-lg text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-2xs"
+                className="px-2.5 py-1 bg-[#FAF6EC] hover:bg-amber-100 text-[#593C08] border border-[#D8BE84] rounded-lg text-xs font-bold transition flex items-center gap-1.5 cursor-pointer shadow-2xs"
                 title="ডুপ্লিকেট পোস্টিং নিরীক্ষা করুন"
               >
-                <Copy className="h-3.5 w-3.5 text-amber-700" />
+                <Copy className="h-3.5 w-3.5 text-[#825D1D]" />
                 <span>ডুপ্লিকেট অডিট</span>
                 {duplicateExactCount > 0 && (
                   <span className="bg-red-600 text-white text-[9px] px-1.5 py-0.2 rounded-full font-black animate-pulse">
@@ -1405,25 +1405,25 @@ export default function CPanelSection({
             </h4>
 
             {cpanelTransferSuccess && (
-              <div className="mb-4 p-3 bg-emerald-50 border border-emerald-300 rounded-xl text-xs font-bold text-[#064e3b] flex items-center space-x-2">
-                <CheckCircle className="h-4 w-4 text-[#0f766e] shrink-0" />
+              <div className="mb-4 p-3 bg-[#EDF1F8] border border-[#AEBED9] rounded-xl text-xs font-bold text-[#17223B] flex items-center space-x-2">
+                <CheckCircle className="h-4 w-4 text-[#243B6B] shrink-0" />
                 <span>{cpanelTransferSuccess}</span>
               </div>
             )}
 
-            <div className="overflow-y-auto max-h-[500px] divide-y divide-[#e2e8f0]">
+            <div className="overflow-y-auto max-h-[500px] divide-y divide-[#E4DFD4]">
               {transactions.length > 0 ? (
                 transactions.map((t) => (
                   <div
                     id={`admin-transaction-item-${t.id}`}
                     key={t.id}
-                    className="py-3 flex justify-between items-center space-x-4 hover:bg-[#f1f5f9]/40 px-2 rounded-lg transition"
+                    className="py-3 flex justify-between items-center space-x-4 hover:bg-[#EDE9E0]/40 px-2 rounded-lg transition"
                   >
                     <div className="min-w-0">
                       <div className="flex items-center space-x-2 flex-wrap gap-y-1">
-                        <span className={`h-2 w-2 rounded-full ${t.type === 'income' ? 'bg-[#0f766e]' : 'bg-red-600'}`}></span>
+                        <span className={`h-2 w-2 rounded-full ${t.type === 'income' ? 'bg-[#243B6B]' : 'bg-red-600'}`}></span>
                         {t.category && t.category !== 'সাধারণ রশিদ কালেকশন' && (
-                          <span className="text-xs font-bold text-[#064e3b]">{t.category}</span>
+                          <span className="text-xs font-bold text-[#17223B]">{t.category}</span>
                         )}
                         {t.houseName ? (
                           <button
@@ -1432,11 +1432,11 @@ export default function CPanelSection({
                               setCpanelTransferTx(t);
                               setCpanelTargetHouse(t.houseName || availableHouses[0] || '');
                             }}
-                            className="text-[10px] bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-[#0f766e] px-1.5 py-0.5 rounded font-bold flex items-center space-x-1 cursor-pointer transition"
+                            className="text-[10px] bg-[#EDF1F8] hover:bg-[#E6ECF6] border border-[#C9D4E8] text-[#243B6B] px-1.5 py-0.5 rounded font-bold flex items-center space-x-1 cursor-pointer transition"
                             title="বাড়ি পরিবর্তন করতে ক্লিক করুন"
                           >
                             <span>🏠 {t.houseName}</span>
-                            <ArrowRightLeft className="h-2.5 w-2.5 text-[#0f766e]" />
+                            <ArrowRightLeft className="h-2.5 w-2.5 text-[#243B6B]" />
                           </button>
                         ) : t.type === 'income' ? (
                           <button
@@ -1445,7 +1445,7 @@ export default function CPanelSection({
                               setCpanelTransferTx(t);
                               setCpanelTargetHouse(availableHouses[0] || '');
                             }}
-                            className="text-[10px] bg-amber-50 hover:bg-amber-100 border border-amber-200 text-amber-800 px-1.5 py-0.5 rounded font-bold flex items-center space-x-1 cursor-pointer transition"
+                            className="text-[10px] bg-[#FAF6EC] hover:bg-amber-100 border border-[#E6D5B0] text-[#704D0D] px-1.5 py-0.5 rounded font-bold flex items-center space-x-1 cursor-pointer transition"
                             title="বাড়ি নির্ধারণ করুন"
                           >
                             <span>🏠 বাড়ি নির্ধারণ</span>
@@ -1453,7 +1453,7 @@ export default function CPanelSection({
                           </button>
                         ) : null}
                         {t.receiptNo && (
-                          <span className="text-[10px] font-mono bg-[#f1f5f9] border border-[#cbd5e1] text-[#0f766e] px-1.5 py-0.5 rounded">
+                          <span className="text-[10px] font-mono bg-[#EDE9E0] border border-[#CFC9BC] text-[#243B6B] px-1.5 py-0.5 rounded">
                             রশিদ: {toBanglaNum(t.receiptNo)}
                           </span>
                         )}
@@ -1463,14 +1463,14 @@ export default function CPanelSection({
                           </span>
                         )}
                       </div>
-                      <p className="text-[11px] text-[#3c3c3c] mt-1 truncate font-light">
+                      <p className="text-[11px] text-[#2F343D] mt-1 truncate font-light">
                         {t.type === 'income' ? t.donorName : t.description}
                       </p>
-                      <span className="text-[10px] text-[#0f766e] block mt-0.5">{toBanglaNum(t.date)} | এন্ট্রি: {t.recordedBy}</span>
+                      <span className="text-[10px] text-[#243B6B] block mt-0.5">{toBanglaNum(t.date)} | এন্ট্রি: {t.recordedBy}</span>
                     </div>
 
                     <div className="flex items-center space-x-2">
-                      <span className={`text-xs font-bold font-mono ${t.type === 'income' ? 'text-[#0f766e]' : 'text-red-700'}`}>
+                      <span className={`text-xs font-bold font-mono ${t.type === 'income' ? 'text-[#243B6B]' : 'text-red-700'}`}>
                         ৳{toBanglaNum(t.amount)}
                       </span>
                       {t.type === 'income' && (
@@ -1480,7 +1480,7 @@ export default function CPanelSection({
                             setCpanelTransferTx(t);
                             setCpanelTargetHouse(t.houseName || availableHouses[0] || '');
                           }}
-                          className="p-1.5 bg-amber-500/10 hover:bg-amber-600 text-amber-800 hover:text-white rounded border border-amber-500/20 hover:border-amber-600 transition cursor-pointer"
+                          className="p-1.5 bg-amber-500/10 hover:bg-amber-600 text-[#704D0D] hover:text-white rounded border border-amber-500/20 hover:border-amber-600 transition cursor-pointer"
                           title="চাঁদাদাতার বাড়ি পরিবর্তন করুন"
                         >
                           <ArrowRightLeft className="h-4 w-4" />
@@ -1490,7 +1490,7 @@ export default function CPanelSection({
                       <button
                         type="button"
                         onClick={() => setCpanelEditingTx(t)}
-                        className="p-1.5 bg-emerald-500/10 hover:bg-[#0f766e] text-emerald-800 hover:text-white rounded border border-emerald-500/20 hover:border-[#0f766e] transition cursor-pointer"
+                        className="p-1.5 bg-[#2E4B85]/10 hover:bg-[#243B6B] text-[#17223B] hover:text-white rounded border border-[#3B5E9E]/20 hover:border-[#243B6B] transition cursor-pointer"
                         title="সম্পাদনা / এডিট করুন"
                       >
                         <Pencil className="h-4 w-4" />
@@ -1541,12 +1541,12 @@ export default function CPanelSection({
           {cpanelTransferTx && (
             <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
               <div 
-                className="bg-white w-full max-w-md rounded-2xl shadow-2xl border border-emerald-100 p-5 space-y-4 animate-in fade-in zoom-in-95 duration-150"
+                className="bg-white w-full max-w-md rounded-2xl shadow-2xl border border-[#DCE4F2] p-5 space-y-4 animate-in fade-in zoom-in-95 duration-150"
                 onClick={(e) => e.stopPropagation()}
               >
                 <div className="flex items-center justify-between pb-3 border-b border-gray-100">
-                  <h4 className="text-sm font-black text-[#064e3b] flex items-center space-x-2">
-                    <ArrowRightLeft className="h-4 w-4 text-[#0f766e]" />
+                  <h4 className="text-sm font-black text-[#17223B] flex items-center space-x-2">
+                    <ArrowRightLeft className="h-4 w-4 text-[#243B6B]" />
                     <span>চাঁদাদাতার বাড়ি পরিবর্তন</span>
                   </h4>
                   <button
@@ -1558,10 +1558,10 @@ export default function CPanelSection({
                   </button>
                 </div>
 
-                <div className="p-3.5 bg-emerald-50/70 border border-emerald-200 rounded-xl text-xs space-y-1.5">
+                <div className="p-3.5 bg-[#EDF1F8]/70 border border-[#C9D4E8] rounded-xl text-xs space-y-1.5">
                   <div className="flex justify-between">
                     <span className="text-gray-600 font-bold">চাঁদাদাতা:</span>
-                    <span className="text-[#064e3b] font-black">{cpanelTransferTx.donorName}</span>
+                    <span className="text-[#17223B] font-black">{cpanelTransferTx.donorName}</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-gray-600 font-bold">বর্তমান বাড়ি:</span>
@@ -1569,7 +1569,7 @@ export default function CPanelSection({
                   </div>
                   <div className="flex justify-between">
                     <span className="text-gray-600 font-bold">টাকার পরিমাণ:</span>
-                    <span className="text-[#0f766e] font-black">৳ {toBanglaNum(cpanelTransferTx.amount)}</span>
+                    <span className="text-[#243B6B] font-black">৳ {toBanglaNum(cpanelTransferTx.amount)}</span>
                   </div>
                   {cpanelTransferTx.receiptNo && (
                     <div className="flex justify-between">
@@ -1584,7 +1584,7 @@ export default function CPanelSection({
                   <select
                     value={cpanelTargetHouse}
                     onChange={(e) => setCpanelTargetHouse(e.target.value)}
-                    className="w-full px-3 py-2 bg-white border-2 border-emerald-300 focus:border-[#0f766e] rounded-xl text-xs font-black text-[#064e3b] focus:outline-none focus:ring-1 focus:ring-[#0f766e]"
+                    className="w-full px-3 py-2 bg-white border-2 border-[#AEBED9] focus:border-[#243B6B] rounded-xl text-xs font-black text-[#17223B] focus:outline-none focus:ring-1 focus:ring-[#243B6B]"
                   >
                     {availableHouses.map((h, i) => (
                       <option key={h} value={h}>
@@ -1595,7 +1595,7 @@ export default function CPanelSection({
                 </div>
 
                 {cpanelTargetHouse && cpanelTargetHouse !== cpanelTransferTx.houseName && (
-                  <div className="p-2 bg-amber-50 border border-amber-200 rounded-lg text-[11px] text-amber-900 font-bold">
+                  <div className="p-2 bg-[#FAF6EC] border border-[#E6D5B0] rounded-lg text-[11px] text-[#593C08] font-bold">
                     🔄 এই চাঁদাদাতাকে <strong>"{cpanelTargetHouse}"</strong>-তে স্থানান্তর করা হবে।
                   </div>
                 )}
@@ -1625,7 +1625,7 @@ export default function CPanelSection({
                       setTimeout(() => setCpanelTransferSuccess(''), 4000);
                       setCpanelTransferTx(null);
                     }}
-                    className="px-5 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white text-xs font-black rounded-xl shadow-sm cursor-pointer"
+                    className="px-5 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white text-xs font-black rounded-xl shadow-sm cursor-pointer"
                   >
                     স্থানান্তর সম্পন্ন করুন
                   </button>
@@ -1640,13 +1640,13 @@ export default function CPanelSection({
       {cpanelTab === 'committee' && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Member Insertion Form */}
-          <div className="lg:col-span-5 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm">
-            <h4 className="text-base font-bold text-[#064e3b] mb-5 flex items-center justify-between border-b border-[#e2e8f0] pb-3">
+          <div className="lg:col-span-5 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm">
+            <h4 className="text-base font-bold text-[#17223B] mb-5 flex items-center justify-between border-b border-[#E4DFD4] pb-3">
               <span className="flex items-center space-x-2">
-                <Plus className="h-5 w-5 text-[#0f766e]" />
+                <Plus className="h-5 w-5 text-[#243B6B]" />
                 <span>নতুন সদস্য যুক্তকরণ ফর্ম</span>
               </span>
-              <span className="text-[10px] text-[#0f766e] bg-[#0f766e]/10 px-2 py-0.5 rounded font-bold">
+              <span className="text-[10px] text-[#243B6B] bg-[#243B6B]/10 px-2 py-0.5 rounded font-bold">
                 Auto Set ক্রমানুসার
               </span>
             </h4>
@@ -1662,7 +1662,7 @@ export default function CPanelSection({
 
             <form onSubmit={handleMemberSubmit} className="space-y-4 text-xs sm:text-sm">
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">সদস্যের পুরো নাম *</label>
+                <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">সদস্যের পুরো নাম *</label>
                 <input
                   id="member-name-input"
                   type="text"
@@ -1670,12 +1670,12 @@ export default function CPanelSection({
                   placeholder="উদা: আলহাজ্ব মো: তারেক রহমান"
                   value={mName}
                   onChange={(e) => setMName(e.target.value)}
-                  className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                  className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                 />
               </div>
 
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">পদবী (Designation) *</label>
+                <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">পদবী (Designation) *</label>
                 <input
                   id="member-designation-input"
                   type="text"
@@ -1691,21 +1691,21 @@ export default function CPanelSection({
                       setMType(suggestedType);
                     }
                   }}
-                  className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#d97706] transition"
+                  className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs placeholder-[#8a817c] focus:outline-none focus:border-[#A97D32] transition"
                 />
-                <p className="text-[10px] text-[#0f766e] mt-1 font-medium flex items-center space-x-1">
-                  <Sparkles className="h-3 w-3 text-[#d97706]" />
+                <p className="text-[10px] text-[#243B6B] mt-1 font-medium flex items-center space-x-1">
+                  <Sparkles className="h-3 w-3 text-[#825D1D]" />
                   <span>পদবীর ক্রমানুসারে স্বয়ংক্রিয়ভাবে তালিকায় সঠিক পজিশনে সেট হবে।</span>
                 </p>
               </div>
 
               <div>
-                <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1.5">সদস্যের বিভাগ (Category Group)</label>
+                <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1.5">সদস্যের বিভাগ (Category Group)</label>
                 <select
                   id="member-type-select"
                   value={mType}
                   onChange={(e) => setMType(e.target.value as any)}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs focus:outline-none focus:border-[#d97706] transition cursor-pointer"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs focus:outline-none focus:border-[#A97D32] transition cursor-pointer"
                 >
                   <option value="leader">পরিষদ নির্বাহী কর্মকর্তা (Leader)</option>
                   <option value="member">সদস্যবৃন্দ (Member)</option>
@@ -1714,7 +1714,7 @@ export default function CPanelSection({
               </div>
 
               {mSuccessMsg && (
-                <div className="flex items-center space-x-2 text-xs text-[#0f766e] bg-[#0f766e]/10 p-2.5 rounded-lg border border-[#0f766e]/20">
+                <div className="flex items-center space-x-2 text-xs text-[#243B6B] bg-[#243B6B]/10 p-2.5 rounded-lg border border-[#243B6B]/20">
                   <CheckCircle className="h-4 w-4" />
                   <span>{mSuccessMsg}</span>
                 </div>
@@ -1723,7 +1723,7 @@ export default function CPanelSection({
               <button
                 id="member-submit-btn"
                 type="submit"
-                className="w-full py-2.5 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-lg text-xs transition cursor-pointer shadow-sm"
+                className="w-full py-2.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-lg text-xs transition cursor-pointer shadow-sm"
               >
                 কমিটিতে যুক্ত করুন
               </button>
@@ -1731,13 +1731,13 @@ export default function CPanelSection({
           </div>
 
           {/* Committee list with immediate delete trigger */}
-          <div className="lg:col-span-7 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm">
-            <h4 className="text-base font-bold text-[#064e3b] mb-5 flex items-center justify-between border-b border-[#e2e8f0] pb-3">
+          <div className="lg:col-span-7 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm">
+            <h4 className="text-base font-bold text-[#17223B] mb-5 flex items-center justify-between border-b border-[#E4DFD4] pb-3">
               <span>বর্তমান কমিটি সদস্য তালিকা ও ব্যবস্থাপনা</span>
-              <span className="text-[10px] text-[#0f766e]">মোট সদস্য: {toBanglaNum(committeeMembers.length)} জন</span>
+              <span className="text-[10px] text-[#243B6B]">মোট সদস্য: {toBanglaNum(committeeMembers.length)} জন</span>
             </h4>
 
-            <div className="overflow-y-auto max-h-[500px] divide-y divide-[#e2e8f0] space-y-2">
+            <div className="overflow-y-auto max-h-[500px] divide-y divide-[#E4DFD4] space-y-2">
               {sortCommitteeMembers(committeeMembers).map((member) => (
                 <div
                   id={`admin-member-item-${member.id}`}
@@ -1758,22 +1758,22 @@ export default function CPanelSection({
                         });
                         setEditingMemberId(null);
                       }}
-                      className="space-y-3 bg-[#f1f5f9] p-3 rounded-xl border border-[#d97706]/30"
+                      className="space-y-3 bg-[#EDE9E0] p-3 rounded-xl border border-[#A97D32]/30"
                     >
-                      <h5 className="text-xs font-bold text-[#064e3b]">সদস্যের তথ্য সংশোধন</h5>
+                      <h5 className="text-xs font-bold text-[#17223B]">সদস্যের তথ্য সংশোধন</h5>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                         <div>
-                          <label className="block text-[#0f766e] text-[9px] font-bold mb-1">নাম</label>
+                          <label className="block text-[#243B6B] text-[9px] font-bold mb-1">নাম</label>
                           <input
                             type="text"
                             required
                             value={editName}
                             onChange={(e) => setEditName(e.target.value)}
-                            className="block w-full px-2.5 py-1.5 bg-white border border-[#cbd5e1] rounded"
+                            className="block w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded"
                           />
                         </div>
                         <div>
-                          <label className="block text-[#0f766e] text-[9px] font-bold mb-1">পদবী</label>
+                          <label className="block text-[#243B6B] text-[9px] font-bold mb-1">পদবী</label>
                           <input
                             type="text"
                             required
@@ -1787,15 +1787,15 @@ export default function CPanelSection({
                                 setEditType(suggested);
                               }
                             }}
-                            className="block w-full px-2.5 py-1.5 bg-white border border-[#cbd5e1] rounded"
+                            className="block w-full px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded"
                           />
                         </div>
                         <div>
-                          <label className="block text-[#0f766e] text-[9px] font-bold mb-1">বিভাগ</label>
+                          <label className="block text-[#243B6B] text-[9px] font-bold mb-1">বিভাগ</label>
                           <select
                             value={editType}
                             onChange={(e) => setEditType(e.target.value as any)}
-                            className="block w-full px-2 py-1.5 bg-white border border-[#cbd5e1] rounded"
+                            className="block w-full px-2 py-1.5 bg-white border border-[#CFC9BC] rounded"
                           >
                             <option value="leader">পরিষদ নির্বাহী কর্মকর্তা (Leader)</option>
                             <option value="member">সদস্যবৃন্দ (Member)</option>
@@ -1803,7 +1803,7 @@ export default function CPanelSection({
                           </select>
                         </div>
                         <div>
-                          <label className="block text-[#0f766e] text-[9px] font-bold mb-1">পদবী মর্যাদা ক্রম</label>
+                          <label className="block text-[#243B6B] text-[9px] font-bold mb-1">পদবী মর্যাদা ক্রম</label>
                           <div className="px-2.5 py-1.5 bg-gray-100 border border-gray-300 rounded text-gray-700 text-xs font-semibold">
                             ক্রমিক: {toBanglaNum(member.serialNo)} (Auto Set)
                           </div>
@@ -1813,13 +1813,13 @@ export default function CPanelSection({
                         <button
                           type="button"
                           onClick={() => setEditingMemberId(null)}
-                          className="px-3 py-1.5 bg-white border border-[#cbd5e1] text-[#3c3c3c] rounded hover:bg-gray-100 transition"
+                          className="px-3 py-1.5 bg-white border border-[#CFC9BC] text-[#2F343D] rounded hover:bg-gray-100 transition"
                         >
                           বাতিল
                         </button>
                         <button
                           type="submit"
-                          className="px-3 py-1.5 bg-[#0f766e] text-white rounded font-bold hover:bg-[#0d9488] transition"
+                          className="px-3 py-1.5 bg-[#243B6B] text-white rounded font-bold hover:bg-[#1A2D54] transition"
                         >
                           সংরক্ষণ করুন
                         </button>
@@ -1828,13 +1828,13 @@ export default function CPanelSection({
                   ) : (
                     <div className="flex justify-between items-center space-x-4">
                       <div>
-                        <h5 className="text-xs font-bold text-[#064e3b]">{member.name}</h5>
-                        <p className="text-[10px] text-[#d97706] font-bold mt-0.5">{member.designation}</p>
+                        <h5 className="text-xs font-bold text-[#17223B]">{member.name}</h5>
+                        <p className="text-[10px] text-[#825D1D] font-bold mt-0.5">{member.designation}</p>
                         <div className="flex items-center space-x-2 mt-1">
-                          <span className="text-[9px] text-[#0f766e] bg-[#0f766e]/10 border border-[#cbd5e1]/40 px-1.5 py-0.5 rounded inline-block">
+                          <span className="text-[9px] text-[#243B6B] bg-[#243B6B]/10 border border-[#CFC9BC]/40 px-1.5 py-0.5 rounded inline-block">
                             {member.type === 'leader' ? 'নেতৃবৃন্দ' : (member.type === 'advisor' ? 'উপদেষ্টা' : 'সদস্য')}
                           </span>
-                          <span className="text-[9px] text-[#3c3c3c]/60 bg-[#f1f5f9] px-1.5 py-0.5 rounded inline-block">
+                          <span className="text-[9px] text-[#2F343D]/60 bg-[#EDE9E0] px-1.5 py-0.5 rounded inline-block">
                             ক্রমিক: {toBanglaNum(member.serialNo)}
                           </span>
                         </div>
@@ -1850,7 +1850,7 @@ export default function CPanelSection({
                             setEditType(member.type);
                             setEditSerialNo(member.serialNo.toString());
                           }}
-                          className="p-1.5 bg-[#0f766e]/10 hover:bg-[#0f766e] text-[#0f766e] hover:text-white rounded border border-[#0f766e]/20 transition cursor-pointer"
+                          className="p-1.5 bg-[#243B6B]/10 hover:bg-[#243B6B] text-[#243B6B] hover:text-white rounded border border-[#243B6B]/20 transition cursor-pointer"
                           title="সম্পাদনা করুন"
                         >
                           <Pencil className="h-3.5 w-3.5" />
@@ -1879,71 +1879,71 @@ export default function CPanelSection({
 
       {/* Sub-Tab Content: Edit Mahfil Details */}
       {cpanelTab === 'mahfil' && (
-        <div className="max-w-2xl mx-auto bg-white border border-[#cbd5e1] rounded-2xl p-6 sm:p-8 shadow-sm">
-          <h4 className="text-base font-bold text-[#064e3b] mb-5 flex items-center space-x-2 border-b border-[#e2e8f0] pb-3">
-            <Calendar className="h-5 w-5 text-[#0f766e]" />
+        <div className="max-w-2xl mx-auto bg-white border border-[#CFC9BC] rounded-2xl p-6 sm:p-8 shadow-sm">
+          <h4 className="text-base font-bold text-[#17223B] mb-5 flex items-center space-x-2 border-b border-[#E4DFD4] pb-3">
+            <Calendar className="h-5 w-5 text-[#243B6B]" />
             <span>আসন্ন পবিত্র মাহফিল ও জুলুস বিবরণী সংশোধন</span>
           </h4>
 
           <form onSubmit={handleMahfilSubmit} className="space-y-4 text-xs sm:text-sm">
             <div>
-              <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">নির্ধারিত তারিখ *</label>
+              <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">নির্ধারিত তারিখ *</label>
               <input
                 type="text"
                 required
                 placeholder="উদা: ১২ই রবিউল আউয়াল ১৪৪৮ হিজরী (সম্ভাব্য ২০২৬ খ্রি.)"
                 value={mahfilDate}
                 onChange={(e) => setMahfilDate(e.target.value)}
-                className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs focus:outline-none focus:border-[#d97706] transition"
+                className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs focus:outline-none focus:border-[#A97D32] transition"
               />
             </div>
 
             <div>
-              <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">সময়সূচী *</label>
+              <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">সময়সূচী *</label>
               <textarea
                 required
                 rows={2}
                 placeholder="উদা: সকাল ৮:০০ ঘটিকা হতে বর্ণাঢ্য জশনে জুলুস এবং যোহরের নামাজের পর হতে মূল আজিমুশশান মাহফিল।"
                 value={mahfilTime}
                 onChange={(e) => setMahfilTime(e.target.value)}
-                className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs focus:outline-none focus:border-[#d97706] transition"
+                className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs focus:outline-none focus:border-[#A97D32] transition"
               />
             </div>
 
             <div>
-              <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">মাহফিল ময়দান *</label>
+              <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">মাহফিল ময়দান *</label>
               <input
                 type="text"
                 required
                 placeholder="উদা: সোনারগাঁও, তুপ্পারপাড়, রাঙ্গুনিয়া, চট্টগ্রাম।"
                 value={mahfilLocation}
                 onChange={(e) => setMahfilLocation(e.target.value)}
-                className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs focus:outline-none focus:border-[#d97706] transition"
+                className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs focus:outline-none focus:border-[#A97D32] transition"
               />
             </div>
 
             <div>
-              <label className="block text-[#0f766e] text-[10px] font-bold uppercase mb-1">কাউন্টডাউন শেষ সময় (Target Date for Countdown) *</label>
+              <label className="block text-[#243B6B] text-[10px] font-bold uppercase mb-1">কাউন্টডাউন শেষ সময় (Target Date for Countdown) *</label>
               <input
                 type="date"
                 required
                 value={mahfilTargetDate}
                 onChange={(e) => setMahfilTargetDate(e.target.value)}
-                className="block w-full px-3 py-2.5 bg-white border border-[#cbd5e1] rounded-lg text-[#3c3c3c] text-xs focus:outline-none focus:border-[#d97706] transition cursor-pointer"
+                className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-lg text-[#2F343D] text-xs focus:outline-none focus:border-[#A97D32] transition cursor-pointer"
               />
               <span className="text-[10px] text-[#8a817c] mt-1 block font-light">এই তারিখটি দিয়ে প্রথম পাতার কাউন্টডাউন টাইমারটি স্বয়ংক্রিয়ভাবে হিসাব করা হবে।</span>
             </div>
 
             {mahfilSuccessMsg && (
-              <div className="flex items-center space-x-2 text-xs text-[#0f766e] bg-[#0f766e]/10 p-2.5 rounded-lg border border-[#0f766e]/20">
-                <CheckCircle className="h-4 w-4 text-[#0f766e]" />
+              <div className="flex items-center space-x-2 text-xs text-[#243B6B] bg-[#243B6B]/10 p-2.5 rounded-lg border border-[#243B6B]/20">
+                <CheckCircle className="h-4 w-4 text-[#243B6B]" />
                 <span>{mahfilSuccessMsg}</span>
               </div>
             )}
 
             <button
               type="submit"
-              className="w-full py-3 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-xl text-xs transition cursor-pointer shadow-sm"
+              className="w-full py-3 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-xl text-xs transition cursor-pointer shadow-sm"
             >
               মাহফিল তথ্য ও তারিখ সংরক্ষণ করুন
             </button>
@@ -1955,9 +1955,9 @@ export default function CPanelSection({
       {cpanelTab === 'scholars' && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Add Scholar Form Panel */}
-          <div className="lg:col-span-4 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm">
-            <h4 className="text-base font-bold text-[#064e3b] mb-5 flex items-center space-x-2 border-b border-[#e2e8f0] pb-3">
-              <Plus className="h-5 w-5 text-[#0f766e]" />
+          <div className="lg:col-span-4 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm">
+            <h4 className="text-base font-bold text-[#17223B] mb-5 flex items-center space-x-2 border-b border-[#E4DFD4] pb-3">
+              <Plus className="h-5 w-5 text-[#243B6B]" />
               <span>নতুন বক্তা ও মেহমান যুক্ত করুন</span>
             </h4>
 
@@ -1984,54 +1984,54 @@ export default function CPanelSection({
               className="space-y-4"
             >
               <div>
-                <label className="block text-xs font-semibold text-[#0f766e] uppercase mb-1.5">হুজুরের নাম *</label>
+                <label className="block text-xs font-semibold text-[#243B6B] uppercase mb-1.5">হুজুরের নাম *</label>
                 <input
                   type="text"
                   required
                   placeholder="যেমন: আল্লামা মুফতি ওবাইদুল্লাহ আশরাফী"
                   value={sName}
                   onChange={(e) => setSName(e.target.value)}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c] focus:outline-none focus:border-[#d97706] transition"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D] focus:outline-none focus:border-[#A97D32] transition"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#0f766e] uppercase mb-1.5">উপাধি / পদবি / ঠিকানা *</label>
+                <label className="block text-xs font-semibold text-[#243B6B] uppercase mb-1.5">উপাধি / পদবি / ঠিকানা *</label>
                 <textarea
                   required
                   rows={2}
                   placeholder="যেমন: প্রধান বক্তা, বিশিষ্ট ইসলামী চিন্তাবিদ ও খতিব..."
                   value={sTitle}
                   onChange={(e) => setSTitle(e.target.value)}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c] focus:outline-none focus:border-[#d97706] transition resize-none"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D] focus:outline-none focus:border-[#A97D32] transition resize-none"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#0f766e] uppercase mb-1.5">আলোচনার বিষয় (ঐচ্ছিক)</label>
+                <label className="block text-xs font-semibold text-[#243B6B] uppercase mb-1.5">আলোচনার বিষয় (ঐচ্ছিক)</label>
                 <input
                   type="text"
                   placeholder="যেমন: তাজিম এ মোস্তফা ও জশনে জুলুস উদযাপন"
                   value={sTopic}
                   onChange={(e) => setSTopic(e.target.value)}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c] focus:outline-none focus:border-[#d97706] transition"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D] focus:outline-none focus:border-[#A97D32] transition"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#0f766e] uppercase mb-1.5">সিরিয়াল নম্বর (প্রদর্শন ক্রম)</label>
+                <label className="block text-xs font-semibold text-[#243B6B] uppercase mb-1.5">সিরিয়াল নম্বর (প্রদর্শন ক্রম)</label>
                 <input
                   type="text"
                   inputMode="numeric"
                   placeholder={`যেমন: ${toBanglaNum(scholars.length + 1)}`}
                   value={sSerialNo}
                   onChange={(e) => setSSerialNo(cleanNumericInput(e.target.value))}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c] focus:outline-none focus:border-[#d97706] transition"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D] focus:outline-none focus:border-[#A97D32] transition"
                 />
               </div>
 
               {sSuccessMsg && (
-                <div className="flex items-center space-x-2 text-xs text-[#0f766e] bg-[#0f766e]/10 p-2.5 rounded-lg border border-[#0f766e]/20">
+                <div className="flex items-center space-x-2 text-xs text-[#243B6B] bg-[#243B6B]/10 p-2.5 rounded-lg border border-[#243B6B]/20">
                   <CheckCircle className="h-4 w-4" />
                   <span>{sSuccessMsg}</span>
                 </div>
@@ -2039,7 +2039,7 @@ export default function CPanelSection({
 
               <button
                 type="submit"
-                className="w-full py-2.5 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-lg text-xs transition cursor-pointer shadow-sm"
+                className="w-full py-2.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-lg text-xs transition cursor-pointer shadow-sm"
               >
                 বক্তা তালিকায় যুক্ত করুন
               </button>
@@ -2047,13 +2047,13 @@ export default function CPanelSection({
           </div>
 
           {/* Scholars List Panel */}
-          <div className="lg:col-span-8 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm overflow-hidden">
-            <h4 className="text-base font-bold text-[#064e3b] mb-5 flex items-center justify-between border-b border-[#e2e8f0] pb-3">
+          <div className="lg:col-span-8 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm overflow-hidden">
+            <h4 className="text-base font-bold text-[#17223B] mb-5 flex items-center justify-between border-b border-[#E4DFD4] pb-3">
               <span className="flex items-center space-x-2">
-                <Mic className="h-5 w-5 text-[#0f766e]" />
+                <Mic className="h-5 w-5 text-[#243B6B]" />
                 <span>২০২৬ সালের দাওয়াতকৃত বক্তাগণের তালিকা</span>
               </span>
-              <span className="text-xs bg-[#f1f5f9] border border-[#cbd5e1] px-2.5 py-1 rounded-full text-[#0f766e] font-semibold">
+              <span className="text-xs bg-[#EDE9E0] border border-[#CFC9BC] px-2.5 py-1 rounded-full text-[#243B6B] font-semibold">
                 সর্বমোট: {toBanglaNum(scholars.length)} জন
               </span>
             </h4>
@@ -2064,7 +2064,7 @@ export default function CPanelSection({
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="border-b border-[#e2e8f0] text-xs font-bold text-[#0f766e] bg-[#f8fafc]">
+                    <tr className="border-b border-[#E4DFD4] text-xs font-bold text-[#243B6B] bg-[#F6F4EF]">
                       <th className="py-3 px-2 text-center w-12">ক্রম</th>
                       <th className="py-3 px-3">নাম ও পরিচয়</th>
                       <th className="py-3 px-3">আলোচনার বিষয়</th>
@@ -2075,7 +2075,7 @@ export default function CPanelSection({
                     {scholars.map((sch) => {
                       const isEditing = editingScholarId === sch.id;
                       return (
-                        <tr key={sch.id} className="border-b border-[#e2e8f0]/70 text-xs hover:bg-[#f8fafc]/60 transition">
+                        <tr key={sch.id} className="border-b border-[#E4DFD4]/70 text-xs hover:bg-[#F6F4EF]/60 transition">
                           <td className="py-3 px-2 text-center font-mono">
                             {isEditing ? (
                               <input
@@ -2083,7 +2083,7 @@ export default function CPanelSection({
                                 inputMode="numeric"
                                 value={editSSerialNo}
                                 onChange={(e) => setEditSSerialNo(cleanNumericInput(e.target.value))}
-                                className="w-10 p-1 border border-[#cbd5e1] rounded text-center"
+                                className="w-10 p-1 border border-[#CFC9BC] rounded text-center"
                               />
                             ) : (
                               toBanglaNum(sch.serialNo)
@@ -2096,21 +2096,21 @@ export default function CPanelSection({
                                   type="text"
                                   value={editSName}
                                   onChange={(e) => setEditSName(e.target.value)}
-                                  className="w-full p-1 border border-[#cbd5e1] rounded font-bold text-xs"
+                                  className="w-full p-1 border border-[#CFC9BC] rounded font-bold text-xs"
                                   placeholder="হুজুরের নাম"
                                 />
                                 <textarea
                                   value={editSTitle}
                                   onChange={(e) => setEditSTitle(e.target.value)}
-                                  className="w-full p-1 border border-[#cbd5e1] rounded text-[11px] resize-none"
+                                  className="w-full p-1 border border-[#CFC9BC] rounded text-[11px] resize-none"
                                   rows={2}
                                   placeholder="পরিচিতি"
                                 />
                               </div>
                             ) : (
                               <div>
-                                <div className="font-bold text-[#064e3b]">{sch.name}</div>
-                                <div className="text-[11px] text-[#0f766e] mt-0.5">{sch.title}</div>
+                                <div className="font-bold text-[#17223B]">{sch.name}</div>
+                                <div className="text-[11px] text-[#243B6B] mt-0.5">{sch.title}</div>
                               </div>
                             )}
                           </td>
@@ -2120,11 +2120,11 @@ export default function CPanelSection({
                                 type="text"
                                 value={editSTopic}
                                 onChange={(e) => setEditSTopic(e.target.value)}
-                                className="w-full p-1 border border-[#cbd5e1] rounded text-xs"
+                                className="w-full p-1 border border-[#CFC9BC] rounded text-xs"
                                 placeholder="আলোচনার বিষয়"
                               />
                             ) : (
-                              <span className="italic text-[#3c3c3c]">{sch.topic || 'নির্ধারিত হয়নি'}</span>
+                              <span className="italic text-[#2F343D]">{sch.topic || 'নির্ধারিত হয়নি'}</span>
                             )}
                           </td>
                           <td className="py-3 px-3 text-center">
@@ -2145,7 +2145,7 @@ export default function CPanelSection({
                                     });
                                     setEditingScholarId(null);
                                   }}
-                                  className="p-1.5 bg-green-500 hover:bg-green-600 text-white rounded transition cursor-pointer"
+                                  className="p-1.5 bg-[#2E4B85] hover:bg-[#243B6B] text-white rounded transition cursor-pointer"
                                   title="সংরক্ষণ"
                                 >
                                   <CheckCircle className="h-3.5 w-3.5" />
@@ -2202,9 +2202,9 @@ export default function CPanelSection({
       {cpanelTab === 'activities' && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Add Activity Form Panel */}
-          <div className="lg:col-span-4 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm">
-            <h4 className="text-base font-bold text-[#064e3b] mb-5 flex items-center space-x-2 border-b border-[#e2e8f0] pb-3">
-              <Plus className="h-5 w-5 text-[#0f766e]" />
+          <div className="lg:col-span-4 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm">
+            <h4 className="text-base font-bold text-[#17223B] mb-5 flex items-center space-x-2 border-b border-[#E4DFD4] pb-3">
+              <Plus className="h-5 w-5 text-[#243B6B]" />
               <span>নতুন কার্যক্রম বা সেবা যোগ করুন</span>
             </h4>
 
@@ -2227,31 +2227,31 @@ export default function CPanelSection({
               className="space-y-4"
             >
               <div>
-                <label className="block text-xs font-semibold text-[#0f766e] uppercase mb-1.5">কার্যক্রম/সেবার শিরোনাম *</label>
+                <label className="block text-xs font-semibold text-[#243B6B] uppercase mb-1.5">কার্যক্রম/সেবার শিরোনাম *</label>
                 <input
                   type="text"
                   required
                   placeholder="যেমন: তাবাররুক বিতরণ"
                   value={actTitle}
                   onChange={(e) => setActTitle(e.target.value)}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c] focus:outline-none focus:border-[#d97706] transition"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D] focus:outline-none focus:border-[#A97D32] transition"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-[#0f766e] uppercase mb-1.5">বিস্তারিত বিবরণ *</label>
+                <label className="block text-xs font-semibold text-[#243B6B] uppercase mb-1.5">বিস্তারিত বিবরণ *</label>
                 <textarea
                   required
                   rows={4}
                   placeholder="যেমন: তাবাররুক বিতরণের সুশৃঙ্খল পরিকল্পনা..."
                   value={actDesc}
                   onChange={(e) => setActDesc(e.target.value)}
-                  className="block w-full px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c] focus:outline-none focus:border-[#d97706] transition resize-none"
+                  className="block w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D] focus:outline-none focus:border-[#A97D32] transition resize-none"
                 />
               </div>
 
               {actSuccessMsg && (
-                <div className="flex items-center space-x-2 text-xs text-[#0f766e] bg-[#0f766e]/10 p-2.5 rounded-lg border border-[#0f766e]/20">
+                <div className="flex items-center space-x-2 text-xs text-[#243B6B] bg-[#243B6B]/10 p-2.5 rounded-lg border border-[#243B6B]/20">
                   <CheckCircle className="h-4 w-4" />
                   <span>{actSuccessMsg}</span>
                 </div>
@@ -2259,7 +2259,7 @@ export default function CPanelSection({
 
               <button
                 type="submit"
-                className="w-full py-2.5 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-lg text-xs transition cursor-pointer shadow-sm"
+                className="w-full py-2.5 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-lg text-xs transition cursor-pointer shadow-sm"
               >
                 কার্যক্রম তালিকায় যুক্ত করুন
               </button>
@@ -2267,9 +2267,9 @@ export default function CPanelSection({
           </div>
 
           {/* Activities List Panel */}
-          <div className="lg:col-span-8 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm">
-            <h4 className="text-base font-bold text-[#064e3b] mb-5 flex items-center space-x-2 border-b border-[#e2e8f0] pb-3">
-              <Users className="h-5 w-5 text-[#0f766e]" />
+          <div className="lg:col-span-8 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm">
+            <h4 className="text-base font-bold text-[#17223B] mb-5 flex items-center space-x-2 border-b border-[#E4DFD4] pb-3">
+              <Users className="h-5 w-5 text-[#243B6B]" />
               <span>আমাদের বর্তমান কার্যক্রম ও সেবাসমূহ</span>
             </h4>
 
@@ -2280,25 +2280,25 @@ export default function CPanelSection({
                 {activities.map((act) => {
                   const isEditing = editingActivityId === act.id;
                   return (
-                    <div key={act.id} className="border border-[#e2e8f0] rounded-xl p-4 hover:border-[#d97706] hover:bg-[#f8fafc]/30 transition relative group">
+                    <div key={act.id} className="border border-[#E4DFD4] rounded-xl p-4 hover:border-[#A97D32] hover:bg-[#F6F4EF]/30 transition relative group">
                       {isEditing ? (
                         <div className="space-y-3">
                           <div>
-                            <label className="block text-[10px] font-bold text-[#0f766e] uppercase mb-1">কার্যক্রমের শিরোনাম</label>
+                            <label className="block text-[10px] font-bold text-[#243B6B] uppercase mb-1">কার্যক্রমের শিরোনাম</label>
                             <input
                               type="text"
                               value={editActTitle}
                               onChange={(e) => setEditActTitle(e.target.value)}
-                              className="w-full p-2 border border-[#cbd5e1] rounded-lg text-xs font-bold text-[#064e3b]"
+                              className="w-full p-2 border border-[#CFC9BC] rounded-lg text-xs font-bold text-[#17223B]"
                               placeholder="শিরোনাম"
                             />
                           </div>
                           <div>
-                            <label className="block text-[10px] font-bold text-[#0f766e] uppercase mb-1">বিস্তারিত বিবরণ</label>
+                            <label className="block text-[10px] font-bold text-[#243B6B] uppercase mb-1">বিস্তারিত বিবরণ</label>
                             <textarea
                               value={editActDesc}
                               onChange={(e) => setEditActDesc(e.target.value)}
-                              className="w-full p-2 border border-[#cbd5e1] rounded-lg text-xs resize-none"
+                              className="w-full p-2 border border-[#CFC9BC] rounded-lg text-xs resize-none"
                               rows={3}
                               placeholder="বিবরণ"
                             />
@@ -2317,7 +2317,7 @@ export default function CPanelSection({
                                 });
                                 setEditingActivityId(null);
                               }}
-                              className="flex items-center space-x-1 px-3 py-1.5 bg-green-600 hover:bg-green-700 text-white rounded-lg text-xs transition cursor-pointer"
+                              className="flex items-center space-x-1 px-3 py-1.5 bg-[#243B6B] hover:bg-[#1D3058] text-white rounded-lg text-xs transition cursor-pointer"
                             >
                               <CheckCircle className="h-3.5 w-3.5" />
                               <span>সংরক্ষণ করুন</span>
@@ -2333,8 +2333,8 @@ export default function CPanelSection({
                       ) : (
                         <div className="flex justify-between items-start space-x-4">
                           <div className="space-y-1">
-                            <h5 className="font-bold text-[#064e3b] text-sm">{act.title}</h5>
-                            <p className="text-xs text-[#3c3c3c]/90 leading-relaxed font-light">{act.description}</p>
+                            <h5 className="font-bold text-[#17223B] text-sm">{act.title}</h5>
+                            <p className="text-xs text-[#2F343D]/90 leading-relaxed font-light">{act.description}</p>
                           </div>
                           <div className="flex items-center space-x-1.5 flex-shrink-0">
                             <button
@@ -2374,19 +2374,19 @@ export default function CPanelSection({
       {/* Sub-Tab Content: House Collection Sheets & Donation Receipts */}
       {cpanelTab === 'collection-sheets' && (
         <div className="space-y-4">
-          <div className="bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-300/80 rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs">
+          <div className="bg-gradient-to-r from-[#EDF1F8] to-[#F6F4EF] border border-[#AEBED9]/80 rounded-2xl p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs">
             <div className="flex items-center space-x-3">
-              <div className="p-2.5 bg-[#064e3b] text-white rounded-xl shadow-xs shrink-0">
+              <div className="p-2.5 bg-[#17223B] text-white rounded-xl shadow-xs shrink-0">
                 <Building2 className="h-5 w-5 text-amber-400" />
               </div>
               <div>
-                <h4 className="text-sm font-bold text-[#064e3b] flex items-center gap-2">
+                <h4 className="text-sm font-bold text-[#17223B] flex items-center gap-2">
                   <span>অ্যাডমিন বাড়ি রিপোর্ট ও কালেকশন শিট কেন্দ্র</span>
-                  <span className="text-[10px] bg-emerald-200/80 text-emerald-900 font-bold px-2 py-0.5 rounded-full">
+                  <span className="text-[10px] bg-[#DCE4F2]/80 text-[#10192B] font-bold px-2 py-0.5 rounded-full">
                     এডমিন সেকশন
                   </span>
                 </h4>
-                <p className="text-xs text-emerald-900/80">
+                <p className="text-xs text-[#10192B]/80">
                   কালেকশন শিট তৈরি, ক্রম পুনর্বিন্যাস এবং প্রতিটি বাড়ির বিস্তারিত রিপোর্ট পরিচালনা করুন।
                 </p>
               </div>
@@ -2395,9 +2395,9 @@ export default function CPanelSection({
               <button
                 type="button"
                 onClick={() => onNavigate('house-report')}
-                className="px-4 py-2 bg-[#064e3b] hover:bg-[#0f766e] text-white rounded-xl text-xs font-bold transition flex items-center space-x-2 shadow-sm cursor-pointer shrink-0"
+                className="px-4 py-2 bg-[#17223B] hover:bg-[#243B6B] text-white rounded-xl text-xs font-bold transition flex items-center space-x-2 shadow-sm cursor-pointer shrink-0"
               >
-                <Eye className="h-4 w-4 text-amber-300" />
+                <Eye className="h-4 w-4 text-[#E2C27D]" />
                 <span>সম্পূর্ণ বাড়ি রিপোর্ট স্ক্রিনে যান</span>
               </button>
             )}
@@ -2441,15 +2441,15 @@ export default function CPanelSection({
       {cpanelTab === 'settings' && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Column 1: Manage Expense Categories (lg:col-span-6) */}
-          <div className="lg:col-span-6 bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm space-y-5">
-            <h4 className="text-base font-bold text-[#064e3b] flex items-center space-x-2 border-b border-[#e2e8f0] pb-3">
-              <Settings className="h-5 w-5 text-[#0f766e]" />
+          <div className="lg:col-span-6 bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm space-y-5">
+            <h4 className="text-base font-bold text-[#17223B] flex items-center space-x-2 border-b border-[#E4DFD4] pb-3">
+              <Settings className="h-5 w-5 text-[#243B6B]" />
               <span>ব্যয়ের খাতসমূহ নিয়ন্ত্রণ (Expense Categories)</span>
             </h4>
 
             {/* Add New Category form inside Settings */}
-            <form onSubmit={handleAddSettingsCategory} className="space-y-3 bg-[#f8fafc] p-4 rounded-xl border border-[#cbd5e1]/60 text-xs">
-              <h5 className="font-bold text-[#064e3b] text-xs">নতুন ব্যয়ের খাত যুক্ত করুন</h5>
+            <form onSubmit={handleAddSettingsCategory} className="space-y-3 bg-[#F6F4EF] p-4 rounded-xl border border-[#CFC9BC]/60 text-xs">
+              <h5 className="font-bold text-[#17223B] text-xs">নতুন ব্যয়ের খাত যুক্ত করুন</h5>
               <div className="flex gap-2">
                 <input
                   type="text"
@@ -2457,11 +2457,11 @@ export default function CPanelSection({
                   placeholder="উদা: ডেকোরেশন ও লাইটিং"
                   value={newSettingsCategory}
                   onChange={(e) => setNewSettingsCategory(e.target.value)}
-                  className="flex-1 px-3 py-2 bg-white border border-[#cbd5e1] rounded-lg text-xs text-[#3c3c3c] focus:outline-none focus:border-[#0f766e]"
+                  className="flex-1 px-3 py-2 bg-white border border-[#CFC9BC] rounded-lg text-xs text-[#2F343D] focus:outline-none focus:border-[#243B6B]"
                 />
                 <button
                   type="submit"
-                  className="px-4 py-2 bg-[#0f766e] hover:bg-[#0d9488] text-white font-bold rounded-lg transition text-xs shrink-0 cursor-pointer"
+                  className="px-4 py-2 bg-[#243B6B] hover:bg-[#1A2D54] text-white font-bold rounded-lg transition text-xs shrink-0 cursor-pointer"
                 >
                   যোগ করুন
                 </button>
@@ -2471,21 +2471,21 @@ export default function CPanelSection({
                 <p className="text-red-600 font-medium text-[10px]">{settingsCategoryError}</p>
               )}
               {settingsCategorySuccess && (
-                <p className="text-[#0f766e] font-medium text-[10px]">{settingsCategorySuccess}</p>
+                <p className="text-[#243B6B] font-medium text-[10px]">{settingsCategorySuccess}</p>
               )}
             </form>
 
             {/* List of current expense categories */}
             <div className="space-y-2">
-              <h5 className="font-bold text-[#064e3b] text-xs">বিদ্যমান ব্যয়ের খাতসমূহ ({toBanglaNum(expenseCategories.length)}টি):</h5>
+              <h5 className="font-bold text-[#17223B] text-xs">বিদ্যমান ব্যয়ের খাতসমূহ ({toBanglaNum(expenseCategories.length)}টি):</h5>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-[300px] overflow-y-auto pr-1">
                 {expenseCategories.map((cat) => {
                   return (
                     <div
                       key={cat}
-                      className="flex items-center justify-between p-2.5 bg-[#f1f5f9]/60 border border-[#cbd5e1]/40 rounded-lg text-xs"
+                      className="flex items-center justify-between p-2.5 bg-[#EDE9E0]/60 border border-[#CFC9BC]/40 rounded-lg text-xs"
                     >
-                      <span className="truncate font-medium text-[#064e3b]">{cat}</span>
+                      <span className="truncate font-medium text-[#17223B]">{cat}</span>
                       {cat !== 'অন্যান্য' ? (
                         <button
                           type="button"
@@ -2496,7 +2496,7 @@ export default function CPanelSection({
                           <Trash2 className="h-3.5 w-3.5" />
                         </button>
                       ) : (
-                        <span className="text-[9px] text-[#8a817c] font-bold bg-white px-1.5 py-0.5 rounded border border-[#cbd5e1]/40">সিস্টেম</span>
+                        <span className="text-[9px] text-[#8a817c] font-bold bg-white px-1.5 py-0.5 rounded border border-[#CFC9BC]/40">সিস্টেম</span>
                       )}
                     </div>
                   );
@@ -2508,21 +2508,21 @@ export default function CPanelSection({
           {/* Column 2: Backups, Visibility and Data Reset (lg:col-span-6) */}
           <div className="lg:col-span-6 space-y-6">
             {/* Public Access Control Setting Card */}
-            <div className="bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm space-y-4">
-              <h4 className="text-base font-bold text-[#064e3b] flex items-center space-x-2 border-b border-[#e2e8f0] pb-3">
-                <Globe className="h-5 w-5 text-[#0f766e]" />
+            <div className="bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm space-y-4">
+              <h4 className="text-base font-bold text-[#17223B] flex items-center space-x-2 border-b border-[#E4DFD4] pb-3">
+                <Globe className="h-5 w-5 text-[#243B6B]" />
                 <span>পাবলিক মেনু এক্সেস ও অনুমোদন সেটিংস</span>
               </h4>
-              <p className="text-xs text-[#3c3c3c]/80 leading-relaxed font-light">
+              <p className="text-xs text-[#2F343D]/80 leading-relaxed font-light">
                 সাধারণ জনগণ ও দর্শকদের জন্য রিপোর্ট মেনু এবং আয়-ব্যয় হিসাব উন্মুক্ত থাকবে কি না তা এখান থেকে নিয়ন্ত্রণ করুন।
               </p>
 
               <div className="space-y-3">
                 {/* 1. Report Menu Visibility */}
-                <div className="flex items-center justify-between p-3.5 bg-[#f8fafc] rounded-xl border border-[#cbd5e1]/60">
+                <div className="flex items-center justify-between p-3.5 bg-[#F6F4EF] rounded-xl border border-[#CFC9BC]/60">
                   <div className="space-y-0.5">
-                    <span className="text-xs font-bold text-[#064e3b] block">রিপোর্ট মেনু ও পিডিএফ কেন্দ্র:</span>
-                    <span className={`text-xs font-bold ${mahfilDetails?.isReportPublic ? 'text-emerald-700' : 'text-amber-700'}`}>
+                    <span className="text-xs font-bold text-[#17223B] block">রিপোর্ট মেনু ও পিডিএফ কেন্দ্র:</span>
+                    <span className={`text-xs font-bold ${mahfilDetails?.isReportPublic ? 'text-[#243B6B]' : 'text-[#825D1D]'}`}>
                       {mahfilDetails?.isReportPublic ? '🟢 সবার জন্য উন্মুক্ত (Public Approved)' : '🔒 সাধারণের জন্য লক (Admin Only)'}
                     </span>
                   </div>
@@ -2538,8 +2538,8 @@ export default function CPanelSection({
                     }}
                     className={`px-4 py-2 rounded-xl text-xs font-bold transition cursor-pointer shadow-xs ${
                       mahfilDetails?.isReportPublic
-                        ? 'bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300'
-                        : 'bg-emerald-600 hover:bg-emerald-700 text-white'
+                        ? 'bg-amber-100 hover:bg-amber-200 text-[#593C08] border border-[#D8BE84]'
+                        : 'bg-[#243B6B] hover:bg-[#243B6B] text-white'
                     }`}
                   >
                     {mahfilDetails?.isReportPublic ? 'রিপোর্ট লক করুন' : 'রিপোর্ট অনুমোদন দিন'}
@@ -2547,10 +2547,10 @@ export default function CPanelSection({
                 </div>
 
                 {/* 2. Finance Menu Visibility */}
-                <div className="flex items-center justify-between p-3.5 bg-[#f8fafc] rounded-xl border border-[#cbd5e1]/60">
+                <div className="flex items-center justify-between p-3.5 bg-[#F6F4EF] rounded-xl border border-[#CFC9BC]/60">
                   <div className="space-y-0.5">
-                    <span className="text-xs font-bold text-[#064e3b] block">আয়-ব্যয় হিসাব লেনদেন মেনু:</span>
-                    <span className={`text-xs font-bold ${mahfilDetails?.isFinancePublic ? 'text-emerald-700' : 'text-amber-700'}`}>
+                    <span className="text-xs font-bold text-[#17223B] block">আয়-ব্যয় হিসাব লেনদেন মেনু:</span>
+                    <span className={`text-xs font-bold ${mahfilDetails?.isFinancePublic ? 'text-[#243B6B]' : 'text-[#825D1D]'}`}>
                       {mahfilDetails?.isFinancePublic ? '🟢 সবার জন্য উন্মুক্ত (Public Approved)' : '🔒 সাধারণের জন্য লক (Admin Only)'}
                     </span>
                   </div>
@@ -2566,8 +2566,8 @@ export default function CPanelSection({
                     }}
                     className={`px-4 py-2 rounded-xl text-xs font-bold transition cursor-pointer shadow-xs ${
                       mahfilDetails?.isFinancePublic
-                        ? 'bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300'
-                        : 'bg-emerald-600 hover:bg-emerald-700 text-white'
+                        ? 'bg-amber-100 hover:bg-amber-200 text-[#593C08] border border-[#D8BE84]'
+                        : 'bg-[#243B6B] hover:bg-[#243B6B] text-white'
                     }`}
                   >
                     {mahfilDetails?.isFinancePublic ? 'হিসাব লক করুন' : 'হিসাব অনুমোদন দিন'}
@@ -2577,12 +2577,12 @@ export default function CPanelSection({
             </div>
 
             {/* Backups Panel */}
-            <div className="bg-white border border-[#cbd5e1] rounded-2xl p-6 shadow-sm space-y-4">
-              <h4 className="text-base font-bold text-[#064e3b] flex items-center space-x-2 border-b border-[#e2e8f0] pb-3">
-                <Download className="h-5 w-5 text-[#0f766e]" />
+            <div className="bg-white border border-[#CFC9BC] rounded-2xl p-6 shadow-sm space-y-4">
+              <h4 className="text-base font-bold text-[#17223B] flex items-center space-x-2 border-b border-[#E4DFD4] pb-3">
+                <Download className="h-5 w-5 text-[#243B6B]" />
                 <span>ডেটা ব্যাকআপ ও ইম্পোর্ট</span>
               </h4>
-              <p className="text-xs text-[#3c3c3c]/80 leading-relaxed font-light">
+              <p className="text-xs text-[#2F343D]/80 leading-relaxed font-light">
                 আপনার সমস্ত লেনদেনের হিসেব ও কমিটির তালিকা একটি সুরক্ষিত জেসন (JSON) ফাইলে ব্যাকআপ করে রাখতে পারেন। যেকোনো সময় এই ব্যাকআপ ফাইলটি পুনরায় আপলোড করে ডেটা পুনরুদ্ধার করা সম্ভব।
               </p>
 
@@ -2591,15 +2591,15 @@ export default function CPanelSection({
                 <button
                   id="export-backup-btn"
                   onClick={handleExportBackup}
-                  className="flex-1 flex items-center justify-center space-x-2 py-3 bg-white hover:bg-[#f1f5f9] text-[#0f766e] rounded-xl text-xs font-bold border border-[#cbd5e1] transition cursor-pointer shadow-sm"
+                  className="flex-1 flex items-center justify-center space-x-2 py-3 bg-white hover:bg-[#EDE9E0] text-[#243B6B] rounded-xl text-xs font-bold border border-[#CFC9BC] transition cursor-pointer shadow-sm"
                 >
                   <Download className="h-4 w-4" />
                   <span>জেসন ব্যাকআপ এক্সপোর্ট</span>
                 </button>
 
                 {/* Import Backup Button Wrapper */}
-                <label className="flex-1 flex items-center justify-center space-x-2 py-3 bg-[#f1f5f9] hover:bg-[#e2e8f0] text-[#064e3b] rounded-xl text-xs font-bold border border-[#cbd5e1] cursor-pointer transition text-center shadow-sm">
-                  <Upload className="h-4 w-4 text-[#0f766e]" />
+                <label className="flex-1 flex items-center justify-center space-x-2 py-3 bg-[#EDE9E0] hover:bg-[#E4DFD4] text-[#17223B] rounded-xl text-xs font-bold border border-[#CFC9BC] cursor-pointer transition text-center shadow-sm">
+                  <Upload className="h-4 w-4 text-[#243B6B]" />
                   <span>জেসন ফাইল ইম্পোর্ট</span>
                   <input
                     id="import-backup-file"
@@ -2618,7 +2618,7 @@ export default function CPanelSection({
                 <RefreshCw className="h-5 w-5 text-red-600" />
                 <span>ডেটা রিসেট ও ফ্যাক্টরি রিস্টোর</span>
               </h4>
-              <p className="text-xs text-[#3c3c3c]/80 leading-relaxed font-light">
+              <p className="text-xs text-[#2F343D]/80 leading-relaxed font-light">
                 আপনি কি সমস্ত লেনদেনের রেকর্ড এবং কাস্টম কমিটি সরিয়ে প্রথম অবস্থায় ফিরে যেতে চান? ডেটা রিসেট করলে আপনার নিজের হাতে যোগ করা যাবতীয় হিসাব মুছে যাবে এবং প্রারম্ভিক নমুনা তথ্যসমূহ পুনর্বহাল হবে।
               </p>
 

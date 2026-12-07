@@ -148,14 +148,14 @@ export default function EditTransactionModal({
       onClick={onClose}
     >
       <div
-        className="bg-white w-full max-w-xl rounded-2xl sm:rounded-3xl shadow-2xl border border-slate-200 overflow-hidden my-6 transition-all transform scale-100"
+        className="bg-white w-full max-w-xl rounded-2xl sm:rounded-3xl shadow-2xl border border-[#E4DFD4] overflow-hidden my-6 transition-all transform scale-100"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="bg-gradient-to-r from-[#064e3b] to-[#0f766e] text-white px-5 py-4 flex items-center justify-between">
+        <div className="bg-gradient-to-r from-[#17223B] to-[#243B6B] text-white px-5 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2.5">
             <div className="p-2 bg-white/10 rounded-xl">
-              <Layers className="h-5 w-5 text-emerald-200" />
+              <Layers className="h-5 w-5 text-[#D4E0F5]" />
             </div>
             <div>
               <div className="flex items-center gap-2">
@@ -168,12 +168,12 @@ export default function EditTransactionModal({
                     <span>অটো আপলোডকৃত</span>
                   </span>
                 ) : (
-                  <span className="px-2 py-0.5 rounded-full text-[10px] font-black bg-emerald-200 text-emerald-900 shadow-2xs">
+                  <span className="px-2 py-0.5 rounded-full text-[10px] font-black bg-[#DCE4F2] text-[#10192B] shadow-2xs">
                     ম্যানুয়াল এন্ট্রি
                   </span>
                 )}
               </div>
-              <p className="text-xs text-emerald-100">
+              <p className="text-xs text-[#E6ECF6]">
                 ভাউচার আইডি: <span className="font-mono">{transaction.id}</span>
               </p>
             </div>
@@ -181,7 +181,7 @@ export default function EditTransactionModal({
           <button
             type="button"
             onClick={onClose}
-            className="p-1.5 rounded-lg text-emerald-200 hover:text-white hover:bg-white/10 transition cursor-pointer"
+            className="p-1.5 rounded-lg text-[#D4E0F5] hover:text-white hover:bg-white/10 transition cursor-pointer"
             title="বন্ধ করুন"
           >
             <X className="h-5 w-5" />
@@ -199,17 +199,17 @@ export default function EditTransactionModal({
 
           {/* Type Selector (Income vs Expense) */}
           <div>
-            <label className="block text-slate-700 font-bold mb-1.5 text-xs">
+            <label className="block text-[#2F343D] font-bold mb-1.5 text-xs">
               লেনদেনের ধরন (Transaction Type) *
             </label>
-            <div className="grid grid-cols-2 gap-3 p-1 bg-slate-100 rounded-xl border border-slate-200">
+            <div className="grid grid-cols-2 gap-3 p-1 bg-[#EDE9E0] rounded-xl border border-[#E4DFD4]">
               <button
                 type="button"
                 onClick={() => handleTypeChange('income')}
                 className={`py-2 rounded-lg font-black text-center transition flex items-center justify-center gap-1.5 cursor-pointer ${
                   type === 'income'
-                    ? 'bg-[#0f766e] text-white shadow-sm'
-                    : 'text-slate-600 hover:text-slate-900'
+                    ? 'bg-[#243B6B] text-white shadow-sm'
+                    : 'text-[#4A524D] hover:text-[#17223B]'
                 }`}
               >
                 <TrendingUp className="h-4 w-4" />
@@ -221,7 +221,7 @@ export default function EditTransactionModal({
                 className={`py-2 rounded-lg font-black text-center transition flex items-center justify-center gap-1.5 cursor-pointer ${
                   type === 'expense'
                     ? 'bg-red-600 text-white shadow-sm'
-                    : 'text-slate-600 hover:text-slate-900'
+                    : 'text-[#4A524D] hover:text-[#17223B]'
                 }`}
               >
                 <TrendingDown className="h-4 w-4" />
@@ -233,31 +233,31 @@ export default function EditTransactionModal({
           {/* Amount, Year & Date */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <div>
-              <label className="block text-slate-700 font-bold mb-1 text-xs">
+              <label className="block text-[#2F343D] font-bold mb-1 text-xs">
                 টাকার পরিমাণ (৳) *
               </label>
               <div className="relative">
-                <span className="absolute left-3 top-2 font-black text-slate-500">৳</span>
+                <span className="absolute left-3 top-2 font-black text-[#646873]">৳</span>
                 <input
                   type="text"
                   inputMode="numeric"
                   required
                   value={amount}
                   onChange={(e) => setAmount(cleanNumericInput(e.target.value))}
-                  className="w-full pl-8 pr-3 py-2 bg-white border border-slate-300 rounded-xl text-sm font-black text-slate-900 focus:outline-none focus:border-[#0f766e] focus:ring-1 focus:ring-[#0f766e]"
+                  className="w-full pl-8 pr-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-sm font-black text-[#17223B] focus:outline-none focus:border-[#243B6B] focus:ring-1 focus:ring-[#243B6B]"
                   placeholder="টাকা..."
                 />
               </div>
             </div>
 
             <div>
-              <label className="block text-slate-700 font-bold mb-1 text-xs">
+              <label className="block text-[#2F343D] font-bold mb-1 text-xs">
                 হিসাবের বছর *
               </label>
               <select
                 value={year}
                 onChange={(e) => setYear(parseInt(e.target.value, 10))}
-                className="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm font-bold text-slate-800 focus:outline-none focus:border-[#0f766e]"
+                className="w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm font-bold text-[#1A2420] focus:outline-none focus:border-[#243B6B]"
               >
                 <option value={2026}>২০২৬ খ্রি.</option>
                 <option value={2025}>২০২৫ খ্রি.</option>
@@ -268,7 +268,7 @@ export default function EditTransactionModal({
             </div>
 
             <div>
-              <label className="block text-slate-700 font-bold mb-1 text-xs">
+              <label className="block text-[#2F343D] font-bold mb-1 text-xs">
                 ভাউচার তারিখ *
               </label>
               <input
@@ -276,28 +276,28 @@ export default function EditTransactionModal({
                 required
                 value={date}
                 onChange={(e) => setDate(e.target.value)}
-                className="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:border-[#0f766e]"
+                className="w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm font-semibold text-[#1A2420] focus:outline-none focus:border-[#243B6B]"
               />
             </div>
           </div>
 
           {/* Category Dropdown */}
           <div>
-            <label className="block text-slate-700 font-bold mb-1 text-xs">
+            <label className="block text-[#2F343D] font-bold mb-1 text-xs">
               হিসাবের খাত (Category) *
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:border-[#0f766e]"
+                className="w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm font-semibold text-[#1A2420] focus:outline-none focus:border-[#243B6B]"
               >
                 {currentCategories.map((cat) => (
                   <option key={cat} value={cat}>
                     {cat}
                   </option>
                 ))}
-                <option value="custom" className="text-[#0f766e] font-bold">
+                <option value="custom" className="text-[#243B6B] font-bold">
                   + অন্য খাত লিখুন...
                 </option>
               </select>
@@ -309,7 +309,7 @@ export default function EditTransactionModal({
                   placeholder="খাতের নাম লিখুন..."
                   value={customCategory}
                   onChange={(e) => setCustomCategory(e.target.value)}
-                  className="w-full px-3 py-2 bg-white border-2 border-amber-300 rounded-xl text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-amber-500"
+                  className="w-full px-3 py-2 bg-white border-2 border-[#D8BE84] rounded-xl text-xs sm:text-sm text-[#17223B] placeholder-slate-400 focus:outline-none focus:border-amber-500"
                 />
               )}
             </div>
@@ -317,7 +317,7 @@ export default function EditTransactionModal({
 
           {/* Donor / Description field */}
           <div>
-            <label className="block text-slate-700 font-bold mb-1 text-xs">
+            <label className="block text-[#2F343D] font-bold mb-1 text-xs">
               {type === 'income' ? 'দাতার নাম / প্রাপ্তির উৎস *' : 'খরচের বিবরণ / কার্যাদেশ *'}
             </label>
             {type === 'income' ? (
@@ -327,7 +327,7 @@ export default function EditTransactionModal({
                 placeholder="দাতার নাম লিখুন..."
                 value={donorName}
                 onChange={(e) => setDonorName(e.target.value)}
-                className="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#0f766e]"
+                className="w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm text-[#1A2420] focus:outline-none focus:border-[#243B6B]"
               />
             ) : (
               <textarea
@@ -336,7 +336,7 @@ export default function EditTransactionModal({
                 placeholder="খরচের বিস্তারিত বিবরণ..."
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
-                className="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#0f766e]"
+                className="w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm text-[#1A2420] focus:outline-none focus:border-[#243B6B]"
               />
             )}
           </div>
@@ -344,7 +344,7 @@ export default function EditTransactionModal({
           {/* Optional extra description for Income */}
           {type === 'income' && (
             <div>
-              <label className="block text-slate-700 font-bold mb-1 text-xs">
+              <label className="block text-[#2F343D] font-bold mb-1 text-xs">
                 অতিরিক্ত বিবরণ / মন্তব্য (ঐচ্ছিক)
               </label>
               <input
@@ -352,7 +352,7 @@ export default function EditTransactionModal({
                 placeholder="মন্তব্য..."
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
-                className="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#0f766e]"
+                className="w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm text-[#1A2420] focus:outline-none focus:border-[#243B6B]"
               />
             </div>
           )}
@@ -360,7 +360,7 @@ export default function EditTransactionModal({
           {/* Receipt No & Recorded By */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
-              <label className="block text-slate-700 font-bold mb-1 text-xs">
+              <label className="block text-[#2F343D] font-bold mb-1 text-xs">
                 রশিদ / ভাউচার রেফারেন্স (ঐচ্ছিক)
               </label>
               <input
@@ -368,12 +368,12 @@ export default function EditTransactionModal({
                 placeholder="উদা: V-101 বা রশিদ ০২"
                 value={receiptNo}
                 onChange={(e) => setReceiptNo(e.target.value)}
-                className="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#0f766e]"
+                className="w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm text-[#1A2420] focus:outline-none focus:border-[#243B6B]"
               />
             </div>
 
             <div>
-              <label className="block text-slate-700 font-bold mb-1 text-xs">
+              <label className="block text-[#2F343D] font-bold mb-1 text-xs">
                 এন্ট্রি কারী কর্মকর্তা
               </label>
               <input
@@ -382,7 +382,7 @@ export default function EditTransactionModal({
                 placeholder="নাম..."
                 value={recordedBy}
                 onChange={(e) => setRecordedBy(e.target.value)}
-                className="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#0f766e]"
+                className="w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm text-[#1A2420] focus:outline-none focus:border-[#243B6B]"
               />
             </div>
           </div>
@@ -390,13 +390,13 @@ export default function EditTransactionModal({
           {/* Optional House assignment if relevant */}
           {availableHouses && availableHouses.length > 0 && (
             <div>
-              <label className="block text-slate-700 font-bold mb-1 text-xs">
+              <label className="block text-[#2F343D] font-bold mb-1 text-xs">
                 বাড়ি নির্ধারণ (ঐচ্ছিক - সাধারণ হিসাবের জন্য খালি রাখুন)
               </label>
               <select
                 value={houseName}
                 onChange={(e) => setHouseName(e.target.value)}
-                className="w-full px-3 py-2 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:border-[#0f766e]"
+                className="w-full px-3 py-2 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm font-medium text-[#1A2420] focus:outline-none focus:border-[#243B6B]"
               >
                 <option value="">-- সাধারণ হিসাব (কোনো নির্দিষ্ট বাড়ি নেই) --</option>
                 {availableHouses.map((h) => (
@@ -409,7 +409,7 @@ export default function EditTransactionModal({
           )}
 
           {/* Actions Footer */}
-          <div className="pt-4 border-t border-slate-200 flex flex-col-reverse sm:flex-row items-center justify-between gap-3">
+          <div className="pt-4 border-t border-[#E4DFD4] flex flex-col-reverse sm:flex-row items-center justify-between gap-3">
             {onDelete ? (
               <button
                 type="button"
@@ -429,14 +429,14 @@ export default function EditTransactionModal({
                 type="button"
                 disabled={isSaving || isDeleting}
                 onClick={onClose}
-                className="w-1/2 sm:w-auto px-4 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer"
+                className="w-1/2 sm:w-auto px-4 py-2.5 bg-[#EDE9E0] hover:bg-slate-200 text-[#2F343D] rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer"
               >
                 বাতিল
               </button>
               <button
                 type="submit"
                 disabled={isSaving || isDeleting}
-                className="w-1/2 sm:w-auto px-6 py-2.5 bg-[#064e3b] hover:bg-[#0f766e] text-white rounded-xl text-xs sm:text-sm font-black shadow-md hover:shadow-lg transition flex items-center justify-center gap-1.5 cursor-pointer disabled:opacity-50"
+                className="w-1/2 sm:w-auto px-6 py-2.5 bg-[#17223B] hover:bg-[#243B6B] text-white rounded-xl text-xs sm:text-sm font-black shadow-md hover:shadow-lg transition flex items-center justify-center gap-1.5 cursor-pointer disabled:opacity-50"
               >
                 <Save className="h-4 w-4" />
                 <span>{isSaving ? 'সংরক্ষণ হচ্ছে...' : 'পরিবর্তন সংরক্ষণ'}</span>

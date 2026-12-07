@@ -483,29 +483,29 @@ export default function ManualFinancialPostingSection({
   // ----------------------------------------------------
   if (!isAdminLoggedIn) {
     return (
-      <div id="manual-posting-admin-guard" className="max-w-xl mx-auto py-12 px-4 sm:px-6 animate-fade-in text-[#3c3c3c]">
-        <div className="bg-white border-2 border-[#cbd5e1] hover:border-[#0f766e] rounded-3xl p-6 sm:p-8 shadow-xl space-y-6 text-center transition duration-300">
-          <div className="mx-auto w-16 h-16 bg-emerald-50 border border-emerald-200 rounded-2xl flex items-center justify-center text-[#0f766e] shadow-xs">
-            <Lock className="h-8 w-8 text-[#0f766e]" />
+      <div id="manual-posting-admin-guard" className="max-w-xl mx-auto py-12 px-4 sm:px-6 animate-fade-in text-[#2F343D]">
+        <div className="bg-white border-2 border-[#CFC9BC] hover:border-[#243B6B] rounded-3xl p-6 sm:p-8 shadow-xl space-y-6 text-center transition duration-300">
+          <div className="mx-auto w-16 h-16 bg-[#EDF1F8] border border-[#C9D4E8] rounded-2xl flex items-center justify-center text-[#243B6B] shadow-xs">
+            <Lock className="h-8 w-8 text-[#243B6B]" />
           </div>
 
           <div className="space-y-2">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-50 text-amber-800 border border-amber-200 rounded-full text-xs font-bold">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#FAF6EC] text-[#704D0D] border border-[#E6D5B0] rounded-full text-xs font-bold">
               <ShieldCheck className="h-3.5 w-3.5 text-amber-600" />
               <span>অ্যাডমিন দ্বারা সুরক্ষিত এলাকা</span>
             </div>
-            <h2 className="text-xl sm:text-2xl font-black text-[#064e3b]">
+            <h2 className="text-xl sm:text-2xl font-black text-[#17223B]">
               ম্যানুয়াল পোস্টিং প্রশাসনিক এক্সেস
             </h2>
-            <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+            <p className="text-xs sm:text-sm text-[#4A524D] max-w-md mx-auto leading-relaxed">
               ম্যানুয়ালি পোস্টিং, ভাউচার এন্ট্রি ও যাবতীয় কেন্দ্রীয় আর্থিক লেনদেন শুধুমাত্র অনুমোদিত অ্যাডমিনের জন্য সুরক্ষিত। সাধারণ দর্শকদের পোস্টিংয়ের অনুমতি নেই।
             </p>
           </div>
 
           <form onSubmit={handleAdminAuthSubmit} className="space-y-4 max-w-sm mx-auto text-left">
             <div>
-              <label className="block text-xs font-bold text-[#064e3b] mb-1.5 flex items-center gap-1">
-                <KeyRound className="h-3.5 w-3.5 text-[#0f766e]" />
+              <label className="block text-xs font-bold text-[#17223B] mb-1.5 flex items-center gap-1">
+                <KeyRound className="h-3.5 w-3.5 text-[#243B6B]" />
                 <span>অ্যাডমিন পাসওয়ার্ড দিন:</span>
               </label>
               <input
@@ -516,7 +516,7 @@ export default function ManualFinancialPostingSection({
                   if (adminAuthError) setAdminAuthError('');
                 }}
                 placeholder="অ্যাডমিন সিকিউরিটি পাসওয়ার্ড"
-                className="w-full px-4 py-3 bg-slate-50 border border-[#cbd5e1] focus:bg-white focus:border-[#0f766e] focus:ring-2 focus:ring-[#0f766e]/20 rounded-xl text-sm outline-hidden transition font-mono"
+                className="w-full px-4 py-3 bg-[#F6F4EF] border border-[#CFC9BC] focus:bg-white focus:border-[#243B6B] focus:ring-2 focus:ring-[#243B6B]/20 rounded-xl text-sm outline-hidden transition font-mono"
                 autoFocus
               />
             </div>
@@ -530,9 +530,9 @@ export default function ManualFinancialPostingSection({
 
             <button
               type="submit"
-              className="w-full py-3 bg-[#0f766e] hover:bg-[#064e3b] text-white rounded-xl text-sm font-bold shadow-md hover:shadow-lg transition cursor-pointer flex items-center justify-center gap-2"
+              className="w-full py-3 bg-[#243B6B] hover:bg-[#17223B] text-white rounded-xl text-sm font-bold shadow-md hover:shadow-lg transition cursor-pointer flex items-center justify-center gap-2"
             >
-              <KeyRound className="h-4 w-4 text-amber-300" />
+              <KeyRound className="h-4 w-4 text-[#E2C27D]" />
               <span>লগইন করে পোস্টিং শুরু করুন</span>
             </button>
           </form>
@@ -542,7 +542,7 @@ export default function ManualFinancialPostingSection({
               <button
                 type="button"
                 onClick={() => onNavigate('home')}
-                className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-slate-800 transition cursor-pointer"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-[#646873] hover:text-[#1A2420] transition cursor-pointer"
               >
                 <ArrowLeft className="h-3.5 w-3.5" />
                 <span>মূল পাতায় ফিরে যান</span>
@@ -557,7 +557,7 @@ export default function ManualFinancialPostingSection({
   return (
     <div className={`space-y-6 ${isEmbedded ? '' : 'max-w-7xl mx-auto px-2 sm:px-4 py-4 sm:py-6'}`}>
       {/* Header Banner */}
-      <div className="bg-gradient-to-r from-[#064e3b] via-[#0f766e] to-[#047857] rounded-3xl p-5 sm:p-7 text-white shadow-xl relative overflow-hidden border border-emerald-700/40">
+      <div className="bg-gradient-to-r from-[#10192B] via-[#18243E] to-[#243B6B] rounded-3xl p-5 sm:p-7 text-white shadow-xl relative overflow-hidden border border-[#2F4B85]/40">
         <div className="absolute right-0 top-0 translate-x-8 -translate-y-8 w-64 h-64 bg-white/5 rounded-full blur-2xl pointer-events-none" />
         
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5 relative z-10">
@@ -573,7 +573,7 @@ export default function ManualFinancialPostingSection({
                 {toBanglaNum(selectedYear)} খ্রি. হিসাব
               </span>
             </div>
-            <p className="text-xs sm:text-sm text-emerald-100 max-w-2xl font-normal leading-relaxed">
+            <p className="text-xs sm:text-sm text-[#E6ECF6] max-w-2xl font-normal leading-relaxed">
               বিগত বছরসমূহ ও বর্তমান বছরের সাধারণ আয় ও ব্যয়ের খাতভিত্তিক হিসাব এক ক্লিকে বা এককভাবে পোস্টিং করুন। 
               বাড়ি ভিত্তিক সাধারণ সদস্যদের চাঁদা আদায় ব্যতিরেকে সাধারণ আয়-ব্যয় রিপোর্ট নিরপেক্ষ ও পরিচ্ছন্ন রাখুন।
             </p>
@@ -589,7 +589,7 @@ export default function ManualFinancialPostingSection({
                   className="px-4 py-2.5 bg-white/15 hover:bg-white/25 text-white border border-white/30 rounded-xl text-xs sm:text-sm font-bold shadow-md transition cursor-pointer flex items-center gap-1.5"
                   title="আয়-ব্যয় হিসাবের পৃথক বিভাগসমূহ দেখুন"
                 >
-                  <Layers className="h-4 w-4 text-amber-300" />
+                  <Layers className="h-4 w-4 text-[#E2C27D]" />
                   <span>আয়-ব্যয় বিভাগসমূহ</span>
                 </button>
                 <button
@@ -609,8 +609,8 @@ export default function ManualFinancialPostingSection({
 
         {/* Year Selector Pills */}
         <div className="mt-5 pt-4 border-t border-white/20 flex flex-wrap items-center gap-2">
-          <span className="text-xs font-bold text-emerald-200 flex items-center gap-1 mr-1">
-            <Calendar className="h-4 w-4 text-amber-300" />
+          <span className="text-xs font-bold text-[#D4E0F5] flex items-center gap-1 mr-1">
+            <Calendar className="h-4 w-4 text-[#E2C27D]" />
             <span>হিসাবের বছর নির্বাচন করুন:</span>
           </span>
 
@@ -648,7 +648,7 @@ export default function ManualFinancialPostingSection({
                 value={customYearInput}
                 onChange={(e) => setCustomYearInput(e.target.value)}
                 onKeyDown={(e) => { if (e.key === 'Enter') handleApplyCustomYear(); }}
-                className="w-28 px-2 py-1 bg-white text-slate-900 rounded-lg text-xs font-bold focus:outline-none"
+                className="w-28 px-2 py-1 bg-white text-[#17223B] rounded-lg text-xs font-bold focus:outline-none"
               />
               <button
                 type="button"
@@ -678,13 +678,13 @@ export default function ManualFinancialPostingSection({
       </div>
 
       {/* Guarantee & Neutrality Banner */}
-      <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5 sm:p-4 text-xs text-emerald-950 flex items-start gap-3 shadow-xs">
-        <ShieldCheck className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
+      <div className="bg-[#EDF1F8] border border-[#C9D4E8] rounded-2xl p-3.5 sm:p-4 text-xs text-[#10192B] flex items-start gap-3 shadow-xs">
+        <ShieldCheck className="h-5 w-5 text-[#243B6B] shrink-0 mt-0.5" />
         <div className="space-y-1">
-          <p className="font-bold text-emerald-900">
+          <p className="font-bold text-[#10192B]">
             স্বচ্ছতা ও হিসাবের নিরপেক্ষতা নিশ্চয়তা:
           </p>
-          <p className="text-[12px] text-emerald-800 leading-relaxed">
+          <p className="text-[12px] text-[#17223B] leading-relaxed">
             এখানে পোস্টিংকৃত প্রতিটি সাধারণ আয় ও ব্যয় স্বয়ংক্রিয়ভাবে মূল <strong>আয়-ব্যয় বিবরণী, বার্ষিক খতিয়ান শিট ও পোস্টারে</strong> যুক্ত হবে।
             বাড়ি ভিত্তিক ব্যক্তিগণের চাঁদা আদায় সম্পূর্ণ পৃথকভাবে সংরক্ষিত থাকে এবং সাধারণ আয়-ব্যয় রিপোর্টে তা মিশ্রিত হবে না।
           </p>
@@ -694,27 +694,27 @@ export default function ManualFinancialPostingSection({
       {/* Financial Metrics Summary Cards for Selected Year */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
         {/* Income Card */}
-        <div className="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+        <div className="bg-white border border-[#E4DFD4] rounded-2xl p-4 shadow-sm hover:shadow-md transition">
           <div className="flex items-center justify-between">
-            <span className="text-[11px] font-bold text-slate-500 uppercase">
+            <span className="text-[11px] font-bold text-[#646873] uppercase">
               {toBanglaNum(selectedYear)} মোট আয়
             </span>
-            <span className="p-1.5 bg-emerald-100 text-emerald-700 rounded-xl">
+            <span className="p-1.5 bg-[#E6ECF6] text-[#243B6B] rounded-xl">
               <TrendingUp className="h-4 w-4" />
             </span>
           </div>
-          <p className="text-lg sm:text-xl font-black text-emerald-950 mt-2">
+          <p className="text-lg sm:text-xl font-black text-[#10192B] mt-2">
             ৳ {toBanglaNum(yearTotalIncome.toLocaleString('bn-BD'))}/-
           </p>
-          <span className="text-[10px] text-emerald-600 font-bold block mt-1">
+          <span className="text-[10px] text-[#243B6B] font-bold block mt-1">
             মোট সাধারণ তহবিল প্রাপ্তি
           </span>
         </div>
 
         {/* Expense Card */}
-        <div className="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+        <div className="bg-white border border-[#E4DFD4] rounded-2xl p-4 shadow-sm hover:shadow-md transition">
           <div className="flex items-center justify-between">
-            <span className="text-[11px] font-bold text-slate-500 uppercase">
+            <span className="text-[11px] font-bold text-[#646873] uppercase">
               {toBanglaNum(selectedYear)} মোট ব্যয়
             </span>
             <span className="p-1.5 bg-red-100 text-red-700 rounded-xl">
@@ -730,12 +730,12 @@ export default function ManualFinancialPostingSection({
         </div>
 
         {/* Current Year Net Surplus / Deficit */}
-        <div className="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+        <div className="bg-white border border-[#E4DFD4] rounded-2xl p-4 shadow-sm hover:shadow-md transition">
           <div className="flex items-center justify-between">
-            <span className="text-[11px] font-bold text-slate-500 uppercase">
+            <span className="text-[11px] font-bold text-[#646873] uppercase">
               {toBanglaNum(selectedYear)} সালের নীট স্থিতি
             </span>
-            <span className={`p-1.5 rounded-xl ${yearSurplus >= 0 ? 'bg-blue-100 text-blue-700' : 'bg-amber-100 text-amber-700'}`}>
+            <span className={`p-1.5 rounded-xl ${yearSurplus >= 0 ? 'bg-blue-100 text-blue-700' : 'bg-amber-100 text-[#825D1D]'}`}>
               <Coins className="h-4 w-4" />
             </span>
           </div>
@@ -748,9 +748,9 @@ export default function ManualFinancialPostingSection({
         </div>
 
         {/* Previous Cash + Current = Net Cumulative Balance */}
-        <div className="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+        <div className="bg-white border border-[#E4DFD4] rounded-2xl p-4 shadow-sm hover:shadow-md transition">
           <div className="flex items-center justify-between">
-            <span className="text-[11px] font-bold text-slate-500 uppercase">
+            <span className="text-[11px] font-bold text-[#646873] uppercase">
               সর্বমোট চূড়ান্ত তহবিল
             </span>
             <span className="p-1.5 bg-purple-100 text-purple-700 rounded-xl">
@@ -760,24 +760,24 @@ export default function ManualFinancialPostingSection({
           <p className={`text-lg sm:text-xl font-black mt-2 ${netTotalBalance >= 0 ? 'text-purple-950' : 'text-rose-950'}`}>
             ৳ {toBanglaNum(Math.abs(netTotalBalance).toLocaleString('bn-BD'))}/-
           </p>
-          <span className="text-[10px] text-slate-500 font-semibold block mt-1">
+          <span className="text-[10px] text-[#646873] font-semibold block mt-1">
             পূর্ব জের: ৳ {toBanglaNum(previousYearClosingBalance.toLocaleString('bn-BD'))}/- সহ
           </span>
         </div>
       </div>
 
       {/* Main Forms & Actions Section */}
-      <div className="bg-white border border-slate-200 rounded-3xl shadow-sm overflow-hidden">
+      <div className="bg-white border border-[#E4DFD4] rounded-3xl shadow-sm overflow-hidden">
         {/* Mode Selector Tabs */}
-        <div className="border-b border-slate-200 bg-slate-50/80 px-4 pt-3 flex gap-2">
+        <div className="border-b border-[#E4DFD4] bg-[#F6F4EF]/80 px-4 pt-3 flex gap-2">
           <button
             id="tab-single-posting"
             type="button"
             onClick={() => setActiveTab('single')}
             className={`px-4 py-2.5 text-xs sm:text-sm font-bold rounded-t-2xl transition cursor-pointer flex items-center gap-2 border-b-2 ${
               activeTab === 'single'
-                ? 'border-[#064e3b] text-[#064e3b] bg-white shadow-xs font-black'
-                : 'border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-100'
+                ? 'border-[#17223B] text-[#17223B] bg-white shadow-xs font-black'
+                : 'border-transparent text-[#4A524D] hover:text-[#17223B] hover:bg-[#EDE9E0]'
             }`}
           >
             <Plus className="h-4 w-4" />
@@ -789,8 +789,8 @@ export default function ManualFinancialPostingSection({
             onClick={() => setActiveTab('bulk')}
             className={`px-4 py-2.5 text-xs sm:text-sm font-bold rounded-t-2xl transition cursor-pointer flex items-center gap-2 border-b-2 ${
               activeTab === 'bulk'
-                ? 'border-[#064e3b] text-[#064e3b] bg-white shadow-xs font-black'
-                : 'border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-100'
+                ? 'border-[#17223B] text-[#17223B] bg-white shadow-xs font-black'
+                : 'border-transparent text-[#4A524D] hover:text-[#17223B] hover:bg-[#EDE9E0]'
             }`}
           >
             <Layers className="h-4 w-4" />
@@ -800,8 +800,8 @@ export default function ManualFinancialPostingSection({
 
         <div className="p-4 sm:p-6 space-y-6">
           {successMessage && (
-            <div className="p-3.5 bg-emerald-100 border border-emerald-300 text-emerald-900 rounded-2xl text-xs sm:text-sm font-bold flex items-center gap-2.5 animate-fade-in shadow-xs">
-              <CheckCircle2 className="h-5 w-5 text-emerald-700 shrink-0" />
+            <div className="p-3.5 bg-[#E6ECF6] border border-[#AEBED9] text-[#10192B] rounded-2xl text-xs sm:text-sm font-bold flex items-center gap-2.5 animate-fade-in shadow-xs">
+              <CheckCircle2 className="h-5 w-5 text-[#243B6B] shrink-0" />
               <span>{successMessage}</span>
             </div>
           )}
@@ -809,24 +809,24 @@ export default function ManualFinancialPostingSection({
           {/* TAB 1: Single Transaction Form */}
           {activeTab === 'single' && (
             <form onSubmit={handleSingleSubmit} className="space-y-4">
-              <div className="flex items-center justify-between border-b border-slate-200 pb-3">
+              <div className="flex items-center justify-between border-b border-[#E4DFD4] pb-3">
                 <div>
-                  <h3 className="text-sm sm:text-base font-black text-slate-900 flex items-center gap-2">
-                    <Receipt className="h-5 w-5 text-[#0f766e]" />
+                  <h3 className="text-sm sm:text-base font-black text-[#17223B] flex items-center gap-2">
+                    <Receipt className="h-5 w-5 text-[#243B6B]" />
                     <span>নতুন আয় বা ব্যয় পোস্টিং ({toBanglaNum(selectedYear)} সাল)</span>
                   </h3>
-                  <p className="text-xs text-slate-500 mt-0.5">
+                  <p className="text-xs text-[#646873] mt-0.5">
                     সঠিক বিবরণ ও রসিদ সহ যেকোনো একটি একক আয় বা ব্যয়ের এন্ট্রি যুক্ত করুন।
                   </p>
                 </div>
-                <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
+                <span className="text-xs font-bold text-[#243B6B] bg-[#EDF1F8] px-2.5 py-1 rounded-lg border border-[#C9D4E8]">
                   {toBanglaNum(selectedYear)} সালের খতিয়ান
                 </span>
               </div>
 
               {/* Type Switcher */}
               <div>
-                <label className="block text-slate-700 text-xs font-bold mb-1.5">
+                <label className="block text-[#2F343D] text-xs font-bold mb-1.5">
                   লেনদেনের ধরন (Transaction Type) *
                 </label>
                 <div className="grid grid-cols-2 gap-3 max-w-md">
@@ -836,8 +836,8 @@ export default function ManualFinancialPostingSection({
                     onClick={() => setType('income')}
                     className={`py-2.5 px-3 rounded-xl font-black text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-2 border ${
                       type === 'income'
-                        ? 'bg-emerald-600 text-white border-emerald-700 shadow-md ring-2 ring-emerald-500/20'
-                        : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-50'
+                        ? 'bg-[#243B6B] text-white border-[#2F4B85] shadow-md ring-2 ring-[#243B6B]/20'
+                        : 'bg-white text-[#2F343D] border-[#CFC9BC] hover:bg-[#F6F4EF]'
                     }`}
                   >
                     <TrendingUp className="h-4 w-4" />
@@ -850,7 +850,7 @@ export default function ManualFinancialPostingSection({
                     className={`py-2.5 px-3 rounded-xl font-black text-xs sm:text-sm transition cursor-pointer flex items-center justify-center gap-2 border ${
                       type === 'expense'
                         ? 'bg-red-600 text-white border-red-700 shadow-md ring-2 ring-red-500/20'
-                        : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-50'
+                        : 'bg-white text-[#2F343D] border-[#CFC9BC] hover:bg-[#F6F4EF]'
                     }`}
                   >
                     <TrendingDown className="h-4 w-4" />
@@ -862,11 +862,11 @@ export default function ManualFinancialPostingSection({
               {/* Amount & Date Grid */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-slate-700 text-xs font-bold mb-1">
+                  <label className="block text-[#2F343D] text-xs font-bold mb-1">
                     টাকার পরিমাণ (৳) *
                   </label>
                   <div className="relative">
-                    <span className="absolute left-3.5 top-2.5 text-base font-black text-slate-500">৳</span>
+                    <span className="absolute left-3.5 top-2.5 text-base font-black text-[#646873]">৳</span>
                     <input
                       id="single-amount-input"
                       type="text"
@@ -875,13 +875,13 @@ export default function ManualFinancialPostingSection({
                       placeholder="টাকার পরিমাণ লিখুন..."
                       value={amount}
                       onChange={(e) => setAmount(cleanNumericInput(e.target.value))}
-                      className="block w-full pl-9 pr-3 py-2.5 bg-white border border-slate-300 rounded-xl text-base font-black text-slate-900 focus:outline-none focus:border-[#0f766e] focus:ring-1 focus:ring-[#0f766e] transition"
+                      className="block w-full pl-9 pr-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-base font-black text-[#17223B] focus:outline-none focus:border-[#243B6B] focus:ring-1 focus:ring-[#243B6B] transition"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-slate-700 text-xs font-bold mb-1">
+                  <label className="block text-[#2F343D] text-xs font-bold mb-1">
                     ভাউচার / লেনদেনের তারিখ *
                   </label>
                   <input
@@ -890,14 +890,14 @@ export default function ManualFinancialPostingSection({
                     required
                     value={date}
                     onChange={(e) => setDate(e.target.value)}
-                    className="block w-full px-3 py-2.5 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#0f766e] transition"
+                    className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm text-[#1A2420] focus:outline-none focus:border-[#243B6B] transition"
                   />
                 </div>
               </div>
 
               {/* Category Dropdown */}
               <div>
-                <label className="block text-slate-700 text-xs font-bold mb-1">
+                <label className="block text-[#2F343D] text-xs font-bold mb-1">
                   হিসাবের খাত (Category) *
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -905,14 +905,14 @@ export default function ManualFinancialPostingSection({
                     id="single-category-select"
                     value={category}
                     onChange={(e) => setCategory(e.target.value)}
-                    className="block w-full px-3 py-2.5 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:border-[#0f766e] transition cursor-pointer"
+                    className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm font-semibold text-[#1A2420] focus:outline-none focus:border-[#243B6B] transition cursor-pointer"
                   >
                     {(type === 'income' ? GENERAL_INCOME_CATEGORIES : GENERAL_EXPENSE_CATEGORIES).map((cat) => (
                       <option key={cat} value={cat}>
                         {cat}
                       </option>
                     ))}
-                    <option value="custom" className="text-[#0f766e] font-bold">
+                    <option value="custom" className="text-[#243B6B] font-bold">
                       + নতুন খাতের নাম লিখুন...
                     </option>
                   </select>
@@ -925,7 +925,7 @@ export default function ManualFinancialPostingSection({
                       placeholder="নির্দিষ্ট খাতের নাম লিখুন..."
                       value={customCategory}
                       onChange={(e) => setCustomCategory(e.target.value)}
-                      className="block w-full px-3 py-2.5 bg-white border-2 border-amber-300 rounded-xl text-xs sm:text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-amber-500 transition"
+                      className="block w-full px-3 py-2.5 bg-white border-2 border-[#D8BE84] rounded-xl text-xs sm:text-sm text-[#17223B] placeholder-slate-400 focus:outline-none focus:border-amber-500 transition"
                     />
                   )}
                 </div>
@@ -934,7 +934,7 @@ export default function ManualFinancialPostingSection({
               {/* Description & Receipt No */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <div className="sm:col-span-2">
-                  <label className="block text-slate-700 text-xs font-bold mb-1">
+                  <label className="block text-[#2F343D] text-xs font-bold mb-1">
                     {type === 'income' ? 'দাতার নাম / বিবরণ / প্রাপ্তি উৎস' : 'খরচের বিবরণ / কার্যাদেশ / উদ্দেশ্য'}
                   </label>
                   <input
@@ -943,12 +943,12 @@ export default function ManualFinancialPostingSection({
                     placeholder={type === 'income' ? 'উদা: হাজী শামসুল হক (বিশেষ অনুদান)' : 'উদা: স্টেজ ও সামিয়ানা ভাড়া বাবদ'}
                     value={description}
                     onChange={(e) => setDescription(e.target.value)}
-                    className="block w-full px-3 py-2.5 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#0f766e] transition"
+                    className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm text-[#1A2420] focus:outline-none focus:border-[#243B6B] transition"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-slate-700 text-xs font-bold mb-1">
+                  <label className="block text-[#2F343D] text-xs font-bold mb-1">
                     রশিদ নং / ভাউচার নং (ঐচ্ছিক)
                   </label>
                   <input
@@ -957,7 +957,7 @@ export default function ManualFinancialPostingSection({
                     placeholder="উদা: V-101"
                     value={receiptNo}
                     onChange={(e) => setReceiptNo(e.target.value)}
-                    className="block w-full px-3 py-2.5 bg-white border border-slate-300 rounded-xl text-xs sm:text-sm text-slate-800 focus:outline-none focus:border-[#0f766e] transition"
+                    className="block w-full px-3 py-2.5 bg-white border border-[#CFC9BC] rounded-xl text-xs sm:text-sm text-[#1A2420] focus:outline-none focus:border-[#243B6B] transition"
                   />
                 </div>
               </div>
@@ -968,7 +968,7 @@ export default function ManualFinancialPostingSection({
                   id="single-submit-btn"
                   type="submit"
                   disabled={isSubmitting}
-                  className="px-6 py-2.5 bg-[#064e3b] hover:bg-[#0f766e] text-white rounded-xl text-xs sm:text-sm font-black shadow-md hover:shadow-lg transition cursor-pointer flex items-center gap-2 disabled:opacity-50"
+                  className="px-6 py-2.5 bg-[#17223B] hover:bg-[#243B6B] text-white rounded-xl text-xs sm:text-sm font-black shadow-md hover:shadow-lg transition cursor-pointer flex items-center gap-2 disabled:opacity-50"
                 >
                   <Save className="h-4 w-4" />
                   <span>{isSubmitting ? 'পোস্টিং হচ্ছে...' : 'ভাউচার এন্ট্রি সংরক্ষণ করুন'}</span>
@@ -980,23 +980,23 @@ export default function ManualFinancialPostingSection({
           {/* TAB 2: Bulk Category Form */}
           {activeTab === 'bulk' && (
             <form onSubmit={handleBulkSubmit} className="space-y-4">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-3">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#E4DFD4] pb-3">
                 <div>
-                  <h3 className="text-sm sm:text-base font-black text-slate-900 flex items-center gap-2">
-                    <Layers className="h-5 w-5 text-[#0f766e]" />
+                  <h3 className="text-sm sm:text-base font-black text-[#17223B] flex items-center gap-2">
+                    <Layers className="h-5 w-5 text-[#243B6B]" />
                     <span>এককালীন / খাতভিত্তিক দ্রুত পোস্টিং ({toBanglaNum(selectedYear)} সাল)</span>
                   </h3>
-                  <p className="text-xs text-slate-500 mt-0.5">
+                  <p className="text-xs text-[#646873] mt-0.5">
                     একসাথে একাধিক খাতের মোট টাকা বসিয়ে এক ক্লিকে সম্পূর্ণ বছরের লেজার বা হিসাব প্রস্তুত করুন।
                   </p>
                 </div>
                 <div className="flex items-center gap-2 self-start sm:self-auto">
-                  <label className="text-xs font-bold text-slate-600">ভাউচার তারিখ:</label>
+                  <label className="text-xs font-bold text-[#4A524D]">ভাউচার তারিখ:</label>
                   <input
                     type="date"
                     value={bulkDate}
                     onChange={(e) => setBulkDate(e.target.value)}
-                    className="px-2.5 py-1.5 bg-white border border-slate-300 rounded-xl text-xs font-semibold"
+                    className="px-2.5 py-1.5 bg-white border border-[#CFC9BC] rounded-xl text-xs font-semibold"
                   />
                 </div>
               </div>
@@ -1004,18 +1004,18 @@ export default function ManualFinancialPostingSection({
               {/* Two columns: Incomes and Expenses */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 {/* Income Heads */}
-                <div className="space-y-2.5 bg-slate-50 p-4 rounded-2xl border border-slate-200">
-                  <div className="bg-emerald-100/90 text-emerald-950 px-3 py-2 rounded-xl font-black text-xs sm:text-sm flex items-center justify-between">
+                <div className="space-y-2.5 bg-[#F6F4EF] p-4 rounded-2xl border border-[#E4DFD4]">
+                  <div className="bg-[#E6ECF6]/90 text-[#10192B] px-3 py-2 rounded-xl font-black text-xs sm:text-sm flex items-center justify-between">
                     <span className="flex items-center gap-1.5">
-                      <TrendingUp className="h-4 w-4 text-emerald-700" />
+                      <TrendingUp className="h-4 w-4 text-[#243B6B]" />
                       <span>আয়ের খাতসমূহ (Incomes)</span>
                     </span>
-                    <span className="text-[11px] font-bold text-emerald-800">টাকার অংক লিখুন</span>
+                    <span className="text-[11px] font-bold text-[#17223B]">টাকার অংক লিখুন</span>
                   </div>
                   <div className="space-y-2 max-h-96 overflow-y-auto pr-1">
                     {GENERAL_INCOME_CATEGORIES.map((cat) => (
-                      <div key={cat} className="flex items-center justify-between gap-2 bg-white p-2.5 rounded-xl border border-slate-200 shadow-2xs">
-                        <span className="text-xs text-slate-800 font-bold truncate">{cat}</span>
+                      <div key={cat} className="flex items-center justify-between gap-2 bg-white p-2.5 rounded-xl border border-[#E4DFD4] shadow-2xs">
+                        <span className="text-xs text-[#1A2420] font-bold truncate">{cat}</span>
                         <div className="relative w-36 shrink-0">
                           <span className="absolute left-2.5 top-1.5 text-xs font-black text-slate-400">৳</span>
                           <input
@@ -1027,7 +1027,7 @@ export default function ManualFinancialPostingSection({
                               const val = cleanNumericInput(e.target.value);
                               setBulkIncomes((prev) => ({ ...prev, [cat]: val }));
                             }}
-                            className="w-full pl-7 pr-2.5 py-1.5 text-right bg-slate-50 border border-slate-300 rounded-lg text-xs sm:text-sm font-black text-slate-900 focus:bg-white focus:outline-none focus:border-emerald-600 transition"
+                            className="w-full pl-7 pr-2.5 py-1.5 text-right bg-[#F6F4EF] border border-[#CFC9BC] rounded-lg text-xs sm:text-sm font-black text-[#17223B] focus:bg-white focus:outline-none focus:border-[#243B6B] transition"
                           />
                         </div>
                       </div>
@@ -1036,7 +1036,7 @@ export default function ManualFinancialPostingSection({
                 </div>
 
                 {/* Expense Heads */}
-                <div className="space-y-2.5 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                <div className="space-y-2.5 bg-[#F6F4EF] p-4 rounded-2xl border border-[#E4DFD4]">
                   <div className="bg-red-100/90 text-red-950 px-3 py-2 rounded-xl font-black text-xs sm:text-sm flex items-center justify-between">
                     <span className="flex items-center gap-1.5">
                       <TrendingDown className="h-4 w-4 text-red-700" />
@@ -1046,8 +1046,8 @@ export default function ManualFinancialPostingSection({
                   </div>
                   <div className="space-y-2 max-h-96 overflow-y-auto pr-1">
                     {GENERAL_EXPENSE_CATEGORIES.map((cat) => (
-                      <div key={cat} className="flex items-center justify-between gap-2 bg-white p-2.5 rounded-xl border border-slate-200 shadow-2xs">
-                        <span className="text-xs text-slate-800 font-bold truncate">{cat}</span>
+                      <div key={cat} className="flex items-center justify-between gap-2 bg-white p-2.5 rounded-xl border border-[#E4DFD4] shadow-2xs">
+                        <span className="text-xs text-[#1A2420] font-bold truncate">{cat}</span>
                         <div className="relative w-36 shrink-0">
                           <span className="absolute left-2.5 top-1.5 text-xs font-black text-slate-400">৳</span>
                           <input
@@ -1059,7 +1059,7 @@ export default function ManualFinancialPostingSection({
                               const val = cleanNumericInput(e.target.value);
                               setBulkExpenses((prev) => ({ ...prev, [cat]: val }));
                             }}
-                            className="w-full pl-7 pr-2.5 py-1.5 text-right bg-slate-50 border border-slate-300 rounded-lg text-xs sm:text-sm font-black text-slate-900 focus:bg-white focus:outline-none focus:border-red-600 transition"
+                            className="w-full pl-7 pr-2.5 py-1.5 text-right bg-[#F6F4EF] border border-[#CFC9BC] rounded-lg text-xs sm:text-sm font-black text-[#17223B] focus:bg-white focus:outline-none focus:border-red-600 transition"
                           />
                         </div>
                       </div>
@@ -1074,7 +1074,7 @@ export default function ManualFinancialPostingSection({
                   id="bulk-submit-btn"
                   type="submit"
                   disabled={isBulkSubmitting}
-                  className="px-7 py-3 bg-[#064e3b] hover:bg-[#0f766e] text-white rounded-xl text-xs sm:text-sm font-black shadow-md hover:shadow-lg transition cursor-pointer flex items-center gap-2 disabled:opacity-50"
+                  className="px-7 py-3 bg-[#17223B] hover:bg-[#243B6B] text-white rounded-xl text-xs sm:text-sm font-black shadow-md hover:shadow-lg transition cursor-pointer flex items-center gap-2 disabled:opacity-50"
                 >
                   <Save className="h-4 w-4" />
                   <span>{isBulkSubmitting ? 'সংরক্ষণ হচ্ছে...' : 'সবগুলো খাত একসাথে সেভ করুন'}</span>
@@ -1086,7 +1086,7 @@ export default function ManualFinancialPostingSection({
       </div>
 
       {/* Posted Transactions Table Section */}
-      <div className="bg-white border border-slate-200 rounded-3xl shadow-sm p-4 sm:p-6 space-y-4">
+      <div className="bg-white border border-[#E4DFD4] rounded-3xl shadow-sm p-4 sm:p-6 space-y-4">
         {/* Banner if there are auto-uploaded transactions for this year */}
         {yearAutoTransactions.length > 0 && (
           <div className="p-3.5 sm:p-4 bg-purple-50 border border-purple-200 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
@@ -1132,16 +1132,16 @@ export default function ManualFinancialPostingSection({
         )}
 
         {/* Header & Controls */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b border-slate-200 pb-3">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b border-[#E4DFD4] pb-3">
           <div className="flex items-center gap-2.5">
-            <FileText className="h-5 w-5 text-[#0f766e]" />
+            <FileText className="h-5 w-5 text-[#243B6B]" />
             <div>
-              <h3 className="text-sm sm:text-base font-black text-slate-900">
+              <h3 className="text-sm sm:text-base font-black text-[#17223B]">
                 {toBanglaNum(selectedYear)} সালের সাধারণ আয়-ব্যয় লেনদেন তালিকা
               </h3>
-              <div className="flex items-center gap-2 flex-wrap text-xs text-slate-500 mt-0.5">
+              <div className="flex items-center gap-2 flex-wrap text-xs text-[#646873] mt-0.5">
                 <span>মোট {toBanglaNum(displayedTransactions.length)}টি এন্ট্রি (বাড়ি ভিত্তিক চাঁদা আলাদা)</span>
-                <span className="inline-flex items-center gap-1 text-[11px] bg-emerald-50 text-emerald-700 font-bold px-2 py-0.5 rounded-full border border-emerald-200">
+                <span className="inline-flex items-center gap-1 text-[11px] bg-[#EDF1F8] text-[#243B6B] font-bold px-2 py-0.5 rounded-full border border-[#C9D4E8]">
                   📌 প্রথমের পোস্টিং প্রথমে (FIFO ক্রম)
                 </span>
               </div>
@@ -1157,29 +1157,29 @@ export default function ManualFinancialPostingSection({
                 placeholder="খাত বা বিবরণ খুঁজুন..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="pl-8 pr-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:border-[#0f766e]"
+                className="pl-8 pr-3 py-1.5 bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl text-xs focus:bg-white focus:outline-none focus:border-[#243B6B]"
               />
             </div>
 
-            <div className="flex flex-wrap rounded-xl bg-slate-100 p-0.5 border border-slate-200 text-xs font-bold">
+            <div className="flex flex-wrap rounded-xl bg-[#EDE9E0] p-0.5 border border-[#E4DFD4] text-xs font-bold">
               <button
                 type="button"
                 onClick={() => setFilterType('all')}
-                className={`px-2.5 py-1 rounded-lg transition ${filterType === 'all' ? 'bg-white text-slate-900 shadow-2xs font-black' : 'text-slate-600'}`}
+                className={`px-2.5 py-1 rounded-lg transition ${filterType === 'all' ? 'bg-white text-[#17223B] shadow-2xs font-black' : 'text-[#4A524D]'}`}
               >
                 সব ({toBanglaNum(yearGeneralTransactions.length)})
               </button>
               <button
                 type="button"
                 onClick={() => setFilterType('income')}
-                className={`px-2.5 py-1 rounded-lg transition ${filterType === 'income' ? 'bg-emerald-600 text-white shadow-2xs font-black' : 'text-slate-600'}`}
+                className={`px-2.5 py-1 rounded-lg transition ${filterType === 'income' ? 'bg-[#243B6B] text-white shadow-2xs font-black' : 'text-[#4A524D]'}`}
               >
                 আয়
               </button>
               <button
                 type="button"
                 onClick={() => setFilterType('expense')}
-                className={`px-2.5 py-1 rounded-lg transition ${filterType === 'expense' ? 'bg-red-600 text-white shadow-2xs font-black' : 'text-slate-600'}`}
+                className={`px-2.5 py-1 rounded-lg transition ${filterType === 'expense' ? 'bg-red-600 text-white shadow-2xs font-black' : 'text-[#4A524D]'}`}
               >
                 ব্যয়
               </button>
@@ -1194,7 +1194,7 @@ export default function ManualFinancialPostingSection({
               <button
                 type="button"
                 onClick={() => setFilterType('manual')}
-                className={`px-2.5 py-1 rounded-lg transition flex items-center gap-1 ${filterType === 'manual' ? 'bg-emerald-700 text-white shadow-2xs font-black' : 'text-slate-600'}`}
+                className={`px-2.5 py-1 rounded-lg transition flex items-center gap-1 ${filterType === 'manual' ? 'bg-[#243B6B] text-white shadow-2xs font-black' : 'text-[#4A524D]'}`}
               >
                 <span>✏️ ম্যানুয়াল</span>
                 <span>({toBanglaNum(yearManualTransactions.length)})</span>
@@ -1205,15 +1205,15 @@ export default function ManualFinancialPostingSection({
 
         {/* Selected Batch Action Bar */}
         {selectedTxIds.size > 0 && (
-          <div className="p-3 bg-amber-50 border border-amber-200 rounded-xl flex items-center justify-between text-xs animate-fade-in">
-            <span className="font-bold text-amber-900">
+          <div className="p-3 bg-[#FAF6EC] border border-[#E6D5B0] rounded-xl flex items-center justify-between text-xs animate-fade-in">
+            <span className="font-bold text-[#593C08]">
               নির্বাচিত {toBanglaNum(selectedTxIds.size)}টি লেনদেন
             </span>
             <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => setSelectedTxIds(new Set())}
-                className="px-2.5 py-1 bg-white border border-amber-300 rounded-lg text-amber-800 hover:bg-amber-100 transition cursor-pointer font-medium"
+                className="px-2.5 py-1 bg-white border border-[#D8BE84] rounded-lg text-[#704D0D] hover:bg-amber-100 transition cursor-pointer font-medium"
               >
                 নির্বাচন বাতিল
               </button>
@@ -1231,11 +1231,11 @@ export default function ManualFinancialPostingSection({
         )}
 
         {displayedTransactions.length === 0 ? (
-          <div className="py-12 text-center bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
-            <p className="text-sm text-slate-700 font-bold">
+          <div className="py-12 text-center bg-[#F6F4EF] rounded-2xl border border-[#E4DFD4] space-y-2">
+            <p className="text-sm text-[#2F343D] font-bold">
               {toBanglaNum(selectedYear)} সালের কোনো সাধারণ আয়-ব্যয় লেনদেন পাওয়া যায়নি।
             </p>
-            <p className="text-xs text-slate-500 max-w-md mx-auto">
+            <p className="text-xs text-[#646873] max-w-md mx-auto">
               উপরের ফর্ম থেকে নতুন আয় বা ব্যয়ের টাকা পোস্টিং করুন। পোস্টিং করা মাত্রই তা লাইভ রিপোর্ট ও চার্টে যুক্ত হয়ে যাবে।
             </p>
           </div>
@@ -1243,7 +1243,7 @@ export default function ManualFinancialPostingSection({
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs border-collapse">
               <thead>
-                <tr className="bg-slate-100/80 text-slate-700 border-b border-slate-200">
+                <tr className="bg-[#EDE9E0]/80 text-[#2F343D] border-b border-[#E4DFD4]">
                   <th className="py-2.5 px-2 text-center w-10">
                     <input
                       type="checkbox"
@@ -1252,7 +1252,7 @@ export default function ManualFinancialPostingSection({
                         displayedTransactions.every((t) => selectedTxIds.has(t.id))
                       }
                       onChange={handleSelectAll}
-                      className="rounded border-slate-300 text-[#0f766e] focus:ring-[#0f766e] cursor-pointer"
+                      className="rounded border-[#CFC9BC] text-[#243B6B] focus:ring-[#243B6B] cursor-pointer"
                       title="সবগুলো নির্বাচন করুন"
                     />
                   </th>
@@ -1273,8 +1273,8 @@ export default function ManualFinancialPostingSection({
                   return (
                     <tr
                       key={tx.id}
-                      className={`hover:bg-slate-50/80 transition ${
-                        isSelected ? 'bg-amber-50/50' : ''
+                      className={`hover:bg-[#F6F4EF]/80 transition ${
+                        isSelected ? 'bg-[#FAF6EC]/50' : ''
                       }`}
                     >
                       <td className="py-2.5 px-2 text-center">
@@ -1282,18 +1282,18 @@ export default function ManualFinancialPostingSection({
                           type="checkbox"
                           checked={isSelected}
                           onChange={() => handleToggleSelect(tx.id)}
-                          className="rounded border-slate-300 text-[#0f766e] focus:ring-[#0f766e] cursor-pointer"
+                          className="rounded border-[#CFC9BC] text-[#243B6B] focus:ring-[#243B6B] cursor-pointer"
                         />
                       </td>
-                      <td className="py-2.5 px-2 text-center text-slate-500 font-bold">
+                      <td className="py-2.5 px-2 text-center text-[#646873] font-bold">
                         {toBanglaNum(idx + 1)}
                       </td>
-                      <td className="py-2.5 px-3 text-slate-700 font-medium whitespace-nowrap">
+                      <td className="py-2.5 px-3 text-[#2F343D] font-medium whitespace-nowrap">
                         {toBanglaDate(tx.date)}
                       </td>
                       <td className="py-2.5 px-3">
                         <div className="flex items-center gap-1.5 flex-wrap">
-                          <span className="font-bold text-slate-900">
+                          <span className="font-bold text-[#17223B]">
                             {tx.category || (tx.type === 'income' ? 'সাধারণ আয়' : 'সাধারণ ব্যয়')}
                           </span>
                           {isAuto ? (
@@ -1305,7 +1305,7 @@ export default function ManualFinancialPostingSection({
                             </span>
                           ) : (
                             <span
-                              className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[9px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200"
+                              className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded text-[9px] font-bold bg-[#EDF1F8] text-[#243B6B] border border-[#C9D4E8]"
                               title="ম্যানুয়াল ভাউচার এন্ট্রি"
                             >
                               ✏️ ম্যানুয়াল
@@ -1313,7 +1313,7 @@ export default function ManualFinancialPostingSection({
                           )}
                         </div>
                       </td>
-                      <td className="py-2.5 px-3 text-slate-600">
+                      <td className="py-2.5 px-3 text-[#4A524D]">
                         <div className="truncate max-w-xs sm:max-w-md font-medium">
                           {tx.description || tx.donorName || '-'}
                         </div>
@@ -1327,7 +1327,7 @@ export default function ManualFinancialPostingSection({
                         <span
                           className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-black ${
                             tx.type === 'income'
-                              ? 'bg-emerald-100 text-emerald-800'
+                              ? 'bg-[#E6ECF6] text-[#17223B]'
                               : 'bg-red-100 text-red-800'
                           }`}
                         >
@@ -1344,8 +1344,8 @@ export default function ManualFinancialPostingSection({
                           )}
                         </span>
                       </td>
-                      <td className="py-2.5 px-3 text-right font-black text-slate-900 whitespace-nowrap">
-                        <span className={tx.type === 'income' ? 'text-emerald-700' : 'text-red-700'}>
+                      <td className="py-2.5 px-3 text-right font-black text-[#17223B] whitespace-nowrap">
+                        <span className={tx.type === 'income' ? 'text-[#243B6B]' : 'text-red-700'}>
                           {tx.type === 'income' ? '+' : '-'} ৳ {toBanglaNum(tx.amount.toLocaleString('bn-BD'))}
                         </span>
                       </td>
@@ -1355,7 +1355,7 @@ export default function ManualFinancialPostingSection({
                           <button
                             type="button"
                             onClick={() => setEditingTx(tx)}
-                            className="p-1.5 text-slate-500 hover:text-[#0f766e] rounded-lg hover:bg-emerald-50 transition cursor-pointer"
+                            className="p-1.5 text-[#646873] hover:text-[#243B6B] rounded-lg hover:bg-[#EDF1F8] transition cursor-pointer"
                             title="সম্পাদনা / এডিট করুন"
                           >
                             <Pencil className="h-4 w-4" />
