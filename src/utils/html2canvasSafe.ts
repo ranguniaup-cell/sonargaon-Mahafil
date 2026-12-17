@@ -483,6 +483,16 @@ export async function renderSafeCanvas(
     // 3. Inline safe colors on the element tree
     inlineSafeColors(elementToRender);
 
+    // Ensure Bengali webfonts are ready before capturing canvas
+    try {
+      if (document.fonts && document.fonts.ready) {
+        await Promise.race([
+          document.fonts.ready,
+          new Promise((r) => setTimeout(r, 600))
+        ]);
+      }
+    } catch {}
+
     const html2canvasFn = (html2canvas as any).default || html2canvas;
     const customOnClone = options.onclone;
 
@@ -504,21 +514,23 @@ export async function renderSafeCanvas(
         sanitizeStylesInDoc(clonedDoc);
         inlineSafeColors(clonedEl);
 
-        // Inject global table text elevation styles for PDF/Canvas export
+        // Optically center Bengali text inside table cells during html2canvas capture
+        // (Compensates for html2canvas baseline drop on Noto Sans Bengali so text never touches bottom borders)
         try {
           const styleEl = clonedDoc.createElement('style');
           styleEl.textContent = `
             table { border-collapse: collapse !important; }
-            table th, table td {
+            table:not([data-pdf-grid]) th,
+            table:not([data-pdf-grid]) td {
               vertical-align: middle !important;
-              padding-top: 2px !important;
-              padding-bottom: 5px !important;
-              line-height: 1.25 !important;
+              padding-top: 4px !important;
+              padding-bottom: 10px !important;
+              line-height: 1.35 !important;
             }
-            table th span, table td span, table th p, table td p {
-              display: inline-block !important;
+            table[data-pdf-grid] th,
+            table[data-pdf-grid] td {
               vertical-align: middle !important;
-              line-height: 1.25 !important;
+              line-height: 1.35 !important;
             }
           `;
           clonedDoc.head.appendChild(styleEl);

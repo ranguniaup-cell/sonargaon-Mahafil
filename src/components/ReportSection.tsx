@@ -13,9 +13,16 @@ import { Transaction, MahfilDetails } from '../types';
 import {
   isHouseCollection,
   filterGeneralFinancialTransactions,
-  getTransactionYear
+  getTransactionYear,
+  sortTransactionsFIFO
 } from '../lib/transactionUtils';
 import { exportElementToPdf, exportElementToJpg } from '../utils/html2canvasSafe';
+import {
+  HousePdfPageData,
+  buildHousePdfPages,
+  exportHousePagesToPdf
+} from '../utils/housePdfPagination';
+import { HousePdfPagesRenderer } from './HousePdfPagesRenderer';
 
 interface ReportSectionProps {
   transactions: Transaction[];
@@ -66,6 +73,8 @@ export default function ReportSection({
   const [selectedYearFilter, setSelectedYearFilter] = React.useState<string>('all');
   const [expandedYear, setExpandedYear] = React.useState<number | null>(2026);
   const [downloadingKey, setDownloadingKey] = React.useState<string | null>(null);
+  const [housePdfPages, setHousePdfPages] = React.useState<HousePdfPageData[]>([]);
+  const [housePdfProgress, setHousePdfProgress] = React.useState<string>('');
 
   const generalTransactions = React.useMemo(
     () => filterGeneralFinancialTransactions(transactions, true),
@@ -164,6 +173,58 @@ export default function ReportSection({
       console.error('Year report download failed:', err);
     } finally {
       setDownloadingKey(null);
+    }
+  };
+
+  const handleDownloadYearHousePdf = async (yearNum: number) => {
+    const key = `${yearNum}_houses_pdf`;
+    if (downloadingKey) return;
+
+    const yrHouseTx = sortTransactionsFIFO(
+      transactions.filter((t) => isHouseCollection(t) && getTransactionYear(t) === yearNum)
+    );
+    if (!yrHouseTx.length) return;
+
+    const houseMap = new Map<string, Transaction[]>();
+    yrHouseTx.forEach((t) => {
+      const hName = (t.houseName && t.houseName.trim()) || 'অন্যান্য';
+      if (!houseMap.has(hName)) houseMap.set(hName, []);
+      houseMap.get(hName)!.push(t);
+    });
+
+    const housesInput = Array.from(houseMap.entries()).map(([houseName, donors], idx) => ({
+      houseName,
+      houseSerial: idx + 1,
+      donors
+    }));
+
+    const pages = buildHousePdfPages(housesInput, `${toBanglaNum(yearNum)} সাল`);
+    if (!pages.length) return;
+
+    setDownloadingKey(key);
+    setHousePdfProgress('প্রস্তুত হচ্ছে...');
+    setHousePdfPages(pages);
+
+    try {
+      await new Promise((resolve) => setTimeout(resolve, 140));
+      const pageEls: HTMLElement[] = [];
+      for (let i = 0; i < pages.length; i++) {
+        const el = document.getElementById(`report-house-pdf-page-${i}`);
+        if (el) pageEls.push(el);
+      }
+      await exportHousePagesToPdf(
+        pageEls,
+        `Bari_Vhittik_Report_${yearNum}.pdf`,
+        (cur, tot) => {
+          setHousePdfProgress(`পৃষ্ঠা ${toBanglaNum(cur)}/${toBanglaNum(tot)}`);
+        }
+      );
+    } catch (err) {
+      console.error('Year house-based PDF download failed:', err);
+    } finally {
+      setHousePdfPages([]);
+      setDownloadingKey(null);
+      setHousePdfProgress('');
     }
   };
 
@@ -297,15 +358,30 @@ export default function ReportSection({
                 </div>
               </div>
 
-              {/* Optional house collection note if present */}
+              {/* Optional house collection note + house-based PDF download */}
               {report.houseCollectionTotal > 0 && (
-                <div className="mx-3.5 sm:mx-4 mb-3 px-3 py-2 bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl flex items-center justify-between text-xs">
-                  <span className="text-[#646873] font-semibold">
-                    বাড়ি ভিত্তিক চাঁদা আদায় ({toBanglaNum(report.houseDonorCount)} জন)
-                  </span>
-                  <span className="font-extrabold text-[#243B6B] tabular-nums">
-                    ৳ {toBanglaNum(report.houseCollectionTotal.toLocaleString('en-US'))}
-                  </span>
+                <div className="mx-3.5 sm:mx-4 mb-3 px-3 py-2 bg-[#F6F4EF] border border-[#E4DFD4] rounded-xl flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <div className="flex items-center gap-2 min-w-0">
+                    <span className="text-[#646873] font-semibold">
+                      বাড়ি ভিত্তিক চাঁদা ({toBanglaNum(report.houseDonorCount)} জন):
+                    </span>
+                    <span className="font-extrabold text-[#243B6B] tabular-nums">
+                      ৳ {toBanglaNum(report.houseCollectionTotal.toLocaleString('en-US'))}
+                    </span>
+                  </div>
+                  <button
+                    type="button"
+                    disabled={!!downloadingKey}
+                    onClick={() => handleDownloadYearHousePdf(report.yearNum)}
+                    className="h-8 px-2.5 bg-[#243B6B] hover:bg-[#17223B] text-white rounded-lg text-[11px] font-bold flex items-center gap-1 cursor-pointer active:scale-95 transition disabled:opacity-55 print:hidden"
+                  >
+                    <Download className="h-3 w-3 text-[#E2C27D]" />
+                    <span>
+                      {downloadingKey === `${report.yearNum}_houses_pdf`
+                        ? housePdfProgress || 'তৈরি হচ্ছে...'
+                        : 'বাড়ি ভিত্তিক PDF'}
+                    </span>
+                  </button>
                 </div>
               )}
 
@@ -370,87 +446,140 @@ export default function ReportSection({
                 </div>
               )}
 
-              {/* Hidden Printable/Downloadable Year Summary Template */}
-              <div id={`year-summary-export-${report.yearNum}`} className="hidden bg-white text-[#17223B] p-6 space-y-5">
-                <div className="flex items-center justify-center gap-3 border-b-2 border-[#17223B] pb-3">
-                  <img src={logo} onError={handleLogoError} alt="লোগো" className="h-14 w-14 rounded-full border border-[#A97D32] object-cover" />
-                  <div className="text-center">
-                    <h2 className="text-xl font-extrabold text-[#17223B]">সোনারগাঁও পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ</h2>
-                    <p className="text-sm font-bold text-[#243B6B]">বার্ষিক আর্থিক রিপোর্টের সারসংক্ষেপ — {report.yearLabel}</p>
+              {/* Hidden Printable/Downloadable Year Summary Template (Crisp Grid + Centered Text) */}
+              <div id={`year-summary-export-${report.yearNum}`} className="hidden bg-white text-[#17223B] p-4 box-border">
+                <div className="border-2 border-[#17223B] p-4 space-y-3.5 bg-white">
+                  {/* Centered Official Header */}
+                  <div className="flex items-center justify-center gap-3.5 border-b-2 border-[#17223B] pb-2.5">
+                    <img src={logo} onError={handleLogoError} alt="লোগো" className="h-13 w-13 rounded-full border-2 border-[#A97D32] object-cover" />
+                    <div className="text-center">
+                      <h2 className="text-[19px] font-extrabold text-[#17223B] leading-snug pt-0.5 pb-1">
+                        সোনারগাঁও পবিত্র ঈদে মিলাদুন্নবী (দঃ) উদযাপন পরিষদ
+                      </h2>
+                      <p className="text-[13px] font-bold text-[#243B6B] leading-snug pb-1">
+                        বার্ষিক আর্থিক রিপোর্টের সারসংক্ষেপ — {report.yearLabel}
+                      </p>
+                    </div>
                   </div>
-                </div>
 
-                <div className="grid grid-cols-4 gap-3 text-center">
-                  <div className="border border-[#CFC9BC] rounded-lg p-3 bg-[#F6F4EF]">
-                    <div className="text-[11px] font-semibold text-[#646873]">প্রারম্ভিক উদ্বৃত্ত</div>
-                    <div className="text-base font-extrabold tabular-nums mt-1">৳ {toBanglaNum(report.openingBalance.toLocaleString('en-US'))}</div>
-                  </div>
-                  <div className="border border-[#C9D4E8] rounded-lg p-3 bg-[#EDF1F8]">
-                    <div className="text-[11px] font-semibold text-[#243B6B]">মোট আয়</div>
-                    <div className="text-base font-extrabold text-[#243B6B] tabular-nums mt-1">৳ {toBanglaNum(report.totalIncome.toLocaleString('en-US'))}</div>
-                  </div>
-                  <div className="border border-[#FECACA] rounded-lg p-3 bg-[#FEF2F2]">
-                    <div className="text-[11px] font-semibold text-[#9B2C2C]">মোট ব্যয়</div>
-                    <div className="text-base font-extrabold text-[#9B2C2C] tabular-nums mt-1">৳ {toBanglaNum(report.totalExpense.toLocaleString('en-US'))}</div>
-                  </div>
-                  <div className="border border-[#A97D32] rounded-lg p-3 bg-[#EDE9E0]">
-                    <div className="text-[11px] font-bold text-[#825D1D]">সমাপনী উদ্বৃত্ত</div>
-                    <div className="text-base font-extrabold text-[#17223B] tabular-nums mt-1">৳ {toBanglaNum(report.closingBalance.toLocaleString('en-US'))}</div>
-                  </div>
-                </div>
+                  {/* 4-Column Key Summary Grid Table */}
+                  <table data-pdf-grid="true" className="w-full border-collapse border-[1.5px] border-[#17223B] text-center">
+                    <thead>
+                      <tr className="bg-[#17223B] text-[#F6F4EF] text-[11.5px]">
+                        <th className="w-1/4 border border-[#3B4C73] pt-[5px] pb-[11px] px-2 font-bold">প্রারম্ভিক উদ্বৃত্ত</th>
+                        <th className="w-1/4 border border-[#3B4C73] pt-[5px] pb-[11px] px-2 font-bold">মোট আয়</th>
+                        <th className="w-1/4 border border-[#3B4C73] pt-[5px] pb-[11px] px-2 font-bold">মোট ব্যয়</th>
+                        <th className="w-1/4 border border-[#3B4C73] pt-[5px] pb-[11px] px-2 font-bold">সমাপনী উদ্বৃত্ত</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr className="text-[14px] font-extrabold tabular-nums">
+                        <td className="border border-[#8C97AB] bg-[#F6F4EF] pt-[6px] pb-[12px] px-2 text-[#17223B]">
+                          ৳ {toBanglaNum(report.openingBalance.toLocaleString('en-US'))}/-
+                        </td>
+                        <td className="border border-[#8C97AB] bg-[#EDF1F8] pt-[6px] pb-[12px] px-2 text-[#243B6B]">
+                          ৳ {toBanglaNum(report.totalIncome.toLocaleString('en-US'))}/-
+                        </td>
+                        <td className="border border-[#8C97AB] bg-[#FEF2F2] pt-[6px] pb-[12px] px-2 text-[#9B2C2C]">
+                          ৳ {toBanglaNum(report.totalExpense.toLocaleString('en-US'))}/-
+                        </td>
+                        <td className="border border-[#8C97AB] bg-[#EDE9E0] pt-[6px] pb-[12px] px-2 text-[#17223B]">
+                          ৳ {toBanglaNum(report.closingBalance.toLocaleString('en-US'))}/-
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
 
-                {report.houseCollectionTotal > 0 && (
-                  <div className="border border-[#CFC9BC] rounded-lg px-4 py-2 flex justify-between text-xs font-bold bg-[#F6F4EF]">
-                    <span>বাড়ি ভিত্তিক চাঁদা আদায় ({toBanglaNum(report.houseDonorCount)} জন দাতা):</span>
-                    <span>৳ {toBanglaNum(report.houseCollectionTotal.toLocaleString('en-US'))}</span>
-                  </div>
-                )}
-
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="border border-[#CFC9BC] rounded-lg overflow-hidden">
-                    <div className="bg-[#EDF1F8] px-3 py-2 font-extrabold text-xs border-b border-[#CFC9BC]">আয়ের খাতওয়ারি বিবরণ</div>
-                    <table className="w-full text-xs">
+                  {report.houseCollectionTotal > 0 && (
+                    <table data-pdf-grid="true" className="w-full border-collapse border border-[#17223B] text-[12px]">
                       <tbody>
-                        {report.incomeCategories.map((c) => (
-                          <tr key={c.category} className="border-b border-[#E4DFD4] last:border-b-0">
-                            <td className="py-1.5 px-3">{c.category}</td>
-                            <td className="py-1.5 px-3 text-right font-bold tabular-nums">৳ {toBanglaNum(c.amount.toLocaleString('en-US'))}</td>
+                        <tr className="bg-[#F6F4EF]">
+                          <td className="w-2/3 border border-[#8C97AB] pt-[4px] pb-[10px] px-3 text-center font-bold text-[#17223B]">
+                            বাড়ি ভিত্তিক চাঁদা আদায় ({toBanglaNum(report.houseDonorCount)} জন দাতা)
+                          </td>
+                          <td className="w-1/3 border border-[#8C97AB] pt-[4px] pb-[10px] px-3 text-center font-extrabold text-[#243B6B] tabular-nums">
+                            ৳ {toBanglaNum(report.houseCollectionTotal.toLocaleString('en-US'))}/-
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  )}
+
+                  {/* Income & Expense Side-by-Side Grid Tables */}
+                  <div className="grid grid-cols-2 gap-3.5">
+                    <table data-pdf-grid="true" className="w-full border-collapse border-[1.5px] border-[#17223B] text-[12px]">
+                      <thead>
+                        <tr className="bg-[#243B6B] text-white">
+                          <th colSpan={2} className="border border-[#17223B] pt-[5px] pb-[11px] px-3 text-center font-extrabold">
+                            আয়ের খাতওয়ারি বিবরণ
+                          </th>
+                        </tr>
+                        <tr className="bg-[#EDF1F8] text-[#17223B] text-[11px]">
+                          <th className="border border-[#8C97AB] pt-[4px] pb-[10px] px-2.5 text-center font-bold">খাতের নাম</th>
+                          <th className="w-[110px] border border-[#8C97AB] pt-[4px] pb-[10px] px-2.5 text-center font-bold">টাকা</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {report.incomeCategories.map((c, idx) => (
+                          <tr key={c.category} className={idx % 2 === 1 ? 'bg-[#F6F4EF]' : 'bg-white'}>
+                            <td className="border border-[#8C97AB] pt-[4px] pb-[10px] px-2.5 text-center font-semibold text-[#17223B]">{c.category}</td>
+                            <td className="border border-[#8C97AB] pt-[4px] pb-[10px] px-2.5 text-center font-bold text-[#243B6B] tabular-nums">
+                              ৳ {toBanglaNum(c.amount.toLocaleString('en-US'))}
+                            </td>
                           </tr>
                         ))}
                         {report.incomeCategories.length === 0 && (
-                          <tr><td className="p-3 text-center text-[#646873]">তথ্য নেই</td></tr>
+                          <tr>
+                            <td colSpan={2} className="border border-[#8C97AB] pt-[8px] pb-[14px] text-center text-[#646873]">তথ্য নেই</td>
+                          </tr>
                         )}
                       </tbody>
                     </table>
-                  </div>
 
-                  <div className="border border-[#CFC9BC] rounded-lg overflow-hidden">
-                    <div className="bg-[#FEF2F2] px-3 py-2 font-extrabold text-xs text-[#9B2C2C] border-b border-[#FECACA]">ব্যয়ের খাতওয়ারি বিবরণ</div>
-                    <table className="w-full text-xs">
+                    <table data-pdf-grid="true" className="w-full border-collapse border-[1.5px] border-[#17223B] text-[12px]">
+                      <thead>
+                        <tr className="bg-[#9B2C2C] text-white">
+                          <th colSpan={2} className="border border-[#17223B] pt-[5px] pb-[11px] px-3 text-center font-extrabold">
+                            ব্যয়ের খাতওয়ারি বিবরণ
+                          </th>
+                        </tr>
+                        <tr className="bg-[#FEF2F2] text-[#9B2C2C] text-[11px]">
+                          <th className="border border-[#8C97AB] pt-[4px] pb-[10px] px-2.5 text-center font-bold">খাতের নাম</th>
+                          <th className="w-[110px] border border-[#8C97AB] pt-[4px] pb-[10px] px-2.5 text-center font-bold">টাকা</th>
+                        </tr>
+                      </thead>
                       <tbody>
-                        {report.expenseCategories.map((c) => (
-                          <tr key={c.category} className="border-b border-[#E4DFD4] last:border-b-0">
-                            <td className="py-1.5 px-3">{c.category}</td>
-                            <td className="py-1.5 px-3 text-right font-bold tabular-nums text-[#9B2C2C]">৳ {toBanglaNum(c.amount.toLocaleString('en-US'))}</td>
+                        {report.expenseCategories.map((c, idx) => (
+                          <tr key={c.category} className={idx % 2 === 1 ? 'bg-[#F6F4EF]' : 'bg-white'}>
+                            <td className="border border-[#8C97AB] pt-[4px] pb-[10px] px-2.5 text-center font-semibold text-[#17223B]">{c.category}</td>
+                            <td className="border border-[#8C97AB] pt-[4px] pb-[10px] px-2.5 text-center font-bold text-[#9B2C2C] tabular-nums">
+                              ৳ {toBanglaNum(c.amount.toLocaleString('en-US'))}
+                            </td>
                           </tr>
                         ))}
                         {report.expenseCategories.length === 0 && (
-                          <tr><td className="p-3 text-center text-[#646873]">তথ্য নেই</td></tr>
+                          <tr>
+                            <td colSpan={2} className="border border-[#8C97AB] pt-[8px] pb-[14px] text-center text-[#646873]">তথ্য নেই</td>
+                          </tr>
                         )}
                       </tbody>
                     </table>
                   </div>
-                </div>
 
-                <div className="pt-8 flex justify-between text-xs font-bold text-[#17223B]">
-                  <div className="border-t border-[#17223B] pt-1.5 px-4">অর্থ-সম্পাদক (মো: তারেক জামাল)</div>
-                  <div className="border-t border-[#17223B] pt-1.5 px-4">সভাপতি (মাস্টার মো: আবদুস সত্তার)</div>
+                  {/* Signature Footer */}
+                  <div className="pt-9 px-6 grid grid-cols-2 gap-12 text-center text-[12px] font-bold text-[#17223B]">
+                    <div className="border-t border-[#17223B] pt-1 pb-1.5">অর্থ-সম্পাদক (মো: তারেক জামাল)</div>
+                    <div className="border-t border-[#17223B] pt-1 pb-1.5">সভাপতি (মাস্টার মো: আবদুস সত্তার)</div>
+                  </div>
                 </div>
               </div>
             </section>
           );
         })}
       </div>
+
+      {/* Hidden Paginated House-Based PDF Renderer for Yearly House Downloads */}
+      <HousePdfPagesRenderer pages={housePdfPages} idPrefix="report-house-pdf-page" />
     </div>
   );
 }
